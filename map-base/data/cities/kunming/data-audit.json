@@ -4,41 +4,41 @@
   "source": "Protomaps / OpenStreetMap",
   "scope": "昆明主城核心区（涵盖翠湖/文化巷、昆明老街、南屏街、南强街巷、篆新农贸市场、大观、双桥夜市、官渡古镇及滇池海埂片区）",
   "bounds": [
-    102.62,
+    102.61,
     24.94,
-    102.79,
+    102.8,
     25.1
   ],
   "sourceZoom": 15,
-  "archiveBytes": 5223002,
+  "archiveBytes": 5437600,
   "archiveHeader": {
     "minZoom": 0,
     "maxZoom": 15,
     "bounds": [
-      102.62,
+      102.61,
       24.94,
-      102.79,
+      102.8,
       25.1
     ]
   },
   "osmReplicationTime": "2026-11-29T04:00:00Z",
   "counters": {
-    "requestedTiles": 289,
-    "presentTiles": 289,
-    "roadLineFragments": 6643,
-    "namedRoadLineFragments": 2930,
-    "unnamedRoadLineFragments": 3713,
-    "nonRoadTransportFragmentsExcluded": 456,
-    "buildingPolygonFragments": 9695,
-    "buildingFragmentsWithPositiveHeight": 1453,
-    "buildingFragmentsWithoutPositiveHeight": 8242,
-    "namedRoadGroups": 953
+    "requestedTiles": 323,
+    "presentTiles": 323,
+    "roadLineFragments": 6987,
+    "namedRoadLineFragments": 3050,
+    "unnamedRoadLineFragments": 3937,
+    "nonRoadTransportFragmentsExcluded": 519,
+    "buildingPolygonFragments": 10351,
+    "buildingFragmentsWithPositiveHeight": 1456,
+    "buildingFragmentsWithoutPositiveHeight": 8895,
+    "namedRoadGroups": 988
   },
   "roadClassCounts": {
-    "minor_road": 2614,
-    "path": 1535,
-    "major_road": 2299,
-    "highway": 195
+    "highway": 214,
+    "major_road": 2384,
+    "path": 1650,
+    "minor_road": 2739
   },
   "checks": {
     "finiteAndClippedSearchBoundsAndAnchors": true,

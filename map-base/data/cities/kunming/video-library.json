@@ -3,9 +3,2257 @@
   "city": "kunming",
   "updatedAt": "2026-11-29",
   "rights": {
-    "status": "pending-user-confirmation",
-    "confirmedOn": null,
-    "note": "昆明前置地理与路网底座准备阶段，尚未收到用户提供的探店视频链接；待用户明确提供来源链接后，再逐条核验授权、原片、门店与坐标入库。"
+    "status": "user-confirmed",
+    "confirmedOn": "2026-11-29",
+    "note": "昆明探店视频全部来自用户本会话提供的 8 条抖音分享链接，严格按来源逐一核验原片、门头、门店与街区线索后入库；未明确门头或流动摊位诚实留存在视频库不造点，主城范围外总店保留真实 WGS84 坐标不强行夹回边界。"
   },
-  "sources": []
+  "sources": [
+    {
+      "id": "km-miaojiangele-7700587903411481061",
+      "author": "喵酱饿了",
+      "title": "三天两晚吃遍昆明，云南可太多好吃的了！ #地方特色美食谁懂这一口 #昆明美食 #云南风味美食 #昆明美食攻略 #当地才能吃到的美食",
+      "url": "https://www.douyin.com/video/7700587903411481061",
+      "shareURL": "https://v.douyin.com/ywVd4U-tzdA/",
+      "publishedOn": "2026-10-25",
+      "durationSeconds": 190.33,
+      "sourceSHA256": "d93f77a1b3cad7627795aeacdf72ccb5ab1388564c11961debbc5105cc696103",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片实拍三天两晚逛吃昆明全程，其中82s清晰露出「国玉小锅 永昌32年老店」门头，96–113s明确拍摄「董家湾小吃街」小卷粉及隔壁鲜奶米布；其余12段纯美食特写未露门头与街区，诚实标为 coordinates: null 留存视频库不造点。",
+      "segments": [
+        {
+          "id": "km-miaojiangele-xiaoguomixian",
+          "name": "老昆明小锅米线与卤面（未露店名）",
+          "category": "云南米线 / 卤面",
+          "addressText": null,
+          "start": 12.5,
+          "end": 26,
+          "posterSecond": 15,
+          "summary": "落地昆明第一顿，打卡老昆明风味小锅米线与12元一碗油辣子卤面（原片未露门头与街区，暂留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "530100",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-miaojiangele-xidoufen",
+          "name": "稀豆粉米线与黑花生米干（未露店名）",
+          "category": "云南小吃 / 稀豆粉",
+          "addressText": null,
+          "start": 26,
+          "end": 47,
+          "posterSecond": 30,
+          "summary": "浓郁稀豆粉代替汤底浇在米线上，搭配云南红米做的黑花生米干，轻盈幼滑黏糊糊（原片未露门头与街区，暂留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "530100",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-miaojiangele-shaoerkuai",
+          "name": "炭火烧饵块（未露店名）",
+          "category": "云南小吃 / 烧饵块",
+          "addressText": null,
+          "start": 47,
+          "end": 58.5,
+          "posterSecond": 51,
+          "summary": "昆明少见的炭火烤制烧饵块，刷秘制酱料裹煎蛋与油条（原片未露门头与街区，暂留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "530100",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-miaojiangele-huoshaorou",
+          "name": "云南火烧肉米线（未露店名）",
+          "category": "云南米线 / 火烧肉",
+          "addressText": null,
+          "start": 58.5,
+          "end": 67.5,
+          "posterSecond": 63,
+          "summary": "炭火烤香的火烧肉配花生芝麻复合调味拌米线（原片未露门头与街区，暂留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "530100",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-miaojiangele-niupahu",
+          "name": "云南清汤牛扒呼（未露店名）",
+          "category": "清汤牛肉 / 牛扒呼",
+          "addressText": null,
+          "start": 67.5,
+          "end": 81.5,
+          "posterSecond": 73,
+          "summary": "近10种香蓼大香菜等香料打底配软烂牛腩的云南特色清汤牛扒呼（原片未露门头与街区，暂留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "530100",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-miaojiangele-guoyuxiaoguo",
+          "name": "国玉小锅（永昌32年老店）",
+          "category": "云南小吃 / 小锅卤饵丝",
+          "addressText": "云南省昆明市西山区永昌街道永昌小区（华昌路一带）",
+          "start": 81.5,
+          "end": 95.5,
+          "posterSecond": 89,
+          "summary": "永昌片区32年老店，鸡汤、甜酱、豌豆大火收汁翻炒至焦香的传统小锅卤饵丝，裹满浓油赤酱与肉臊越嚼越香。",
+          "coordinates": [
+            102.7036,
+            25.0204
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西山区 · 永昌小区华昌路",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片82s实拍清晰红色招牌「国玉小锅 永昌32年老店」，按 OSM 永昌小区（华昌路）路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1153965822,
+              "name": "华昌路",
+              "url": "https://www.openstreetmap.org/way/1153965822",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 13620999324
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-miaojiangele-dongjiawan",
+          "name": "董家湾小吃街",
+          "category": "街区合集 / 昆明老牌小吃街",
+          "addressText": "云南省昆明市官渡区环城东路与东风东路交汇董家湾片区",
+          "start": 95.5,
+          "end": 113.5,
+          "posterSecond": 99,
+          "summary": "打卡董家湾小吃街薄皮糯弹的香葱炒肉小卷粉（配灵魂蘸水）与隔壁热乎绵密的鲜奶米布，奶香米香浓郁。",
+          "coordinates": [
+            102.733,
+            25.0396
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "官渡区 · 环城东路董家湾片区",
+            "basis": "video-district-collection",
+            "branchMatch": "exact",
+            "note": "原片96–113s明示董家湾小吃街小卷粉及隔壁鲜奶米布，与「小兰的云南旅行日记」董家湾小吃街合用同一点位。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1484808152,
+              "name": "环城东路",
+              "url": "https://www.openstreetmap.org/way/1484808152",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 2029816206
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-miaojiangele-puermixian",
+          "name": "普洱风味小锅米线（未露店名）",
+          "category": "云南米线 / 小锅米线",
+          "addressText": null,
+          "start": 113.5,
+          "end": 125.5,
+          "posterSecond": 117,
+          "summary": "番茄酸菜肉末加一大勺芝麻花生碎、辣油与薄荷叶的普洱风味小锅米线（原片未露门头与街区，暂留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "530100",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-miaojiangele-niucaiguan",
+          "name": "昆明黄牛肉牛菜馆（未露店名）",
+          "category": "清真牛菜 / 牛肉火锅",
+          "addressText": null,
+          "start": 125.5,
+          "end": 138.5,
+          "posterSecond": 131,
+          "summary": "黄膘牛胸壮凉片牛油香浓郁，配小黄牛雪花涮酸菜锅（原片未露门头与街区，暂留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "530100",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-miaojiangele-laoxiangmianguan",
+          "name": "老巷30年老字号卤面馆（未露店名）",
+          "category": "云南面馆 / 卤面",
+          "addressText": null,
+          "start": 138.5,
+          "end": 150.5,
+          "posterSecond": 144,
+          "summary": "深巷排队30年老字号面馆，咸甜口卤面额外加8元肥肠，面条筋道爽滑（原片未露完整店名，暂留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "530100",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-miaojiangele-babajuan",
+          "name": "稀豆粉粑粑卷（未露店名）",
+          "category": "云南小吃 / 粑粑卷",
+          "addressText": null,
+          "start": 150.5,
+          "end": 161.5,
+          "posterSecond": 158,
+          "summary": "饵块、稀豆粉、牛扒呼叠加咸蛋黄和油条卷进面饼的云南特色粑粑卷（原片未露门头与街区，暂留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "530100",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-miaojiangele-dianweixiaochao",
+          "name": "深巷明档云南滇味小炒（未露店名）",
+          "category": "云南家常菜 / 野生菌",
+          "addressText": null,
+          "start": 161.5,
+          "end": 173.5,
+          "posterSecond": 166,
+          "summary": "藏在老巷里的明档点菜滇味小炒馆，打卡见手青等云南特色小炒（原片未露门头与街区，暂留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "530100",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-miaojiangele-datongguo",
+          "name": "个旧大铜锅过桥米线（未露完整店名）",
+          "category": "云南米线 / 过桥米线",
+          "addressText": null,
+          "start": 173.5,
+          "end": 185.5,
+          "posterSecond": 178,
+          "summary": "十几个帽子任选、大铜锅舀鸡汤现烫米线米干的个旧风味过桥米线（原片未露完整店名与街区，暂留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "530100",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-miaojiangele-meiguibeiguo",
+          "name": "玫瑰贝果与云南烧烤（未露店名）",
+          "category": "烘焙甜品 / 云南烧烤",
+          "addressText": null,
+          "start": 185.5,
+          "end": 190,
+          "posterSecond": 187,
+          "summary": "以玫瑰乳酪贝果与炭火云南烧烤为三天两晚昆明行收尾（原片未露店名与街区，暂留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "530100",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        }
+      ]
+    },
+    {
+      "id": "km-yingyingchibubao-7625988609283849123",
+      "author": "盈盈吃不饱🍖",
+      "title": "极限48小时逛吃昆明！三天打卡25家美食！ #不减肥一天吃什么 #昆明 #昆明美食 #爱吃食物的小女孩 #云南昆明 #2026云南消费券",
+      "url": "https://www.douyin.com/video/7625988609283849123",
+      "shareURL": "https://v.douyin.com/ybG8mm9rZJ0/",
+      "publishedOn": "2026-04-07",
+      "durationSeconds": 724.43,
+      "sourceSHA256": "36c62a3bfee2aa4b94750ba6275471fa69fe7adfff0e73d345fb8d03db0b8489",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片实拍极限48小时三天打卡昆明25家美食，含19处主城在图门店、1处呈贡马金铺范围外总店（邱记老坛酸菜牛肉火锅保留真实坐标不夹边界）与5处未露固定门头/流动摊条目（诚实留视频库）。",
+      "segments": [
+        {
+          "id": "km-yingyingchibubao-lincangwacai",
+          "name": "临沧佤菜（北京路颐高店）",
+          "category": "云南特色菜 / 临沧佤菜",
+          "addressText": "云南省昆明市盘龙区北京路颐高数码中心B座片区（近火车北站）",
+          "start": 24.5,
+          "end": 73.5,
+          "posterSecond": 42,
+          "summary": "人气临沧佤味餐馆，必点软烂鲜香鸡肉烂饭46元、脆爽酸甜芒果炒牛肉45元与酸辣下饭野番茄烩鱼48元。",
+          "coordinates": [
+            102.720037,
+            25.065014
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "盘龙区 · 北京路颐高数码片区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片25s实拍「临沧佤菜」门头及73s小票，按 OSM 颐高数码（way/1137593362）路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 97047554,
+              "name": "金华路",
+              "url": "https://www.openstreetmap.org/way/97047554",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 1124233567
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-xiangzichapu",
+          "name": "象子茶铺·黄油红糖普洱（未露分店）",
+          "category": "云南茶饮 / 奶茶",
+          "addressText": null,
+          "start": 73.5,
+          "end": 81.5,
+          "posterSecond": 76,
+          "summary": "少冰五分糖黄油红糖普洱，茶香奶香浓郁（原片仅见杯身未露分店门头，暂留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "530100",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-qiujihuoguo",
+          "name": "邱记老坛酸菜牛肉火锅（马金铺总店）",
+          "category": "云南火锅 / 酸菜牛肉",
+          "addressText": "云南省昆明市呈贡区马金铺街道（主城范围外）",
+          "start": 109,
+          "end": 153.5,
+          "posterSecond": 122,
+          "summary": "呈贡马金铺总店，牛肉120元/公斤份量扎实大片细嫩，酸菜锅底麻辣微酸够味，另点午餐肉15元与饵块4元（位于当前主城底图范围外，保留真实坐标）。",
+          "coordinates": [
+            102.804355,
+            24.788485
+          ],
+          "locationStatus": "out-of-bounds",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "呈贡区 · 马金铺街道（主城范围外）",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片明示邱记老坛酸菜牛肉火锅马金铺总店且离市区较远，按 OSM 马金铺街道（node/2299408295）保留真实 WGS84 坐标，不强行夹回主城边界。",
+            "reviewedOn": "2026-11-29"
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-zhengquandasha",
+          "name": "证券大厦停车场门口洋芋丝鸡蛋饼",
+          "category": "昆明早餐 / 街头小吃",
+          "addressText": "云南省昆明市官渡区春城路62号证券大厦停车场门口",
+          "start": 153.5,
+          "end": 180,
+          "posterSecond": 166,
+          "summary": "昆明人上学记忆里的早餐，5元洋芋丝鸡蛋饼加肉肠鸡柳共10元，现煎包进薄透明饼皮锅气十足。",
+          "coordinates": [
+            102.723592,
+            25.03168
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "官渡区 · 春城路证券大厦",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片154s实拍「证券大厦附楼」门牌并明示在证券大厦停车场门口购买，按 OSM 证券大厦（way/478396273）路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 35843453,
+              "name": "春城路",
+              "url": "https://www.openstreetmap.org/way/35843453",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 1923964435
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-xiaobanqiao",
+          "name": "小板桥旧货市场巷子豆花米线",
+          "category": "云南米线 / 豆花米线",
+          "addressText": "云南省昆明市官渡区小板桥街道旧货市场对面巷子内",
+          "start": 180,
+          "end": 208,
+          "posterSecond": 192,
+          "summary": "只开到中午的小板桥老巷豆花米线，小碗9元小料丰富配昆明甜酱，豆花嫩滑入口即化。",
+          "coordinates": [
+            102.773,
+            24.9786
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "官渡区 · 小板桥街道",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片180s实拍「小板桥旧货市场」牌楼及对面巷内摊位，按 OSM 小板桥街道核心道路参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1150355613,
+              "name": "珥季路",
+              "url": "https://www.openstreetmap.org/way/1150355613",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 4565280111
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-chunyan",
+          "name": "春燕小锅米线（官渡古镇）",
+          "category": "云南米线 / 臭豆腐小锅米线",
+          "addressText": "云南省昆明市官渡区官渡古镇（芳香小吃隔壁）",
+          "start": 208,
+          "end": 242.5,
+          "posterSecond": 220,
+          "summary": "官渡古镇单锅现煮小锅米线，12元小碗臭豆腐粗米线绵密鲜香，配酥脆油条泡汤爆汁。",
+          "coordinates": [
+            102.7556,
+            24.9598
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "官渡区 · 官渡古镇核心区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片210s实拍「春燕小锅米线」价目表并明示在官渡古镇芳香小吃隔壁，按 OSM 官渡古镇路网参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1150355597,
+              "name": "OSM pedestrian #1150355597",
+              "url": "https://www.openstreetmap.org/way/1150355597",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 10701167959
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-sujibaba",
+          "name": "苏记粑粑（官渡古镇）",
+          "category": "传统小吃 / 官渡粑粑",
+          "addressText": "云南省昆明市官渡区官渡古镇（春燕小锅米线隔壁）",
+          "start": 242.5,
+          "end": 255,
+          "posterSecond": 246,
+          "summary": "官渡古镇现烤官渡粑粑，胡麻口味3元一个，外皮厚实筋道、馅料饱满麦香浓郁。",
+          "coordinates": [
+            102.7558,
+            24.96
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "官渡区 · 官渡古镇核心区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片243s明示在春燕小锅米线隔壁购买「苏记粑粑」，按 OSM 官渡古镇路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 100462127,
+              "name": "OSM residential #100462127",
+              "url": "https://www.openstreetmap.org/way/100462127",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 485596391
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-qilindakoucha",
+          "name": "麒麟大口茶（官渡古镇店）",
+          "category": "云南茶饮 / 糯米香柠檬茶",
+          "addressText": "云南省昆明市官渡区官渡古镇内",
+          "start": 255,
+          "end": 266,
+          "posterSecond": 257,
+          "summary": "官渡古镇云南本土茶饮，招牌糯米香柠檬茶少冰少糖清新上头。",
+          "coordinates": [
+            102.7552,
+            24.9595
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "官渡区 · 官渡古镇核心区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片255s实拍古镇青瓦屋檐下「麒麟大口茶」门头，按 OSM 官渡古镇路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 533088579,
+              "name": "状元街",
+              "url": "https://www.openstreetmap.org/way/533088579",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 5172348157
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-dingji",
+          "name": "丁记面馆（凤凰巷）",
+          "category": "云南面馆 / 昆明卤面",
+          "addressText": "云南省昆明市盘龙区凤凰巷（凤凰新村片区）",
+          "start": 266,
+          "end": 297,
+          "posterSecond": 274,
+          "summary": "排队爆满的老牌面馆，小小碗卤面4元，加软糯肥肠8元、Q弹肉皮5元，甜咸卤汁浓郁挂面。",
+          "coordinates": [
+            102.719416,
+            25.050305
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "盘龙区 · 凤凰巷",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片266s实拍「丁记面馆」红色门头与价目表，按 OSM 凤凰巷（way/37275997）路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 37275997,
+              "name": "凤凰巷",
+              "url": "https://www.openstreetmap.org/way/37275997",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 10301781787
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-weiqianduo",
+          "name": "味千多烘焙（双龙商场店）",
+          "category": "本地烘焙 / 云腿小饼",
+          "addressText": "云南省昆明市官渡区永善路1号双龙商场片区",
+          "start": 297,
+          "end": 342,
+          "posterSecond": 306,
+          "summary": "昆明高性价比老牌烘焙，满层蓝莓慕斯蛋糕15元、麻薯球5个2.3元、奶香片与60元/斤酥香云腿小饼。",
+          "coordinates": [
+            102.717455,
+            25.026106
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "官渡区 · 永善路双龙商场",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片297s实拍「味千多」门头，按 OSM 双龙商场（way/958851752）与永善路参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1149370510,
+              "name": "明通路",
+              "url": "https://www.openstreetmap.org/way/1149370510",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 12050457363
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-desanpang",
+          "name": "双河湾德三胖烧鸡",
+          "category": "傣味烧烤 / 德宏风味",
+          "addressText": "云南省昆明市西山区广福路与前兴路交汇处双河湾片区",
+          "start": 342,
+          "end": 399,
+          "posterSecond": 361,
+          "summary": "德宏芒市傣味烧烤，1元一串牛肉/鸡脖子/小瓜、20元剪开烤鸡腿与4元泼水粑粑，配小米辣与腌菜膏蘸水共64元。",
+          "coordinates": [
+            102.704577,
+            24.982164
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西山区 · 前兴路广福路双河湾",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片342s实拍「德三胖烧烤主菜单」并明示双河湾德三胖烧鸡，按 OSM 前兴路口（广福路）路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1583172124,
+              "name": "广福路",
+              "url": "https://www.openstreetmap.org/way/1583172124",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 2123170398
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-hongsan",
+          "name": "红伞嬢嬢烧饵块（流动红伞摊位）",
+          "category": "昆明早餐 / 烧饵块",
+          "addressText": null,
+          "start": 399,
+          "end": 423,
+          "posterSecond": 406,
+          "summary": "4.5元一份花生香甜酱给超足的街头红伞炭烤烧饵块裹油条，软糯不粘牙（街头红伞流动摊位未露固定门牌，暂留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "530100",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-jinmazhengchang",
+          "name": "金马正昌果品市场",
+          "category": "水果批发市场 / 云南水果",
+          "addressText": "云南省昆明市官渡区金马路（近地铁4号线菊华站）",
+          "start": 423,
+          "end": 432,
+          "posterSecond": 426,
+          "summary": "云南大型专业水果批发市场，满街云南蓝莓批发与按公斤售卖的新鲜榴莲。",
+          "coordinates": [
+            102.752542,
+            25.02712
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "官渡区 · 金马路菊华片区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片424s实拍「昆明市金马正昌果品市场」大门，按 OSM 金马正昌果品市场（way/1243966460）路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1488688777,
+              "name": "金马路",
+              "url": "https://www.openstreetmap.org/way/1488688777",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 2125822888
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-shuncaiyuan",
+          "name": "顺财园牛菜馆（金瓦路店）",
+          "category": "清真牛菜 / 滇味炒菜",
+          "addressText": "云南省昆明市盘龙区金瓦路968号",
+          "start": 432,
+          "end": 510,
+          "posterSecond": 446,
+          "summary": "明档看菜点菜的老牌清真牛菜馆，必点牛肉冷片32元配甜酱、老奶洋芋15元、茴蒿臭豆腐16元、红烧牛肉42元与棠梨花炒腌菜18元，还送免费清汤。",
+          "coordinates": [
+            102.77417,
+            25.051984
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "盘龙区 · 金瓦路",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片432s实拍「顺财园牛菜馆」绿色门头，按 OSM 金瓦路路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 460949539,
+              "name": "金瓦路",
+              "url": "https://www.openstreetmap.org/way/460949539",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 9771211562
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-duanjimei",
+          "name": "段继美炸洋芋（盘龙小学旁）",
+          "category": "云南小吃 / 炸洋芋",
+          "addressText": "云南省昆明市盘龙区人民东路164号（盘龙小学旁巷子内）",
+          "start": 510,
+          "end": 528,
+          "posterSecond": 517,
+          "summary": "5元满满一大份的口碑炸洋芋，软糯外脆裹满麻辣撒粉，加入新鲜芹菜碎点睛解腻。",
+          "coordinates": [
+            102.7244,
+            25.0465
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "盘龙区 · 人民东路盘龙小学旁",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片511s实拍「段继美炸洋芋」红色门头，按 OSM 盘龙小学（way/1272209771）及人民东路路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1485863423,
+              "name": "白塔路",
+              "url": "https://www.openstreetmap.org/way/1485863423",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 4565188231
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-cuimanlong",
+          "name": "翠满珑破酥包（人民东路店）",
+          "category": "云南点心 / 破酥包",
+          "addressText": "云南省昆明市盘龙区人民东路174号（段继美炸洋芋附近）",
+          "start": 528,
+          "end": 540,
+          "posterSecond": 533,
+          "summary": "就在段继美附近的现蒸破酥包，花生糖腿6元咸甜交融、香菇鲜肉4元菌香浓郁。",
+          "coordinates": [
+            102.7249,
+            25.0462
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "盘龙区 · 人民东路",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片529s明示在段继美附近「翠满珑」购买破酥包，对应人民东路174号门店，按 OSM 人民东路路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1485863423,
+              "name": "白塔路",
+              "url": "https://www.openstreetmap.org/way/1485863423",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 4565188231
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-wusalajia",
+          "name": "乌撒辣家羊肉米线·小卷粉（未露街区）",
+          "category": "云南小吃 / 越南小卷粉",
+          "addressText": null,
+          "start": 540,
+          "end": 558,
+          "posterSecond": 546,
+          "summary": "12元小份四口味现蒸薄皮小卷粉（芹菜肉末、木耳芽菜、香菇、葱花肉末），蘸酸辣料汁开胃（原片未露街区门牌，暂留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "530100",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-saerwaduo",
+          "name": "萨尔瓦多（文化巷店）",
+          "category": "咖啡馆 / 手工冰淇淋",
+          "addressText": "云南省昆明市五华区文化巷76号",
+          "start": 558,
+          "end": 573,
+          "posterSecond": 562,
+          "summary": "文化巷经典老牌西餐咖啡馆，招牌杏仁太妃糖手工冰淇淋单球16元，满口酥脆杏仁与焦香太妃糖。",
+          "coordinates": [
+            102.697213,
+            25.054065
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "五华区 · 文化巷",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片559s实拍「Salvadors 萨尔瓦多」门头与冰淇淋价目牌，对应 OSM 精确节点萨尔瓦多（node/419787906）。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 323412623,
+              "name": "文化巷",
+              "url": "https://www.openstreetmap.org/way/323412623",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 7301548691
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-douxiangyuan",
+          "name": "豆香园（龙翔街店）",
+          "category": "云南小吃 / 老牌豆花米线",
+          "addressText": "云南省昆明市五华区龙翔街15号（近翠湖/讲武堂）",
+          "start": 573,
+          "end": 588,
+          "posterSecond": 583,
+          "summary": "二十年专注云南小吃的老牌店铺，冰豆浆4元清甜豆香浓郁，店内也售豆花米线与豆浆糯米饭。",
+          "coordinates": [
+            102.695758,
+            25.053495
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "五华区 · 龙翔街翠湖西侧",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片583s实拍「豆香园 二十年专注云南小吃」招牌，按 OSM 龙翔街（way/1333225066）路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 123285985,
+              "name": "东风西路",
+              "url": "https://www.openstreetmap.org/way/123285985",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 260784774
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-babagels",
+          "name": "BA BON.APPÉTIT 玫瑰花贝果（翠湖片区）",
+          "category": "网红烘焙 / 玫瑰贝果",
+          "addressText": "云南省昆明市五华区翠湖东门与黄公东街片区",
+          "start": 591,
+          "end": 606,
+          "posterSecond": 596,
+          "summary": "翠湖与黄公东街散步打卡的18.8元玫瑰花碱水贝果，外皮脆韧内里Q弹，绵密乳酪裹满鲜玫瑰花瓣。",
+          "coordinates": [
+            102.704062,
+            25.0483
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "五华区 · 翠湖 / 黄公东街",
+            "basis": "video-address",
+            "branchMatch": "candidate",
+            "note": "原片591–596s翠湖黄公东街漫步后实拍 BA 纸袋与玫瑰花贝果，按 OSM 黄公东街（way/33860092）翠湖片区参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1456457955,
+              "name": "翠湖城市绿道",
+              "url": "https://www.openstreetmap.org/way/1456457955",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 13359196217
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-shangshanhecha",
+          "name": "上山喝茶（翠湖南路 / 老街片区）",
+          "category": "云南茶饮 / 滇红拿铁",
+          "addressText": "云南省昆明市五华区翠湖南路及昆明老街片区",
+          "start": 606,
+          "end": 612,
+          "posterSecond": 608,
+          "summary": "昆明本土东方茶饮空间，点单少冰少糖滇红拿铁，茶香比奶味更突出清爽。",
+          "coordinates": [
+            102.7028,
+            25.0488
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "五华区 · 翠湖南路片区",
+            "basis": "video-address",
+            "branchMatch": "candidate",
+            "note": "原片607s实拍「上山喝茶」门头，紧接翠湖黄公东街路线，按 OSM 翠湖南路片区参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 126073427,
+              "name": "翠湖南路",
+              "url": "https://www.openstreetmap.org/way/126073427",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 13434103698
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-xianhuabing",
+          "name": "花满楼与嘉华现烤鲜花饼对比（未露分店）",
+          "category": "云南伴手礼 / 鲜花饼",
+          "addressText": null,
+          "start": 612,
+          "end": 633,
+          "posterSecond": 618,
+          "summary": "实测对比花满楼（5.5元）与嘉华（5元）现烤鲜花饼及云腿鲜花饼，花瓣清晰花香浓郁（原片未露具体分店门头，不强行同名归并）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "530100",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-yunping",
+          "name": "云平风味园（护国路店）",
+          "category": "老字号小吃 / 鲜奶米布",
+          "addressText": "云南省昆明市五华区护国路35-39号（近宝善街口）",
+          "start": 633,
+          "end": 648,
+          "posterSecond": 639,
+          "summary": "昆明30年老店，招牌鲜奶米布由大米浆与牛奶熬制，口感丝滑浓厚醇香，另有罐罐米线与豆面汤圆。",
+          "coordinates": [
+            102.7136,
+            25.0392
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "五华区 · 护国路宝善街口",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片634s实拍「云平风味园 30年老店」门头及完整价目表，按 OSM 护国路（宝善街口）路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 460943320,
+              "name": "护国路",
+              "url": "https://www.openstreetmap.org/way/460943320",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 13624574659
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-midou",
+          "name": "米兜紫米露（未露分店）",
+          "category": "云南甜饮 / 紫米露",
+          "addressText": null,
+          "start": 652.5,
+          "end": 657,
+          "posterSecond": 654,
+          "summary": "紫米软糯不夹生的云南特色紫米露（原片仅见杯身未露分店街区，暂留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "530100",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-yingyingchibubao-huifengshaokao",
+          "name": "会丰烧烤（牛街庄店）",
+          "category": "昆明烧烤 / 深夜夜宵",
+          "addressText": "云南省昆明市官渡区牛街庄（地铁4号线牛街庄站B口旁）",
+          "start": 657,
+          "end": 720,
+          "posterSecond": 686,
+          "summary": "牛街庄老牌自助烤昆明传统烧烤，腌制蒜香牛肉30元、五花肉30元、爆浆包浆豆腐5元、焦香猪蹄25元共95元，门口还有15元椰奶绿豆双拼冰沙。",
+          "coordinates": [
+            102.777121,
+            25.008573
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "官渡区 · 地铁牛街庄站B口",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片658s实拍「牛街庄站 B出入口」及661s会丰烧烤，按 OSM 牛街庄站（node/13536002156）路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 667173250,
+              "name": "贵昆公路",
+              "url": "https://www.openstreetmap.org/way/667173250",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 13324432962
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        }
+      ]
+    },
+    {
+      "id": "km-guangchixiaozhuzhu-7558678990500777242",
+      "author": "逛吃小猪猪",
+      "title": "【逛吃昆明】这就是凹糟小馆？一百多吃了13个菜，跟搂席似的！ #寻味烟火气 #交出你的宝藏烟火小店 #昆明美食 #云南美食",
+      "url": "https://www.douyin.com/video/7558678990500777242",
+      "shareURL": "https://v.douyin.com/bmMSs-Hqtkk/",
+      "publishedOn": "2025-10-08",
+      "durationSeconds": 485.07,
+      "sourceSHA256": "cbef96a550a6adb3c34d857ed61f875d82ea977a7bb17c3226288432e087ce66",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2025年原片全程深度探店昆明知名凹糟馆子「桂春小吃」，24s实拍「桂春小吃」门头、478s实拍134元13道菜账单；全片已补齐2025年 footageNote。",
+      "segments": [
+        {
+          "id": "km-guangchixiaozhuzhu-guichun",
+          "name": "桂春小吃（菱角塘路丰宁小区）",
+          "category": "昆明凹糟馆 / 平价滇味小炒",
+          "addressText": "云南省昆明市五华区菱角塘路丰宁小区二号院内",
+          "start": 18,
+          "end": 484,
+          "posterSecond": 66,
+          "summary": "134元吃满13道菜的昆明口碑凹糟小馆（晚5点开门即排长队），招牌蒜苗炒臭豆腐、蒸臭豆腐、干焙洋芋丝、老奶洋芋四季豆、薄荷炸排骨、红三剁、黑三剁与5元蒸肉饼极具烟火气。",
+          "coordinates": [
+            102.673,
+            25.051
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "五华区 · 菱角塘路丰宁小区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片24s实拍「桂春小吃」门头与周边社区街景，按 OSM 菱角塘路（way/37519825）及丰宁小区路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 37519825,
+              "name": "菱角塘路",
+              "url": "https://www.openstreetmap.org/way/37519825",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 6413830240
+            }
+          },
+          "footageNote": "2025年原视频 · 营业情况、菜价及排队请以到店最新为准。"
+        }
+      ]
+    },
+    {
+      "id": "km-didizaididi-7581801731781807418",
+      "author": "迪迪仔didi",
+      "title": "分享昆明老街本地人会吃的几家宝藏小店#昆明老街#昆明老街美食推荐 #昆明老街美食攻略 #昆明老街美食 #2026云南消费券",
+      "url": "https://www.douyin.com/video/7581801731781807418",
+      "shareURL": "https://v.douyin.com/jTYxTq-hoaU/",
+      "publishedOn": "2025-12-09",
+      "durationSeconds": 144.06,
+      "sourceSHA256": "dc5da719a6bd586ba7f6e9b84ddc40c4f4c213231626284c66d358cffbe905d1",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2025年原片实拍昆明老街从星巴克入口沿街打卡的10家宝藏小店（含片尾143s完整9店清单及126s实拍「攸云山·云南泡鲁达」门头）；全部10段已补齐2025年 footageNote。",
+      "segments": [
+        {
+          "id": "km-didizaididi-kaochang",
+          "name": "文化巷烤肠（昆明老街店）",
+          "category": "老街小吃 / 纯肉烤肠",
+          "addressText": "云南省昆明市五华区昆明老街（星巴克入口往下）",
+          "start": 4.5,
+          "end": 12.5,
+          "posterSecond": 9,
+          "summary": "从文林巷/文化巷搬至昆明老街多年的纯肉烤肠老店，有甜咸两种口味。",
+          "coordinates": [
+            102.7072,
+            25.0428
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "五华区 · 昆明老街北段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片5s明示昆明老街星巴克入口往下第一家，片尾143s列明「文化巷烤肠」，按 OSM 昆明老街（way/245760335）步行街参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 37516624,
+              "name": "文明街",
+              "url": "https://www.openstreetmap.org/way/37516624",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 439175266
+            }
+          },
+          "footageNote": "2025年原视频 · 营业情况、菜价及排队请以到店最新为准。"
+        },
+        {
+          "id": "km-didizaididi-duodeali",
+          "name": "朵德·阿里烤肉（昆明老街店）",
+          "category": "老街小吃 / 炭火烤牛肉串",
+          "addressText": "云南省昆明市五华区昆明老街（文化巷烤肠旁）",
+          "start": 12.5,
+          "end": 22.5,
+          "posterSecond": 17,
+          "summary": "开在烤肠店内的多年炭火明火烤牛肉串老店，外层焦香充满炭火风味。",
+          "coordinates": [
+            102.7073,
+            25.0425
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "五华区 · 昆明老街",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片13s实拍「朵德·阿里烤肉」招牌并列于片尾清单，按 OSM 昆明老街步行街参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 37516624,
+              "name": "文明街",
+              "url": "https://www.openstreetmap.org/way/37516624",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 439175266
+            }
+          },
+          "footageNote": "2025年原视频 · 营业情况、菜价及排队请以到店最新为准。"
+        },
+        {
+          "id": "km-didizaididi-manmanjuan",
+          "name": "曼曼卷（昆明老街店）",
+          "category": "云南小吃 / 稀豆粉粑粑卷",
+          "addressText": "云南省昆明市五华区昆明老街",
+          "start": 22.5,
+          "end": 42.5,
+          "posterSecond": 35,
+          "summary": "招牌临沧稀豆粉粑粑卷，烤饵块裹满牛肝菌或烤牛胸膘稀豆粉、花生碎、香菜与辣椒，口感层次丰富。",
+          "coordinates": [
+            102.7074,
+            25.0422
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "五华区 · 昆明老街",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片23s实拍「稀豆粉粑粑卷」门头并于片尾列明「曼曼卷」，按 OSM 文明街/昆明老街路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 37516624,
+              "name": "文明街",
+              "url": "https://www.openstreetmap.org/way/37516624",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 13769279461
+            }
+          },
+          "footageNote": "2025年原视频 · 营业情况、菜价及排队请以到店最新为准。"
+        },
+        {
+          "id": "km-didizaididi-nashannaduo",
+          "name": "那山那朵烤菌子（昆明老街店）",
+          "category": "云南特色 / 烤菌子与昆虫",
+          "addressText": "云南省昆明市五华区昆明老街（曼曼卷隔壁）",
+          "start": 42.5,
+          "end": 58.5,
+          "posterSecond": 54,
+          "summary": "距曼曼卷不足一米的云南特色小吃摊，除昆虫拼盘外，甜脆烤菌子与口蘑虾滑颇受好评。",
+          "coordinates": [
+            102.7075,
+            25.042
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "五华区 · 昆明老街",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片43s明示距曼曼卷不到一米，片尾列明「那山那朵烤菌子」，按 OSM 文明街/昆明老街路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1187794089,
+              "name": "大银柜巷",
+              "url": "https://www.openstreetmap.org/way/1187794089",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 11029669142
+            }
+          },
+          "footageNote": "2025年原视频 · 营业情况、菜价及排队请以到店最新为准。"
+        },
+        {
+          "id": "km-didizaididi-nainai",
+          "name": "奶奶做的千层酥（昆明老街店）",
+          "category": "老街点心 / 手工千层酥",
+          "addressText": "云南省昆明市五华区昆明老街",
+          "start": 58.5,
+          "end": 70.5,
+          "posterSecond": 63,
+          "summary": "昆明老街手工现做千层酥，芋蓉咸蛋黄酥与流心酥外皮酥脆不腻，适合带作伴手礼。",
+          "coordinates": [
+            102.7072,
+            25.0417
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "五华区 · 昆明老街",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片59–69s实拍「奶奶做的千层酥」柜台并于片尾列明，按 OSM 文明街路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 37516624,
+              "name": "文明街",
+              "url": "https://www.openstreetmap.org/way/37516624",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 13769279466
+            }
+          },
+          "footageNote": "2025年原视频 · 营业情况、菜价及排队请以到店最新为准。"
+        },
+        {
+          "id": "km-didizaididi-rexi",
+          "name": "热喜大理手作美食坊（昆明老街店）",
+          "category": "云南小吃 / 手作甜品与烧饵块",
+          "addressText": "云南省昆明市五华区昆明老街",
+          "start": 70.5,
+          "end": 88.5,
+          "posterSecond": 81,
+          "summary": "可做4拼口味裹豆面的大理手作甜品，以及肉酱加烤肠甜咸酱的米香烧饵块。",
+          "coordinates": [
+            102.707,
+            25.0414
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "五华区 · 昆明老街景星街",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片71–88s实拍并在片尾143s列明「热喜大理手作美食坊」，按 OSM 景星街路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 751763740,
+              "name": "景学巷",
+              "url": "https://www.openstreetmap.org/way/751763740",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 13769279491
+            }
+          },
+          "footageNote": "2025年原视频 · 营业情况、菜价及排队请以到店最新为准。"
+        },
+        {
+          "id": "km-didizaididi-shangdai",
+          "name": "上傣傣味小吃（昆明老街店）",
+          "category": "傣味凉拌 / 舂鸡脚",
+          "addressText": "云南省昆明市五华区昆明老街",
+          "start": 88.5,
+          "end": 108.5,
+          "posterSecond": 95,
+          "summary": "主打傣味凉拌小店，45元跳跳虾与现场猛舂的青柠胡辣椒无骨鸡爪佐料扎实、酸辣平衡。",
+          "coordinates": [
+            102.7068,
+            25.0411
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "五华区 · 昆明老街景星街",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片89s实拍傣味凉拌摊位并在片尾143s列明「上傣傣味小吃」，按 OSM 景星街路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 751763740,
+              "name": "景学巷",
+              "url": "https://www.openstreetmap.org/way/751763740",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 13769279486
+            }
+          },
+          "footageNote": "2025年原视频 · 营业情况、菜价及排队请以到店最新为准。"
+        },
+        {
+          "id": "km-didizaididi-huamanlou",
+          "name": "花满楼鲜花饼甄选工坊（昆明老街店）",
+          "category": "云南伴手礼 / 现烤鲜花饼",
+          "addressText": "云南省昆明市五华区昆明老街景星街片区",
+          "start": 108.5,
+          "end": 122,
+          "posterSecond": 114,
+          "summary": "昆明老街门店现烤鲜花饼（认准7天短保质期款），推荐玫瑰火腿与玫瑰蛋黄酥。",
+          "coordinates": [
+            102.707347,
+            25.041234
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "五华区 · 昆明老街花满楼",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片113s实拍「花满楼鲜花饼甄选工坊」门头，对应 OSM 精确节点花满楼鲜花饼甄选工坊（node/6865788251）。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 37516624,
+              "name": "文明街",
+              "url": "https://www.openstreetmap.org/way/37516624",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 439175265
+            }
+          },
+          "footageNote": "2025年原视频 · 营业情况、菜价及排队请以到店最新为准。"
+        },
+        {
+          "id": "km-didizaididi-youyunshan",
+          "name": "攸云山·云南泡鲁达（昆明老街店）",
+          "category": "云南甜品 / 泡鲁达糖水",
+          "addressText": "云南省昆明市五华区昆明老街",
+          "start": 122,
+          "end": 131.5,
+          "posterSecond": 124,
+          "summary": "清爽不甜腻的云南泡鲁达与小糖水小店，推荐坐二楼临窗位赏昆明老街树影街景。",
+          "coordinates": [
+            102.7077,
+            25.0429
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "五华区 · 昆明老街钱王街",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片126s清晰实拍「攸云山·云南泡鲁达开创者」门头招牌及二楼窗景，按 OSM 钱王街（way/709204360）参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 709204360,
+              "name": "钱王街",
+              "url": "https://www.openstreetmap.org/way/709204360",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 6665411820
+            }
+          },
+          "footageNote": "2025年原视频 · 营业情况、菜价及排队请以到店最新为准。"
+        },
+        {
+          "id": "km-didizaididi-yunqiye",
+          "name": "云七爷舂料小锅米线（昆明老街店）",
+          "category": "云南米线 / 舂料小锅米线",
+          "addressText": "云南省昆明市五华区昆明老街",
+          "start": 131.5,
+          "end": 142.5,
+          "posterSecond": 136,
+          "summary": "特色炸拌三拼与加入舂料肉饼的酸辣青柠风味小锅米线，爽滑开胃。",
+          "coordinates": [
+            102.7079,
+            25.0426
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "五华区 · 昆明老街光华街",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片132–142s实拍并在片尾143s列明「云七爷舂料小锅米线」，按 OSM 光华街路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1445929893,
+              "name": "光华街",
+              "url": "https://www.openstreetmap.org/way/1445929893",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 13266470415
+            }
+          },
+          "footageNote": "2025年原视频 · 营业情况、菜价及排队请以到店最新为准。"
+        }
+      ]
+    },
+    {
+      "id": "km-geixiaoliuliuyikou-7636280004591053243",
+      "author": "给小刘留一口",
+      "title": "昆明夜市🔥贼热闹街头炫到街尾太好吃了🥰 #特色小吃 #夜市美食 #抖音美食分享 #昆明美食 #特色美食小吃",
+      "url": "https://www.douyin.com/video/7636280004591053243",
+      "shareURL": "https://v.douyin.com/vZ85wdp6T2I/",
+      "publishedOn": "2026-05-08",
+      "durationSeconds": 231.1,
+      "sourceSHA256": "76ef902cee75976793dfdbbc17500bc1a7717337a0a6306e8e8609413a6b5167",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片全程实拍昆明最大夜市「双桥夜市」从街头吃到街尾（炸洋芋、云南大蓝莓、黑松露火腿菌子炒饭、卤鸡米线、青木瓜丝舂鸡脚、铜锅洋芋焖饭、毛豆腐、烤洋芋凉山汉堡与9.9元椰子），与「小兰的云南旅行日记」归并合用双桥夜市一点。",
+      "segments": [
+        {
+          "id": "km-geixiaoliuliuyikou-shuangqiao",
+          "name": "双桥夜市",
+          "category": "街区合集 / 昆明大型夜市",
+          "addressText": "云南省昆明市官渡区关上街道双桥村（近地铁福德站/双桥路口）",
+          "start": 10,
+          "end": 230.5,
+          "posterSecond": 35,
+          "summary": "昆明超热闹大型夜市街头吃到街尾实录：酸辣番茄酱炸洋芋、30元大盒蓝莓、黑松露火腿菌子炒饭、鸡汤卤鸡米线、青木瓜丝舂鸡脚、15元小菜不限量铜锅洋芋焖饭、毛豆腐与凉山汉堡烤洋芋。",
+          "coordinates": [
+            102.732269,
+            25.00766
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "官渡区 · 关上双桥村夜市",
+            "basis": "video-district-collection",
+            "branchMatch": "exact",
+            "note": "原片11–14s实拍「双桥美食」招牌并明示逛双桥夜市，按 OSM 双桥村（node/12260875129）参照落点，与「小兰的云南旅行日记」共点归并。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1149809787,
+              "name": "OSM tertiary #1149809787",
+              "url": "https://www.openstreetmap.org/way/1149809787",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 11681056054
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        }
+      ]
+    },
+    {
+      "id": "km-xiaolanyunnan-7621752106882524539",
+      "author": "小兰的云南旅行日记",
+      "title": "来昆明要去的8条超热闹小吃街！吃货直接冲！#云南 #云南美食 #昆明 #昆明小吃街 #官渡古镇",
+      "url": "https://www.douyin.com/video/7621752106882524539",
+      "shareURL": "https://v.douyin.com/sUCbp3HgYhA/",
+      "publishedOn": "2026-03-27",
+      "durationSeconds": 109.27,
+      "sourceSHA256": "75aecb65f48f156bbc09708ff2b51c3c8d9db5ee0d27e685ed9df23c7996f4d0",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片清晰盘点昆明8条超热闹小吃街合集（圆西路、双桥夜市、南强夜市、董家湾、官渡古镇、茶马花街、篆新农贸市场、大观商业街），均位于主城边界内；其中双桥夜市与董家湾小吃街分别通过 placeId 实现双博主归并。",
+      "segments": [
+        {
+          "id": "km-xiaolanyunnan-yuanxilu",
+          "name": "圆西路小吃街",
+          "category": "街区合集 / 高校夜宵小吃街",
+          "addressText": "云南省昆明市五华区圆西路（近云南大学/翠湖）",
+          "start": 10,
+          "end": 21,
+          "posterSecond": 14,
+          "summary": "云大旁人气夜宵小吃街，代表档口有大家乐金猪脚、烤猪脑花与东北烤冷面。",
+          "coordinates": [
+            102.703285,
+            25.057507
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "五华区 · 圆西路小吃街",
+            "basis": "video-district-collection",
+            "branchMatch": "exact",
+            "note": "原片11–20s明示「圆西路小吃街」并实拍大家乐金猪脚与烤冷面，按 OSM 圆西路（way/1152830444）参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1152830444,
+              "name": "圆西路",
+              "url": "https://www.openstreetmap.org/way/1152830444",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 10722719167
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-xiaolanyunnan-shuangqiao",
+          "placeId": "km-geixiaoliuliuyikou-shuangqiao",
+          "name": "双桥夜市",
+          "category": "街区合集 / 昆明大型夜市",
+          "addressText": "云南省昆明市官渡区关上街道双桥村（近地铁福德站/双桥路口）",
+          "start": 21,
+          "end": 33,
+          "posterSecond": 26,
+          "summary": "昆明超长烟火气夜市小吃街，汇集酱香饼、菠萝糯米饭、荷包洋芋与铁板鱿鱼。",
+          "coordinates": [
+            102.732269,
+            25.00766
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "官渡区 · 关上双桥村夜市",
+            "basis": "video-district-collection",
+            "branchMatch": "exact",
+            "note": "原片23s明示「双桥夜市小吃街」，通过 placeId 与「给小刘留一口」合用同一双桥夜市点位。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1149809787,
+              "name": "OSM tertiary #1149809787",
+              "url": "https://www.openstreetmap.org/way/1149809787",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 11681056054
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-xiaolanyunnan-nanqiang",
+          "name": "南强夜市（南强街巷）",
+          "category": "街区合集 / 历史街区夜市",
+          "addressText": "云南省昆明市五华区南强街（近南屏街/护国路）",
+          "start": 33,
+          "end": 43,
+          "posterSecond": 35,
+          "summary": "兼具历史韵味与烟火气的市中心步行夜市，边逛老街边打卡各地风味小吃与拌水果。",
+          "coordinates": [
+            102.712548,
+            25.037974
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "五华区 · 南强街巷",
+            "basis": "video-district-collection",
+            "branchMatch": "exact",
+            "note": "原片34s大字标明「南强夜市」，按 OSM 南强集市（way/1249118085）与南强街步行街参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 741938753,
+              "name": "鼎新街",
+              "url": "https://www.openstreetmap.org/way/741938753",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 13420308285
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-xiaolanyunnan-dongjiawan",
+          "placeId": "km-miaojiangele-dongjiawan",
+          "name": "董家湾小吃街",
+          "category": "街区合集 / 昆明老牌小吃街",
+          "addressText": "云南省昆明市官渡区环城东路与东风东路交汇董家湾片区",
+          "start": 43,
+          "end": 53.5,
+          "posterSecond": 48,
+          "summary": "汇集昆明本地与东南亚风味的老牌美食街，推荐董家湾76号李记河口越南小卷粉（香菇木耳馅）与老挝烤肉糯米饭。",
+          "coordinates": [
+            102.733,
+            25.0396
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "官渡区 · 环城东路董家湾片区",
+            "basis": "video-district-collection",
+            "branchMatch": "exact",
+            "note": "原片45–49s明示「昆明董家湾」并实拍董家湾76号越南小卷粉，通过 placeId 与「喵酱饿了」合用同一董家湾小吃街点位。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1484808152,
+              "name": "环城东路",
+              "url": "https://www.openstreetmap.org/way/1484808152",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 2029816206
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-xiaolanyunnan-guandu",
+          "name": "官渡古镇小吃街",
+          "category": "街区合集 / 古镇传统小吃",
+          "addressText": "云南省昆明市官渡区官渡古镇（云秀路/广福路交口）",
+          "start": 53.5,
+          "end": 64.5,
+          "posterSecond": 58,
+          "summary": "本地人常去的古镇美食聚集区，必吃白糖胡麻/花生/玫瑰豆沙官渡粑粑、小锅米线、饵块与煎豆腐。",
+          "coordinates": [
+            102.75547,
+            24.959934
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "官渡区 · 官渡古镇",
+            "basis": "video-district-collection",
+            "branchMatch": "exact",
+            "note": "原片55–63s明示「官渡古镇」街区小吃合集，按 OSM 官渡古镇核心路网参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1150355594,
+              "name": "OSM pedestrian #1150355594",
+              "url": "https://www.openstreetmap.org/way/1150355594",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 10701167951
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-xiaolanyunnan-chamahuajie",
+          "name": "茶马花街",
+          "category": "街区合集 / 西山脚下美食街",
+          "addressText": "云南省昆明市西山区西山风景区山脚茶马花街",
+          "start": 64.5,
+          "end": 76,
+          "posterSecond": 70,
+          "summary": "西山脚下的特色历史文化美食街，现烤牛肉串、香糯米糕、罐烤咖啡与吴家营手工豌豆粉人气颇高。",
+          "coordinates": [
+            102.619792,
+            24.986242
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西山区 · 西山茶马花街",
+            "basis": "video-district-collection",
+            "branchMatch": "exact",
+            "note": "原片65–75s明示「茶马花街」并实拍吴家营豌豆粉等摊位，按 OSM 茶马花街（way/1027264477）参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 996298526,
+              "name": "西山前山公路",
+              "url": "https://www.openstreetmap.org/way/996298526",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 9199849124
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-xiaolanyunnan-zhuanxin",
+          "name": "篆新农贸市场",
+          "category": "街区合集 / 网红农贸美食市场",
+          "addressText": "云南省昆明市五华区新闻路268号大观篆新农贸市场",
+          "start": 76,
+          "end": 87,
+          "posterSecond": 81,
+          "summary": "昆明超火的大型农贸美食市场，600余摊位密密麻麻，汇集蒙自菊花过桥米线、烧猪肉、卤凤爪、油香与无骨鸡爪。",
+          "coordinates": [
+            102.690919,
+            25.039704
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "五华区 · 篆新农贸市场",
+            "basis": "video-district-collection",
+            "branchMatch": "exact",
+            "note": "原片77–86s明示「篆新农贸市场」并实拍市场门头与内部摊位，按 OSM 篆新农贸市场（way/37594906）参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1075961650,
+              "name": "篆塘路",
+              "url": "https://www.openstreetmap.org/way/1075961650",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 9394198294
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-xiaolanyunnan-daguan",
+          "name": "大观商业街小吃街",
+          "category": "街区合集 / 老牌商圈小吃街",
+          "addressText": "云南省昆明市五华区大观商业城（近篆塘）",
+          "start": 87,
+          "end": 101,
+          "posterSecond": 92,
+          "summary": "300米老街挤满百余家商铺，云南民族特色小吃、凉拌鸡脚、五花肉卷与夜宵烧烤应有尽有。",
+          "coordinates": [
+            102.69554,
+            25.045073
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "五华区 · 大观商业城",
+            "basis": "video-district-collection",
+            "branchMatch": "exact",
+            "note": "原片88s大字标明「大观商业街小吃街」，按 OSM 大观商业城（way/61699332）参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 61776581,
+              "name": "庆丰街",
+              "url": "https://www.openstreetmap.org/way/61776581",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 9296382234
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        }
+      ]
+    },
+    {
+      "id": "km-zhige-7657096271396502777",
+      "author": "智哥-",
+      "title": "云南不起眼路边地摊儿吃到大火现炒下饭江湖菜😭太宝藏啦 #昆明美食 #本地宝藏美食 #路边摊美味 #云南美食 #寻味烟火气 @DOU+小助手 @抖音美食达人助手 @DOU+上热门",
+      "url": "https://www.douyin.com/video/7657096271396502777",
+      "shareURL": "https://v.douyin.com/omfZz9AYWkI/",
+      "publishedOn": "2026-06-30",
+      "durationSeconds": 111.3,
+      "sourceSHA256": "65ef11bed7ce505758602cafcece4ded3719685ec16b5eff832e635dae730302",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片实拍昆明街头无菜单深夜猛火现炒江湖菜小车摊位（香辣牛胸膘、冷吃牛肉、凉拌鲫鱼、三鲜锅巴、芒果牛吊龙、肥肠辣子鸡、爆炒土鳝鱼），全程未露招牌与固定街区门牌，按红线诚实标为 coordinates: null 留存视频库。",
+      "segments": [
+        {
+          "id": "km-zhige-jianghucai",
+          "name": "昆明深夜猛火现炒江湖菜路边摊（流动小车未露街区）",
+          "category": "深夜路边摊 / 猛火江湖菜",
+          "addressText": null,
+          "start": 0,
+          "end": 111,
+          "posterSecond": 25,
+          "summary": "无菜单全凭一辆新鲜食材小车猛火现炒的深夜宝藏路边摊，推荐干香奶香的香辣牛胸膘丝、冷吃牛肉、重料凉拌鲫鱼、三鲜锅巴、芒果牛吊龙与肥肠辣子鸡（流动摊位未露固定街区门牌，暂留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "530100",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        }
+      ]
+    },
+    {
+      "id": "km-laotaochangjianghu-7686060104436717033",
+      "author": "老饕尝江湖",
+      "title": "昆明10家顶级自助餐厅合集！ 排名不分先后，欢迎补充……\n#昆明美食 #自助餐 #日料 #必吃榜 #美食探店",
+      "url": "https://www.douyin.com/video/7686060104436717033",
+      "shareURL": "https://v.douyin.com/t4lE_LJwUss/",
+      "publishedOn": "2026-09-16",
+      "durationSeconds": 115.64,
+      "sourceSHA256": "302936e93446b3fa4e4404c366be05d231bf79f3909b411762a6b3775d203642",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片倒数盘点昆明10家高端海鲜/日料/酒店自助餐厅，经逐帧核验全部10家标题卡与门头：阿瑞纳、大渔之观、君悦烁庭、雍隆会、红叶、喜来登、索菲特为单一主店精确落点；十秋、欧记龙城港、空之介为多店品牌标示代表性候选分店。",
+      "segments": [
+        {
+          "id": "km-laotaochangjianghu-shiqiu",
+          "name": "十秋精致料理（候选恒隆广场店）",
+          "category": "高端自助 / 日料寿喜锅",
+          "addressText": "云南省昆明市盘龙区东风东路21号恒隆广场（多店品牌候选店）",
+          "start": 3.5,
+          "end": 13.5,
+          "posterSecond": 9,
+          "summary": "昆明人气高端日料自助，寿喜锅牛肉品质出色，芝士焗蟹宝广受推荐，人均约400元。",
+          "coordinates": [
+            102.7204,
+            25.0402
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "盘龙区 · 东风东路恒隆广场",
+            "basis": "video-address",
+            "branchMatch": "candidate",
+            "note": "原片4s标题卡标明「十秋」，该品牌在昆明有多家分店，暂按代表性恒隆广场升级店（OSM way/1030290278）参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1485915048,
+              "name": "东风东路",
+              "url": "https://www.openstreetmap.org/way/1485915048",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 2125822545
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-laotaochangjianghu-aruina",
+          "name": "阿瑞纳环球海鲜汇（恒隆广场店）",
+          "category": "高端自助 / 活海鲜自助",
+          "addressText": "云南省昆明市盘龙区东风东路21号恒隆广场5层",
+          "start": 13.5,
+          "end": 25,
+          "posterSecond": 18,
+          "summary": "16个鲜活海鲜池供应波龙、小青龙、帝王蟹与海胆不限量，还配管家剥海鲜服务。",
+          "coordinates": [
+            102.720186,
+            25.040082
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "盘龙区 · 恒隆广场5层",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片14s实拍恒隆广场「阿瑞纳环球海鲜汇」门头，按 OSM 恒隆广场（way/1030290278）路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1068086851,
+              "name": "崇礼街",
+              "url": "https://www.openstreetmap.org/way/1068086851",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 12862391283
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-laotaochangjianghu-ouji",
+          "name": "欧记·龙城港（候选欣都龙城店）",
+          "category": "高端自助 / 海鲜刺身",
+          "addressText": "云南省昆明市盘龙区北京路欣都龙城商业中心（多店品牌候选店）",
+          "start": 25,
+          "end": 36,
+          "posterSecond": 30,
+          "summary": "生猛海鲜池个头扎实的扇贝生蚝，配甜虾等新鲜刺身，人均约500元。",
+          "coordinates": [
+            102.7302,
+            25.0835
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "盘龙区 · 北京路北辰欣都龙城",
+            "basis": "video-address",
+            "branchMatch": "candidate",
+            "note": "原片26s标题卡标明「欧记龙城港」，按代表性北京路欣都龙城/北辰地铁站片区 OSM 路网参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1510142344,
+              "name": "北京路",
+              "url": "https://www.openstreetmap.org/way/1510142344",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 12399719754
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-laotaochangjianghu-yonglonghui",
+          "name": "雍隆会姿造料理放题（金鹰B座店）",
+          "category": "日料自助 / 姿造放题",
+          "addressText": "云南省昆明市五华区威远街168号金鹰国际购物中心B座5楼",
+          "start": 36,
+          "end": 47,
+          "posterSecond": 40,
+          "summary": "私密性较好的日式扫码点餐放题，甜虾鲜美，人均约200元。",
+          "coordinates": [
+            102.712043,
+            25.043328
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "五华区 · 威远街金鹰B座",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片37s实拍「雍隆会姿造料理放题」门头，按 OSM 金鹰广场酒店（node/10722735416）与威远街路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 37276082,
+              "name": "财盛巷",
+              "url": "https://www.openstreetmap.org/way/37276082",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 434321895
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-laotaochangjianghu-junyueshuoting",
+          "name": "昆明君悦酒店·烁庭自助餐厅",
+          "category": "五星酒店自助 / 全日制餐厅",
+          "addressText": "云南省昆明市盘龙区崇礼街1号昆明君悦酒店",
+          "start": 47,
+          "end": 59.5,
+          "posterSecond": 52,
+          "summary": "服务与熟食品质双在线的昆明君悦全日制自助，每季推出季节限定菜品，人均约400元。",
+          "coordinates": [
+            102.71992,
+            25.038962
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "盘龙区 · 崇礼街昆明君悦酒店",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片48s标题卡标明「君悦烁庭」，按 OSM 昆明君悦酒店（way/1554386209）与崇礼街参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1068086851,
+              "name": "崇礼街",
+              "url": "https://www.openstreetmap.org/way/1068086851",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 12862391283
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-laotaochangjianghu-xilaideng",
+          "name": "昆明喜来登酒店自助餐厅",
+          "category": "五星酒店自助 / 海鲜热菜",
+          "addressText": "云南省昆明市官渡区经开区龙辉路206号昆明喜来登酒店",
+          "start": 59.5,
+          "end": 72.5,
+          "posterSecond": 65,
+          "summary": "生蚝螃蟹不限量畅享，小龙虾、青口与蟹腿补货快，还设云南现煮米线档。",
+          "coordinates": [
+            102.79058,
+            24.972042
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "官渡区 · 龙辉路昆明喜来登",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片61s标题卡标明「喜来登」，按 OSM 喜来登酒店（node/7681149163）与龙辉路参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 822651459,
+              "name": "OSM service #822651459",
+              "url": "https://www.openstreetmap.org/way/822651459",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 7681149145
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-laotaochangjianghu-hongye",
+          "name": "红叶日料自助（锦江大酒店店）",
+          "category": "高端自助 / 老牌日料",
+          "addressText": "云南省昆明市盘龙区北京路98号锦江大酒店1楼B座",
+          "start": 72.5,
+          "end": 83,
+          "posterSecond": 78,
+          "summary": "昆明老牌高端日料自助，设独立小包间，厚切挪威三文鱼与脆嫩北极贝新鲜，人均约300元。",
+          "coordinates": [
+            102.719011,
+            25.023727
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "盘龙区 · 北京路锦江大酒店",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片74s标题卡标明「红叶」及老牌高端日料自助，按 OSM 昆明锦江大酒店（way/1149370512）参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 70994480,
+              "name": "永善路",
+              "url": "https://www.openstreetmap.org/way/70994480",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 845950084
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-laotaochangjianghu-dayuzhiguan",
+          "name": "大渔之观（恒隆广场店）",
+          "category": "高端自助 / 铁板烧料理",
+          "addressText": "云南省昆明市盘龙区东风东路21号恒隆广场",
+          "start": 83,
+          "end": 94.5,
+          "posterSecond": 88,
+          "summary": "主打仪式感满满的现点现做铁板烧料理，刺身新鲜肥美、菜品丰富，人均约240元。",
+          "coordinates": [
+            102.7199,
+            25.0403
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "盘龙区 · 东风东路恒隆广场",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片84s实拍「大渔之观 TAIRYO」门头，按 OSM 恒隆广场（way/1030290278）路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1485915048,
+              "name": "东风东路",
+              "url": "https://www.openstreetmap.org/way/1485915048",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 2125822545
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-laotaochangjianghu-kongzhijie",
+          "name": "空之介和牛放题（候选公园1903店）",
+          "category": "高端自助 / 和牛寿喜烧",
+          "addressText": "云南省昆明市西山区海宏路46号公园1903商业广场2层（多店候选）",
+          "start": 94.5,
+          "end": 105,
+          "posterSecond": 99,
+          "summary": "M9和牛配无菌蛋正宗寿喜烧，加上百种刺身菜品与榴莲畅吃，人均约300元。",
+          "coordinates": [
+            102.674847,
+            24.990918
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西山区 · 公园1903商业广场",
+            "basis": "video-address",
+            "branchMatch": "candidate",
+            "note": "原片95.5s标题卡标明「空之介」，按代表性公园1903店（OSM way/1271159104）路段参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1181063376,
+              "name": "OSM pedestrian #1181063376",
+              "url": "https://www.openstreetmap.org/way/1181063376",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 10968638827
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "km-laotaochangjianghu-suofeite",
+          "name": "昆明索菲特大酒店高空自助餐厅",
+          "category": "五星酒店自助 / 高空全景海鲜",
+          "addressText": "云南省昆明市西山区环城南路777号昆明索菲特大酒店",
+          "start": 105,
+          "end": 115.5,
+          "posterSecond": 108,
+          "summary": "高空俯瞰春城全景环境极佳，小青龙、帝王蟹鲜活现捞现做，海胆与红魔虾刺身不限量，人均约600元。",
+          "coordinates": [
+            102.700089,
+            25.026386
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "530100",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西山区 · 环城南路索菲特",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片105.5s标题卡标明「索菲特」及高空景观餐厅，按 OSM 昆明索菲特大酒店（way/468474345）参照落点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1416447183,
+              "name": "滇池路",
+              "url": "https://www.openstreetmap.org/way/1416447183",
+              "sourceDate": "2026-11-28",
+              "method": "original-way-node",
+              "nodeId": 11913656591
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        }
+      ]
+    }
+  ]
 }

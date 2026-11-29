@@ -594,6 +594,54 @@
         "terrainManifest": "data/cities/yangzhou/terrain-manifest.json"
       },
       "status": "local-validation-only"
+    },
+    "kunming": {
+      "name": "昆明",
+      "regionLabel": "春城主城 · 翠湖滇池",
+      "coverageLabel": "昆明主城核心区（涵盖翠湖/文化巷、昆明老街、南屏街、南强街巷、篆新农贸市场、大观、双桥夜市、官渡古镇及滇池海埂片区）",
+      "bounds": [
+        102.61,
+        24.94,
+        102.8,
+        25.1
+      ],
+      "center": [
+        102.7088,
+        25.0415
+      ],
+      "zoom": 15.5,
+      "pitch": 52,
+      "bearing": -15,
+      "minZoom": 11.5,
+      "maxZoom": 19,
+      "tiles": "data/cities/kunming/kunming.pmtiles",
+      "demTiles": "data/cities/kunming/terrain/{z}/{x}/{y}.png",
+      "demMinZoom": 11,
+      "demMaxZoom": 13,
+      "amapCityCode": "530100",
+      "landmarks": [],
+      "roadAuditSamples": [
+        "北京路",
+        "人民中路",
+        "东风西路"
+      ],
+      "foodContent": {
+        "city": "kunming",
+        "records": "data/cities/kunming/food-records.json",
+        "videoLibrary": "data/cities/kunming/video-library.json",
+        "videoAssets": "data/cities/kunming/video-library-assets.json",
+        "videoPosters": "data/cities/kunming/video-posters.json",
+        "sprite": "assets/food-concepts.jpg",
+        "roadNetwork": "data/cities/kunming/food-road-network.json"
+      },
+      "dataFiles": {
+        "index": "data/cities/kunming/roads-index.json",
+        "audit": "data/cities/kunming/data-audit.json",
+        "manifest": "data/cities/kunming/source-manifest.json",
+        "tileMetadata": "data/cities/kunming/tile-metadata.json",
+        "terrainManifest": "data/cities/kunming/terrain-manifest.json"
+      },
+      "status": "local-validation-only"
     }
   }
 }
