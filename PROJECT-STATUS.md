@@ -1,3 +1,11 @@
+## 2026-11-29 扬州 PR #17 已通过独立复核并合入主线（12 城基线就绪）
+
+扬州 `1320720` 已通过接收端独立全项复核（0 阻塞、0 冲突一次通过），并以 `d66fa55`（[PR #17](https://github.com/mzsjlx/shitu/pull/17)）合入 `origin/main`。主线现包含 **12 城**：重庆、长沙、柳州（51 点版）、南京、潮汕、武汉、郑州、哈尔滨、成都、杭州、泉州、扬州。
+
+- 扬州规模与地理连通：首批 7 来源、7 位独立作者、80 段切片、56 处去重地点（**46 处在图美食点**、0 处范围外、10 段无完整店名/流动摊诚实留库，含 21 处跨博主同店归并及永兴炸鸡/玉器街豆腐卷/樊记火烧店 3 处三博主同店）；冻结路网 `food-road-network.json`（`1,025,110` 字节，LF，SHA256 `b08e878c...`）70/70 在图片段绑定有效整型 OSM `way`/`nodeId`（最大锚点偏距 `218.5m`），**70/70 100% 落入同一主连通分量 `269646622`**。
+- 素材与验收边界：公开 Release [media-2026-11-29-yangzhou](https://github.com/mzsjlx/shitu/releases/tag/media-2026-11-29-yangzhou)（ID `462141344`）分页核对 **14/14** 附件（7 ZIP + 7 `.zip.json`，精确总计 **`2,390,655,012` 字节 ≈ `2.23 GiB`**）全部 `uploaded`、0 `starter`，与 `media-bundles.json` 7/7 条目字节、服务端 SHA256、片段数 0 偏差；接收端实际远端下载 2 个代表性 ZIP（4 段切片）完成本地哈希与 FFprobe 流复核（`h264 + aac`，时长偏差 `0.000s`）、隔离导入与重复导入（`newFiles: 0`）、错城拒绝及断包哈希拦截，并完成博主切换/切店/Escape 强停音断言、3 站直线↔沿路切换、四视口严格 `>= 2/3` 及 12 城跨城回归验证（11/11 PASS）。完整证据见 [扬州复核与合并记录](output/research/yangzhou-review-20261129.md)。
+- 公共源码 `map-base/src/*` 与既往 11 城文件 0 差异；无 `.local` 媒体的 12 城干净构建通过，保留全站 **693 个来源 / 1,282 张封面**（`media-bundles.json` 共 480 条有效包 / 14 套 Release，全局 ID 0 冲突，构建后工作区 0 脏文件）；根工作区 `codex/trip-sharing` 与并行城市工作树保持保留。
+
 ## 2026-11-29 扬州（yangzhou）第一批闭环交付与公开 Release 发布（7 作品、7 作者、80 片段、46 在图点，待 PR 合入主线）
 
 在工作分支 `codex/city-yangzhou-prep`（已无冲突同步至最新 11 城 `origin/main` `c1264bd`，含泉州 PR #15）下，按 `PR-CHECKLIST.md` 两阶段策略与 10 条红线完成扬州第一批全链路交付，并向 `mzsjlx/shitu` 提交正式 PR：
@@ -10,7 +18,7 @@
    - 全部 7 个来源均来自用户提供的抖音分享链接（7 位独立作者：记得按吃饭洛、恩恩的地图、小宇一口炫、HOLA小测佬、戚老板样子要有、苹果味星星🍏、盈盈吃不饱🍖），其中 3 条 2025 年旧片全部分段补齐 `2025年原视频` `footageNote`；
    - 精准切分 **80 段 H.264+AAC 单店片段**（实测 FFprobe，80 张实拍封面入仓，全站封面库增至 **1,282 张**），去重为 **56 处地点**（**46 处在图点位** + **0 处范围外** + **10 段未露完整店名/外卖/流动摊诚实标 `coordinates: null` 留视频库不造点**），包含 **21 处跨博主同店归并**（含永兴炸鸡、玉器街豆腐卷、樊记火烧店 3 处三博主同店）。
 3. **公开 Release 附件全量核验与远端下载隔离导入**：
-   - 主仓公开 Release [media-2026-11-29-yangzhou](https://github.com/mzsjlx/shitu/releases/tag/media-2026-11-29-yangzhou)（ID `462141344`）分页核对 **14/14** 附件（7 ZIP + 7 `.zip.json`，ZIP 共 `2,450,654,995` 字节，约 `2.28 GiB`，全部单包 `< 1 GiB`）全部 `state=uploaded`、0 `starter`，14/14 服务端 SHA256 digest 与本地及 `map-base/data/media-bundles.json`（全库现 14 套 Release / 480 条来源）0 偏差；
+   - 主仓公开 Release [media-2026-11-29-yangzhou](https://github.com/mzsjlx/shitu/releases/tag/media-2026-11-29-yangzhou)（ID `462141344`）分页核对 **14/14** 附件（7 ZIP + 7 `.zip.json`，ZIP 共 `2,390,655,012` 字节，约 `2.23 GiB`，全部单包 `< 1 GiB`）全部 `state=uploaded`、0 `starter`，14/14 服务端 SHA256 digest 与本地及 `map-base/data/media-bundles.json`（全库现 14 套 Release / 480 条来源）0 偏差；
    - 远端真实下载抽样包校验本地 SHA256 并在全新隔离空目录实测 `media:import` 首次新增文件与重复导入幂等 `newFiles: 0`。完整核验清单见 [release-audit-20261129.json](output/research/yangzhou/release-audit-20261129.json) 与 [扬州阶段 1 交接记录](output/research/yangzhou/yangzhou-city-prep-20261126.md)。
 4. **12 城零污染构建与端到端强断言**：
    - 保持 `activeCity: "chongqing"`、公共源码 `map-base/src/*` 与既有 11 城 `video-library-assets.json` 0 改动；

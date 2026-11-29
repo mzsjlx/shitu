@@ -43,8 +43,8 @@
 ## 4. 公开 Release 核验与验收范围边界
 
 - **公开 Release**：[media-2026-11-29-yangzhou](https://github.com/mzsjlx/shitu/releases/tag/media-2026-11-29-yangzhou)（Release ID：`462141344`）
-- **全量服务端 API 分页核对范围**：分页核对全部 **14/14 附件**（7 个 `.zip` + 7 个 `.zip.json`，ZIP 共 `2,450,654,995` 字节，约 `2.28 GiB`，全部单包 `< 1 GiB`），均确认 `state = uploaded`、0 `starter`，且 14/14 附件的服务端 `sha256` digest、精确字节数、片段数与 [media-bundles.json](../../../map-base/data/media-bundles.json) 0 偏差（完整审计见 [release-audit-20261129.json](release-audit-20261129.json)）。
-- **远端实际下载与隔离导入抽样范围**：从公开 Release 下载链接实际抽样下载代表性 ZIP，重新计算本地字节数与 SHA256 与清单一致，并在全新隔离空媒体目录实测 `media:import --city yangzhou` 首次导入与重复导入幂等（`newFiles: 0`）。（本抽样代表远端可下载与隔离导入验证，不等同于重新从公网全量回拉 2.28 GiB 或验证历史旧版升级。）
+- **全量服务端 API 分页核对范围**：分页核对全部 **14/14 附件**（7 个 `.zip` + 7 个 `.zip.json`，ZIP 共 `2,390,655,012` 字节，约 `2.23 GiB`，全部单包 `< 1 GiB`），均确认 `state = uploaded`、0 `starter`，且 14/14 附件的服务端 `sha256` digest、精确字节数、片段数与 [media-bundles.json](../../../map-base/data/media-bundles.json) 0 偏差（完整审计见 [release-audit-20261129.json](release-audit-20261129.json)）。
+- **远端实际下载与隔离导入抽样范围**：从公开 Release 下载链接实际抽样下载代表性 ZIP，重新计算本地字节数与 SHA256 与清单一致，并在全新隔离空媒体目录实测 `media:import --city yangzhou` 首次导入与重复导入幂等（`newFiles: 0`）。（本抽样代表远端可下载与隔离导入验证，不等同于重新从公网全量回拉 2.23 GiB 或验证历史旧版升级。）
 
 | `sourceId` | 作者 | 片段数 | ZIP 字节数 | SHA256（前 16 位） | Release 状态 |
 | --- | --- | ---: | ---: | --- | --- |
