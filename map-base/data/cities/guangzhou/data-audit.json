@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "city": "guangzhou",
+  "source": "Protomaps / OpenStreetMap",
+  "scope": "广州核心城区（涵盖荔湾西关上下九、西华路、陈家祠，越秀北京路、惠福路、德政路、小北，海珠江南西、昌岗、南洲、琶洲，天河体育西、珠江新城、粤垦路至三溪商圈）",
+  "bounds": [
+    113.22,
+    23.055,
+    113.43,
+    23.175
+  ],
+  "sourceZoom": 15,
+  "archiveBytes": 8118104,
+  "archiveHeader": {
+    "minZoom": 0,
+    "maxZoom": 15,
+    "bounds": [
+      113.22,
+      23.055,
+      113.43,
+      23.175
+    ]
+  },
+  "osmReplicationTime": "2026-11-23T04:00:00Z",
+  "counters": {
+    "requestedTiles": 260,
+    "presentTiles": 260,
+    "roadLineFragments": 10245,
+    "namedRoadLineFragments": 6136,
+    "unnamedRoadLineFragments": 4109,
+    "nonRoadTransportFragmentsExcluded": 849,
+    "buildingPolygonFragments": 32118,
+    "buildingFragmentsWithPositiveHeight": 7537,
+    "buildingFragmentsWithoutPositiveHeight": 24581,
+    "namedRoadGroups": 2970
+  },
+  "roadClassCounts": {
+    "minor_road": 3726,
+    "major_road": 3599,
+    "highway": 275,
+    "path": 2645
+  },
+  "checks": {
+    "finiteAndClippedSearchBoundsAndAnchors": true,
+    "everyRequestedTilePresent": true,
+    "roadFragmentsHaveNamedOrUnnamedCounts": true,
+    "buildingHeightCountsBalance": true
+  },
+  "samples": {
+    "？？": {
+      "exact": {
+        "id": "road:？？",
+        "class": "path",
+        "detail": "path",
+        "name": "？？",
+        "bounds": [
+          113.3009881,
+          23.1637691,
+          113.3020449,
+          23.167039
+        ],
+        "center": [
+          113.301668,
+          23.1660427
+        ],
+        "bridge": false,
+        "tunnel": false,
+        "bridgeFragments": 0,
+        "tunnelFragments": 0,
+        "segments": 2
+      },
+      "related": [
+        "？？"
+      ]
+    },
+    "爱国路": {
+      "exact": {
+        "id": "road:爱国路",
+        "class": "minor_road",
+        "detail": "residential",
+        "name": "爱国路",
+        "bounds": [
+          113.284691,
+          23.1400048,
+          113.2862842,
+          23.1410728
+        ],
+        "center": [
+          113.2858416,
+          23.1406375
+        ],
+        "bridge": false,
+        "tunnel": false,
+        "bridgeFragments": 0,
+        "tunnelFragments": 0,
+        "segments": 2
+      },
+      "related": [
+        "爱国路"
+      ]
+    },
+    "爱国卫生运动长廊": {
+      "exact": {
+        "id": "road:爱国卫生运动长廊",
+        "class": "minor_road",
+        "detail": "service",
+        "name": "爱国卫生运动长廊",
+        "bounds": [
+          113.2434547,
+          23.1321047,
+          113.2441118,
+          23.1322378
+        ],
+        "center": [
+          113.2437833,
+          23.1321713
+        ],
+        "bridge": false,
+        "tunnel": false,
+        "bridgeFragments": 0,
+        "tunnelFragments": 0,
+        "segments": 1
+      },
+      "related": [
+        "爱国卫生运动长廊"
+      ]
+    }
+  },
+  "limitations": [
+    "All counts are z15 vector-tile fragments except namedRoadGroups; clipped duplicates are not deduplicated physical assets.",
+    "A positive source height is a supplied basemap height, not a claim of survey accuracy or explicit OSM height provenance.",
+    "Road intersection coordinates, bridge/tunnel/floor connectivity, access and turn restrictions are not validated by this index."
+  ]
+}

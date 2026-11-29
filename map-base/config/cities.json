@@ -594,6 +594,49 @@
         "terrainManifest": "data/cities/yangzhou/terrain-manifest.json"
       },
       "status": "local-validation-only"
+    },
+    "guangzhou": {
+      "name": "广州",
+      "regionLabel": "老城西关 · 珠江两岸",
+      "coverageLabel": "广州核心城区（涵盖荔湾西关上下九、西华路、陈家祠，越秀北京路、惠福路、德政路、小北，海珠江南西、昌岗、南洲、琶洲，天河体育西、珠江新城、粤垦路至三溪商圈）",
+      "bounds": [
+        113.22,
+        23.055,
+        113.43,
+        23.175
+      ],
+      "center": [
+        113.268,
+        23.122
+      ],
+      "zoom": 15.4,
+      "pitch": 52,
+      "bearing": -15,
+      "minZoom": 11.5,
+      "maxZoom": 19,
+      "tiles": "data/cities/guangzhou/guangzhou.pmtiles",
+      "demTiles": "data/cities/guangzhou/terrain/{z}/{x}/{y}.png",
+      "demMinZoom": 11,
+      "demMaxZoom": 13,
+      "amapCityCode": "440100",
+      "landmarks": [],
+      "foodContent": {
+        "city": "guangzhou",
+        "records": "data/cities/guangzhou/food-records.json",
+        "videoLibrary": "data/cities/guangzhou/video-library.json",
+        "videoAssets": "data/cities/guangzhou/video-library-assets.json",
+        "videoPosters": "data/cities/guangzhou/video-posters.json",
+        "sprite": "assets/food-concepts.jpg",
+        "roadNetwork": "data/cities/guangzhou/food-road-network.json"
+      },
+      "dataFiles": {
+        "index": "data/cities/guangzhou/roads-index.json",
+        "audit": "data/cities/guangzhou/data-audit.json",
+        "manifest": "data/cities/guangzhou/source-manifest.json",
+        "tileMetadata": "data/cities/guangzhou/tile-metadata.json",
+        "terrainManifest": "data/cities/guangzhou/terrain-manifest.json"
+      },
+      "status": "local-validation-only"
     }
   }
 }

@@ -1,0 +1,726 @@
+{
+  "acquiredAtUTC": "2026-11-24T04:19:59.890024+00:00",
+  "source": "https://registry.opendata.aws/terrain-tiles/",
+  "sourceLicense": "https://github.com/tilezen/joerd/blob/master/docs/attribution.md",
+  "attribution": "Mapzen / Tilezen; SRTM and GMTED2010 USGS, ETOPO1 NOAA",
+  "encoding": "Terrarium: R*256+G+B/256-32768 metres",
+  "tiles": [
+    {
+      "z": 11,
+      "x": 1667,
+      "y": 887,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1667/887.png",
+      "bytes": 48525,
+      "sha256": "68a3ed023a3767579b8e3b03183dcaf08e91020989cad1ea6e125e5f50e551a3"
+    },
+    {
+      "z": 11,
+      "x": 1667,
+      "y": 888,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1667/888.png",
+      "bytes": 48085,
+      "sha256": "0e3a66d07f077830ffe2e49b89c8a8c1b9724cdd9e43dbc7b1e18ed21bdb3e47"
+    },
+    {
+      "z": 11,
+      "x": 1667,
+      "y": 889,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1667/889.png",
+      "bytes": 46250,
+      "sha256": "bbc29f8c3fc60c1e724d369ecf2548c335a30436b81add773be8c32eeb26d8b8"
+    },
+    {
+      "z": 11,
+      "x": 1667,
+      "y": 890,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1667/890.png",
+      "bytes": 52025,
+      "sha256": "ef66ca07a53bb47b31a1344b5e8b7dd19f39268575cb4beb4e68344a461d186f"
+    },
+    {
+      "z": 11,
+      "x": 1668,
+      "y": 887,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1668/887.png",
+      "bytes": 44620,
+      "sha256": "b5286d4c655a88947a1fca8844ce3e441aed303cb90df86f40e89edf3324900a"
+    },
+    {
+      "z": 11,
+      "x": 1668,
+      "y": 888,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1668/888.png",
+      "bytes": 54117,
+      "sha256": "2e21111613d66f4e97e85cc061cedbfa807be13fd9fddbfa3be5288a4a72e379"
+    },
+    {
+      "z": 11,
+      "x": 1668,
+      "y": 889,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1668/889.png",
+      "bytes": 53705,
+      "sha256": "67e256abebb04ec21d62e6e1e29fa7ac6a5f02d063380e18cc5f183768f0170c"
+    },
+    {
+      "z": 11,
+      "x": 1668,
+      "y": 890,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1668/890.png",
+      "bytes": 53294,
+      "sha256": "57d52bb21fe3a715f7470c1147bca861087101acf03d8fddde33fd70f8b506cc"
+    },
+    {
+      "z": 11,
+      "x": 1669,
+      "y": 887,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1669/887.png",
+      "bytes": 54340,
+      "sha256": "4fd048f343274489991f67a9601e691e0b42d9f11925c5256c6b836c1d2148fc"
+    },
+    {
+      "z": 11,
+      "x": 1669,
+      "y": 888,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1669/888.png",
+      "bytes": 55229,
+      "sha256": "da56e00c23f5ac43d3cf4b6a2fe3d6fdd0155fe1a4a4b37942394c340d612dca"
+    },
+    {
+      "z": 11,
+      "x": 1669,
+      "y": 889,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1669/889.png",
+      "bytes": 50475,
+      "sha256": "46f958c887e01323afc9f74e3c85f5c95a569a6381ed5ab8f3b506f8d52333dd"
+    },
+    {
+      "z": 11,
+      "x": 1669,
+      "y": 890,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1669/890.png",
+      "bytes": 52212,
+      "sha256": "17908a3ff3a2be83e76592788b6862fbc3250e9ff6eebe425a009da99a76499c"
+    },
+    {
+      "z": 11,
+      "x": 1670,
+      "y": 887,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1670/887.png",
+      "bytes": 51479,
+      "sha256": "481e9b3ab72bd117c5a48bb24edc60d475db8387b562836c50b14bd4531355dd"
+    },
+    {
+      "z": 11,
+      "x": 1670,
+      "y": 888,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1670/888.png",
+      "bytes": 51075,
+      "sha256": "06df92d01797c44f6c9c9a08d5d099b043c07b188616367aab787fd6577af80d"
+    },
+    {
+      "z": 11,
+      "x": 1670,
+      "y": 889,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1670/889.png",
+      "bytes": 53615,
+      "sha256": "a7690af67ed2aefb0818ddf2174074391aee237f56315db31a6835149d84f4ed"
+    },
+    {
+      "z": 11,
+      "x": 1670,
+      "y": 890,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/11/1670/890.png",
+      "bytes": 54354,
+      "sha256": "8325bd65e7601694414e0d120ce854c860fa3a201241f8af9c0d67e6e95da0b1"
+    },
+    {
+      "z": 12,
+      "x": 3335,
+      "y": 1775,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3335/1775.png",
+      "bytes": 45566,
+      "sha256": "04046858ba5d418c94211e7e544469ca60ebb89d8c616fabd9e03f06b113a03f"
+    },
+    {
+      "z": 12,
+      "x": 3335,
+      "y": 1776,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3335/1776.png",
+      "bytes": 46762,
+      "sha256": "5e278fc88b59f66153b6c16bd9ce99b401daeeb74bc5ce14e85eab1d6c642dcf"
+    },
+    {
+      "z": 12,
+      "x": 3335,
+      "y": 1777,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3335/1777.png",
+      "bytes": 45204,
+      "sha256": "8ca39703d01603276e8fd11904411ea07ddfd4f5b04ca7b04ee1e7074d828be6"
+    },
+    {
+      "z": 12,
+      "x": 3335,
+      "y": 1778,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3335/1778.png",
+      "bytes": 43731,
+      "sha256": "003dc44aeae58cd582ba85d091ddd1d9157de4c0bd93708b44eed3f9d2ceadd0"
+    },
+    {
+      "z": 12,
+      "x": 3335,
+      "y": 1779,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3335/1779.png",
+      "bytes": 46168,
+      "sha256": "15f824dc08de9e29d21ec2c4a095b0bf033d36bfbf5e511122b32f6e80216bb6"
+    },
+    {
+      "z": 12,
+      "x": 3336,
+      "y": 1775,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3336/1775.png",
+      "bytes": 44288,
+      "sha256": "8c17126578a4429d14f329679a4b3c31b66dbf8c85b0d1568f12f9bd2979491b"
+    },
+    {
+      "z": 12,
+      "x": 3336,
+      "y": 1776,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3336/1776.png",
+      "bytes": 46227,
+      "sha256": "c39148d4280bdbe8eaaae66c6d2341be8da77c1dc8704f13a32b977b243ac45e"
+    },
+    {
+      "z": 12,
+      "x": 3336,
+      "y": 1777,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3336/1777.png",
+      "bytes": 53251,
+      "sha256": "15cb47c31eef0b5cc63044fe6eb212e4f37c54fbcad23d089035eaae5eafee8c"
+    },
+    {
+      "z": 12,
+      "x": 3336,
+      "y": 1778,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3336/1778.png",
+      "bytes": 52677,
+      "sha256": "43e6d2f50594710ab652396ebad2e4f1da94986f5da16ae8dfe020ca598cc381"
+    },
+    {
+      "z": 12,
+      "x": 3336,
+      "y": 1779,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3336/1779.png",
+      "bytes": 46261,
+      "sha256": "bef225eebbec93ae14c1bd5f4960e6e92d253b73862345c6c3ec1fb4a91bb8f1"
+    },
+    {
+      "z": 12,
+      "x": 3337,
+      "y": 1775,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3337/1775.png",
+      "bytes": 44022,
+      "sha256": "ef30e488b7b78fa3da469c6c9b29eec0869262aa7804e836b1803a7fa639145e"
+    },
+    {
+      "z": 12,
+      "x": 3337,
+      "y": 1776,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3337/1776.png",
+      "bytes": 47356,
+      "sha256": "a71bb0cd993b89f083cb4b703bf4ada78c60e44ac0b18653cded3fa39df646f4"
+    },
+    {
+      "z": 12,
+      "x": 3337,
+      "y": 1777,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3337/1777.png",
+      "bytes": 49765,
+      "sha256": "c197cc33bef535538927e6aced176fecd76c5004785de522de9e50e242ae055b"
+    },
+    {
+      "z": 12,
+      "x": 3337,
+      "y": 1778,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3337/1778.png",
+      "bytes": 52476,
+      "sha256": "00ad1925e9eff8d7f391eb625002f73503ec7b890f1e60f54ffe461c95a3c0af"
+    },
+    {
+      "z": 12,
+      "x": 3337,
+      "y": 1779,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3337/1779.png",
+      "bytes": 43462,
+      "sha256": "4986ba152b5be5516ab6dd4fad2c7ca73aee07228a6d8a5a3c5f38bb7ef0c5f2"
+    },
+    {
+      "z": 12,
+      "x": 3338,
+      "y": 1775,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3338/1775.png",
+      "bytes": 50827,
+      "sha256": "7dedf2a522991c91c51f52e137f52ff66e091bf6ab9aecae1f555dca9c328682"
+    },
+    {
+      "z": 12,
+      "x": 3338,
+      "y": 1776,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3338/1776.png",
+      "bytes": 48537,
+      "sha256": "185964bd92832bab4ee5c16c50783e904f07ae34debf5421ef88078267577de1"
+    },
+    {
+      "z": 12,
+      "x": 3338,
+      "y": 1777,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3338/1777.png",
+      "bytes": 50028,
+      "sha256": "6846cf2d5688cc3735f9a104d6b30091429a3c63ca70a3d359fb5c497bdde86c"
+    },
+    {
+      "z": 12,
+      "x": 3338,
+      "y": 1778,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3338/1778.png",
+      "bytes": 46399,
+      "sha256": "8224d4e5c73922137a4043eac6e94fb5926a6fc035ae5ffbb9f0123ea6ac86e5"
+    },
+    {
+      "z": 12,
+      "x": 3338,
+      "y": 1779,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3338/1779.png",
+      "bytes": 42339,
+      "sha256": "f3cedcf81c766f4e48d7fd08fd8ae2545f09dbedf86ef5b6e9b37846575badd3"
+    },
+    {
+      "z": 12,
+      "x": 3339,
+      "y": 1775,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3339/1775.png",
+      "bytes": 49474,
+      "sha256": "eb33b78f41e2876dc3dec5560675d23e7ba6f53712500713855a0b9e7ec964a2"
+    },
+    {
+      "z": 12,
+      "x": 3339,
+      "y": 1776,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3339/1776.png",
+      "bytes": 47304,
+      "sha256": "89706b5de534327c9facccfaa26be6d86444840d5ca2ced6b4cd1cb3df9ae2f6"
+    },
+    {
+      "z": 12,
+      "x": 3339,
+      "y": 1777,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3339/1777.png",
+      "bytes": 45996,
+      "sha256": "9b76e0f929f6dc7bb3c0e5b4ab5c775e85c0da55ec08d5a472bd4c24d38da42d"
+    },
+    {
+      "z": 12,
+      "x": 3339,
+      "y": 1778,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3339/1778.png",
+      "bytes": 50623,
+      "sha256": "645956d704d7fc0b93c8705f35dd38f7ede3d05f97d439295280745bb91b681f"
+    },
+    {
+      "z": 12,
+      "x": 3339,
+      "y": 1779,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/12/3339/1779.png",
+      "bytes": 41799,
+      "sha256": "28af68450c01e18ea8d498aa3d3a8233c1f06e686039cc783871bbbaae8fb38a"
+    },
+    {
+      "z": 13,
+      "x": 6671,
+      "y": 3552,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6671/3552.png",
+      "bytes": 39033,
+      "sha256": "52fe5dc395b1bc7b364f1f01b2fffd519066d22696382aafca3804d532be87c0"
+    },
+    {
+      "z": 13,
+      "x": 6671,
+      "y": 3553,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6671/3553.png",
+      "bytes": 40428,
+      "sha256": "40456fffce3a208093802c12c6d1fa2612a1f6233ad5454ecf1da26f30a460ae"
+    },
+    {
+      "z": 13,
+      "x": 6671,
+      "y": 3554,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6671/3554.png",
+      "bytes": 42345,
+      "sha256": "465575bd8fdad5ea330ca362dd945fa0c62e88d6d219c883409b80b994e383d2"
+    },
+    {
+      "z": 13,
+      "x": 6671,
+      "y": 3555,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6671/3555.png",
+      "bytes": 33697,
+      "sha256": "757a8e7522827d0b7dcde37f528e5e212af921c2af4cc1075c0c0708a1b458ca"
+    },
+    {
+      "z": 13,
+      "x": 6671,
+      "y": 3556,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6671/3556.png",
+      "bytes": 32768,
+      "sha256": "85f5ae18f3cf7a3bf9e4156404ba238bf14d5f7f7b6a636181e756bed0673eaf"
+    },
+    {
+      "z": 13,
+      "x": 6671,
+      "y": 3557,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6671/3557.png",
+      "bytes": 37808,
+      "sha256": "e435d488a471d609a9b05ea248d789da5d279367c27da440a2130fced10cbd64"
+    },
+    {
+      "z": 13,
+      "x": 6672,
+      "y": 3552,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6672/3552.png",
+      "bytes": 34676,
+      "sha256": "ded395f6b67ba3e9d5696b9d5c0c70461e73a8410b6ecbbb7e02c27c3617a550"
+    },
+    {
+      "z": 13,
+      "x": 6672,
+      "y": 3553,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6672/3553.png",
+      "bytes": 42391,
+      "sha256": "a0476c60d8cb7ba6850355385fca89f85d11842c32f64055ddb71ac39c39f3e6"
+    },
+    {
+      "z": 13,
+      "x": 6672,
+      "y": 3554,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6672/3554.png",
+      "bytes": 44103,
+      "sha256": "dbd797251f0f5acff92674c38a1fd05b87e278d2ffe826229b6c5bcd8c4203da"
+    },
+    {
+      "z": 13,
+      "x": 6672,
+      "y": 3555,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6672/3555.png",
+      "bytes": 44195,
+      "sha256": "72861aa8314e99fb5362157e061b381f779763efaf1e4b6dc269925c39aaa64e"
+    },
+    {
+      "z": 13,
+      "x": 6672,
+      "y": 3556,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6672/3556.png",
+      "bytes": 39248,
+      "sha256": "de8a9177f4e22d773e4d8a050bc8e85e92c5bcfd795857f0308c7a92d4b5850b"
+    },
+    {
+      "z": 13,
+      "x": 6672,
+      "y": 3557,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6672/3557.png",
+      "bytes": 37886,
+      "sha256": "fccc429221bbeb1605f853d23f2648244a7adbe6fb1a15b427308b4830bfdd39"
+    },
+    {
+      "z": 13,
+      "x": 6673,
+      "y": 3552,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6673/3552.png",
+      "bytes": 33024,
+      "sha256": "232369e3099d19ff6b096eb6328d07f97144ee263ddc5bdab4834720c69b526e"
+    },
+    {
+      "z": 13,
+      "x": 6673,
+      "y": 3553,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6673/3553.png",
+      "bytes": 37530,
+      "sha256": "46b59f96d43b181aefb77d3919f05b8ebfdd99f979634adcf30e7a5529e6aa20"
+    },
+    {
+      "z": 13,
+      "x": 6673,
+      "y": 3554,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6673/3554.png",
+      "bytes": 38965,
+      "sha256": "f588692d494aba04901afdf74761a038ddd765fec14f6d68f010eee28cba05ec"
+    },
+    {
+      "z": 13,
+      "x": 6673,
+      "y": 3555,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6673/3555.png",
+      "bytes": 43678,
+      "sha256": "cc0001dd81b8a6ddd64ec5d2b149175b9d2413e0f12a464733d94a1223b6c49f"
+    },
+    {
+      "z": 13,
+      "x": 6673,
+      "y": 3556,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6673/3556.png",
+      "bytes": 49194,
+      "sha256": "d9b7bd4be878327c639b087d921ee2277356fcd9f06a528e4e5e8e3ccdfe8415"
+    },
+    {
+      "z": 13,
+      "x": 6673,
+      "y": 3557,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6673/3557.png",
+      "bytes": 39855,
+      "sha256": "e18ff186a5e8c9102c4023a7949df9ed1bbdaa1e1b8efe3fe0284a4369abe2ca"
+    },
+    {
+      "z": 13,
+      "x": 6674,
+      "y": 3552,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6674/3552.png",
+      "bytes": 40844,
+      "sha256": "993190b051b18919cf154a444cc29b2a3ae52dc346d51563ec047677f134983c"
+    },
+    {
+      "z": 13,
+      "x": 6674,
+      "y": 3553,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6674/3553.png",
+      "bytes": 37844,
+      "sha256": "c7b7ca8990a9a1f55b984c9bb7c865a9fb3fce080d1495e5364e4e9a817ec89e"
+    },
+    {
+      "z": 13,
+      "x": 6674,
+      "y": 3554,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6674/3554.png",
+      "bytes": 40153,
+      "sha256": "7d1a66cc46472ffb35c5f11bdb5dba075799d08f9b89c0964cc7639e108d573a"
+    },
+    {
+      "z": 13,
+      "x": 6674,
+      "y": 3555,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6674/3555.png",
+      "bytes": 42821,
+      "sha256": "5f1ee6fbe35f5204f1c180ff7a2187fd8efa4543ad45c414d98a343a9fbf54e0"
+    },
+    {
+      "z": 13,
+      "x": 6674,
+      "y": 3556,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6674/3556.png",
+      "bytes": 44416,
+      "sha256": "60be27826302b49c6681022d61768ad1b440f5a81eba41bfe662f0cb41b6a11d"
+    },
+    {
+      "z": 13,
+      "x": 6674,
+      "y": 3557,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6674/3557.png",
+      "bytes": 39354,
+      "sha256": "3ae3b554be3dc0b29b62e837195f0dd19b86ac9dfb89439bee2d5be70492e9b2"
+    },
+    {
+      "z": 13,
+      "x": 6675,
+      "y": 3552,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6675/3552.png",
+      "bytes": 40433,
+      "sha256": "01f45f4f640f5badf59d52300e1c833810e871f1cd1a5b71225124a0fada5be9"
+    },
+    {
+      "z": 13,
+      "x": 6675,
+      "y": 3553,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6675/3553.png",
+      "bytes": 34609,
+      "sha256": "8cc0249e4145ad457916238d07f77218c529446b2507886d5f1bb721bbd2795e"
+    },
+    {
+      "z": 13,
+      "x": 6675,
+      "y": 3554,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6675/3554.png",
+      "bytes": 36234,
+      "sha256": "1cef7034b6472ad7f1bd28b0bed4ee3fcc30c9a2b1656ab32f487deafa7bd029"
+    },
+    {
+      "z": 13,
+      "x": 6675,
+      "y": 3555,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6675/3555.png",
+      "bytes": 42135,
+      "sha256": "d61be55fd866bcb419f165bd2d356383660e758c3c946fd8226697bfcff86ec2"
+    },
+    {
+      "z": 13,
+      "x": 6675,
+      "y": 3556,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6675/3556.png",
+      "bytes": 42669,
+      "sha256": "898734e92bfb018822e04081fb081dfd51cea17a17cb393e8607a6b80d8f3b4e"
+    },
+    {
+      "z": 13,
+      "x": 6675,
+      "y": 3557,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6675/3557.png",
+      "bytes": 41110,
+      "sha256": "42b66facf47a4751faf5cc1c11004aa42b0b91e2a15648a08aff01d42d7424aa"
+    },
+    {
+      "z": 13,
+      "x": 6676,
+      "y": 3552,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6676/3552.png",
+      "bytes": 43182,
+      "sha256": "d29f458a9b3d429ae1b3d7baa3a8b876b77cd1b74e976fb31f949983518976d9"
+    },
+    {
+      "z": 13,
+      "x": 6676,
+      "y": 3553,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6676/3553.png",
+      "bytes": 36005,
+      "sha256": "1dc41a09f92369fbd5e68e4d4a434fd016d600885948d027c7086c5503f2c0fa"
+    },
+    {
+      "z": 13,
+      "x": 6676,
+      "y": 3554,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6676/3554.png",
+      "bytes": 33711,
+      "sha256": "d98ec90b26cb9808256d5311376b35168a4be18bdb98556ff074904b9be65904"
+    },
+    {
+      "z": 13,
+      "x": 6676,
+      "y": 3555,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6676/3555.png",
+      "bytes": 45510,
+      "sha256": "2f0d63fb617d777c079e26c7ca1f7abcd35cf2b857f8469f2c78f5dd9c07f6cc"
+    },
+    {
+      "z": 13,
+      "x": 6676,
+      "y": 3556,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6676/3556.png",
+      "bytes": 40577,
+      "sha256": "c10d2eed0f48238b3a7d7ab1693f9bf164e9c0affdbb407c37fa5eae382c1439"
+    },
+    {
+      "z": 13,
+      "x": 6676,
+      "y": 3557,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6676/3557.png",
+      "bytes": 35864,
+      "sha256": "8da422fd0a4931cffc5e07277f1f704c8981615ea16c41d7c347356a4ba1948c"
+    },
+    {
+      "z": 13,
+      "x": 6677,
+      "y": 3552,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6677/3552.png",
+      "bytes": 41465,
+      "sha256": "f914adc65efea9437cca6263918b10858b6f88cfb793a38bd05e549fdf250eeb"
+    },
+    {
+      "z": 13,
+      "x": 6677,
+      "y": 3553,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6677/3553.png",
+      "bytes": 34974,
+      "sha256": "107079dd3f260d4de009e90579637e54444246cd7b8510800f9c68763cba36f5"
+    },
+    {
+      "z": 13,
+      "x": 6677,
+      "y": 3554,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6677/3554.png",
+      "bytes": 33391,
+      "sha256": "fcdf6351dff1933c4e5a40173436238ad7802257e9e3095336dba947833a2fd0"
+    },
+    {
+      "z": 13,
+      "x": 6677,
+      "y": 3555,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6677/3555.png",
+      "bytes": 45841,
+      "sha256": "2c2a6dd1b5280d802a876f71a9a8c1a34000608dc927c69b40c4dba11daf8127"
+    },
+    {
+      "z": 13,
+      "x": 6677,
+      "y": 3556,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6677/3556.png",
+      "bytes": 34997,
+      "sha256": "4707f17501e12b391357a86f98cfd00b418cfec41caaa15ce6656a2b300bed91"
+    },
+    {
+      "z": 13,
+      "x": 6677,
+      "y": 3557,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6677/3557.png",
+      "bytes": 34278,
+      "sha256": "6cac6137ed350b38a3065f44ad5e274fd0731f7e66b993fefd86ae312355c98a"
+    },
+    {
+      "z": 13,
+      "x": 6678,
+      "y": 3552,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6678/3552.png",
+      "bytes": 41050,
+      "sha256": "e86fbb22055c413c35c852be4cfa3059d15393cfe93b5b44f0bacd5f7f2c7aa5"
+    },
+    {
+      "z": 13,
+      "x": 6678,
+      "y": 3553,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6678/3553.png",
+      "bytes": 33390,
+      "sha256": "e94288d8608581fa389ecacd5adde67f060e26321dd038ebf738a8959b30576a"
+    },
+    {
+      "z": 13,
+      "x": 6678,
+      "y": 3554,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6678/3554.png",
+      "bytes": 35470,
+      "sha256": "d31e7d63e704793e3968908e0fd56736375702fa34987890baa76c97636b63ec"
+    },
+    {
+      "z": 13,
+      "x": 6678,
+      "y": 3555,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6678/3555.png",
+      "bytes": 39889,
+      "sha256": "b38aed9c778727d21b35ff21ae8597970940942dea7b10f1d8dcae0328bde59a"
+    },
+    {
+      "z": 13,
+      "x": 6678,
+      "y": 3556,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6678/3556.png",
+      "bytes": 40338,
+      "sha256": "7d6742c3012145c8eb0329c21948c98257af4092abda906b476812f547c9f687"
+    },
+    {
+      "z": 13,
+      "x": 6678,
+      "y": 3557,
+      "url": "https://s3.amazonaws.com/elevation-tiles-prod/terrarium/13/6678/3557.png",
+      "bytes": 33961,
+      "sha256": "1687cb2c0c9ba09eb16979029363bb9243270cd70ccc40eb736d0e62f523401e"
+    }
+  ],
+  "limitations": [
+    "Coarse elevation model, not street/bridge/floor height verification.",
+    "Terrain exaggeration stays at 1.0.",
+    "No current river-level or construction-height claim."
+  ]
+}
