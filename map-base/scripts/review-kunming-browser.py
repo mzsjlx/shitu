@@ -318,9 +318,12 @@ try:
         page.fill('#video-library-search', '米线')
         time.sleep(0.4)
         mixian = page.evaluate("() => Array.from(document.querySelectorAll('#video-library-grid .video-clip-card strong')).map(e => e.textContent.trim())")
-        check('11. Video library shows all 8 creators and search filters "米线"',
-              bool(tab_count >= 8 and any('春燕' in x or '云七爷' in x for x in mixian)),
-              {'tabCount': tab_count, 'results': mixian[:8]})
+        page.locator('#video-library-sources .video-source-tab').nth(1).click()
+        time.sleep(0.4)
+        mixian_tab2 = page.evaluate("() => Array.from(document.querySelectorAll('#video-library-grid .video-clip-card strong')).map(e => e.textContent.trim())")
+        check('11. Video library shows all 8 creators, searches "米线", and switches creator tabs',
+              bool(tab_count >= 8 and any('小锅米线' in x for x in mixian) and any('春燕' in x for x in mixian_tab2)),
+              {'tabCount': tab_count, 'tab1Results': mixian[:6], 'tab2Results': mixian_tab2[:6]})
         page.click('#video-library-close')
         page.evaluate("() => { const d = document.getElementById('food-pick-dialog'); if (d && d.open) d.close(); }")
         time.sleep(0.3)
