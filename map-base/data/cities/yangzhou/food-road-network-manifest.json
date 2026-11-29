@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "city": "yangzhou",
+  "bounds": [
+    119.35,
+    32.35,
+    119.49,
+    32.44
+  ],
+  "source": {
+    "date": "2026-11-25",
+    "sha256": "df534cfeb4c253e93b8a0a4dc177524a3fac74f6bdfb887b0c282e52fb09d10b",
+    "url": "https://download.geofabrik.de/asia/china/jiangsu.html",
+    "fileName": "jiangsu-261125.osm.pbf",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0"
+  },
+  "networkSHA256": "b08e878c7bf43e71fae5dc4a9d827f001233fea00db139d647b71fad014b876b",
+  "bytes": 1025110,
+  "nodes": 13856,
+  "ways": 3447,
+  "footRestrictionWays": 0,
+  "topology": "Only consecutive original OSM node IDs connect; missing nodes break ways. No links are invented at geometric crossings.",
+  "profile": "Approximate walking reference: no motorways or known foot/access restrictions; source bridges and tunnels may connect only at their original nodes."
+}

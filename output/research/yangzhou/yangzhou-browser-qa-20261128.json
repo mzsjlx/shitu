@@ -1,0 +1,223 @@
+{
+  "baseUrl": "http://127.0.0.1:8792",
+  "passed": 18,
+  "total": 18,
+  "checks": [
+    {
+      "name": "1. Map readiness signal and Yangzhou title",
+      "passed": true,
+      "details": {
+        "title": "食途 · 扬州地图",
+        "statusText": "扬州地图已展开"
+      }
+    },
+    {
+      "name": "2. Exact 46 on-map food cards rendered for Yangzhou",
+      "passed": true,
+      "details": {
+        "cardCount": 46
+      }
+    },
+    {
+      "name": "3. Authentic Yangzhou shop names present across districts",
+      "passed": true,
+      "details": {
+        "sampleNames": [
+          "洪达面馆餐厅",
+          "德林玺园（广陵有盐店）",
+          "小家平麻花王（广陵路）",
+          "广陵路金刚蹄 & 青稞饼",
+          "大毛淮扬菜（市井大排档）",
+          "永兴炸鸡（玉器街店）",
+          "玉器街豆腐卷",
+          "樊记火烧店（仁丰里店）",
+          "小胖子大排档（望月路店）",
+          "安康路71-15干拌面馆"
+        ]
+      }
+    },
+    {
+      "name": "4. Video popover opens on card click",
+      "passed": true
+    },
+    {
+      "name": "5. Desktop 1440x960 popover media area >= 2/3 and inside viewport",
+      "passed": true,
+      "details": {
+        "popoverWidth": 310,
+        "popoverHeight": 491,
+        "mediaWidth": 296,
+        "mediaHeight": 343,
+        "ratio": 0.6677057643615797,
+        "inViewport": true
+      }
+    },
+    {
+      "name": "6. Desktop 1440x960 screenshot saved",
+      "passed": true,
+      "details": {
+        "bytes": 1360390
+      }
+    },
+    {
+      "name": "7. Video mounts and advances across two samples (dt >= 0.3s && !paused)",
+      "passed": true,
+      "details": {
+        "t1": {
+          "t": 0,
+          "paused": false
+        },
+        "t2": {
+          "t": 0.888041,
+          "paused": false
+        },
+        "advance": 0.888
+      }
+    },
+    {
+      "name": "8. Strict retained old video stops and removes src on shop switch AND Escape close",
+      "passed": true,
+      "details": {
+        "afterShopSwitch": {
+          "hasRef": true,
+          "paused": true,
+          "hasSrc": false
+        },
+        "afterEscape": {
+          "popoverHidden": true,
+          "hasRef": true,
+          "paused": true,
+          "hasSrc": false
+        }
+      }
+    },
+    {
+      "name": "9. Three-creator shop switcher (永兴炸鸡): creator1 plays & stops on switch, creator2 plays & stops on close",
+      "passed": true,
+      "details": {
+        "clipCount": 3,
+        "c1Adv": 0.791,
+        "c1After": {
+          "hasRef": true,
+          "paused": true,
+          "hasSrc": false
+        },
+        "c2Adv": 0.803,
+        "c2After": {
+          "hasRef": true,
+          "paused": true,
+          "hasSrc": false
+        }
+      }
+    },
+    {
+      "name": "10. Trip route straight-line <-> on-road toggle computes real Yangzhou road legs without disconnection",
+      "passed": true,
+      "details": {
+        "added": [
+          "富春茶社",
+          "怡园饭店",
+          "德林玺园"
+        ],
+        "directCaption": "直线约 5.9 公里",
+        "caption": "沿路约 8.3 公里",
+        "badges": [
+          "沿路约 2.6 公里",
+          "沿路约 2.4 公里",
+          "沿路约 1.8 公里",
+          "沿路约 1.5 公里"
+        ],
+        "roadReady": true,
+        "hasErrorText": false
+      }
+    },
+    {
+      "name": "11. Video library shows all 7 creators and search filters \"火烧\" (樊记火烧店)",
+      "passed": true,
+      "details": {
+        "tabCount": 7,
+        "results": [
+          "樊记火烧店（仁丰里店）"
+        ]
+      }
+    },
+    {
+      "name": "12. Multi-city switching preserves Chongqing, Zhengzhou & Yangzhou isolation",
+      "passed": true,
+      "details": {
+        "cq": "重庆",
+        "zz": "郑州",
+        "yz": "扬州"
+      }
+    },
+    {
+      "name": "13. Street mode road search returns genuine Yangzhou roads matching \"文昌\"",
+      "passed": true,
+      "details": {
+        "results": [
+          "文昌东路",
+          "文昌西路",
+          "文昌中路"
+        ]
+      }
+    },
+    {
+      "name": "14. Standalone preview-yangzhou.html, videos-yangzhou.html & places-yangzhou.html render Yangzhou content",
+      "passed": true,
+      "details": {
+        "city": "扬州",
+        "cardCount": 46,
+        "videosLen": 7911,
+        "placesLen": 5797
+      }
+    },
+    {
+      "name": "15. Mobile 390x844 popover media area >= 2/3, inside viewport & screenshot saved",
+      "passed": true,
+      "details": {
+        "popoverWidth": 260,
+        "popoverHeight": 491,
+        "mediaWidth": 246,
+        "mediaHeight": 346,
+        "ratio": 0.6667397775340749,
+        "inViewport": true,
+        "bytes": 973526
+      }
+    },
+    {
+      "name": "16. Small 320x680 popover media area >= 2/3, inside viewport & screenshot saved",
+      "passed": true,
+      "details": {
+        "popoverWidth": 260,
+        "popoverHeight": 491,
+        "mediaWidth": 246,
+        "mediaHeight": 346,
+        "ratio": 0.6667397775340749,
+        "inViewport": true,
+        "bytes": 229851
+      }
+    },
+    {
+      "name": "17. Landscape 736x414 popover media area >= 2/3, inside viewport & screenshot saved",
+      "passed": true,
+      "details": {
+        "popoverWidth": 310,
+        "popoverHeight": 330,
+        "mediaWidth": 296,
+        "mediaHeight": 231,
+        "ratio": 0.6683870967741935,
+        "inViewport": true,
+        "bytes": 296669
+      }
+    },
+    {
+      "name": "18. Zero uncaught page errors, zero console errors, and zero HTTP 4xx/5xx asset errors",
+      "passed": true,
+      "details": {
+        "pageErrors": [],
+        "consoleErrors": [],
+        "httpErrors": []
+      }
+    }
+  ]
+}

@@ -1,0 +1,933 @@
+{
+  "schemaVersion": 1,
+  "city": "yangzhou",
+  "reviewedOn": "2026-11-28",
+  "source": {
+    "date": "2026-11-25",
+    "fileName": "jiangsu-261125.osm.pbf",
+    "sha256": "df534cfeb4c253e93b8a0a4dc177524a3fac74f6bdfb887b0c282e52fb09d10b",
+    "url": "https://download.geofabrik.de/asia/china/jiangsu.html"
+  },
+  "anchors": [
+    {
+      "key": "delinxiyuan",
+      "name": "德林玺园（广陵有盐店）",
+      "coordinates": [
+        119.43991,
+        32.3903
+      ],
+      "label": "广陵路 · 广陵有盐街区",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 234736390,
+        "name": "广陵路",
+        "url": "https://www.openstreetmap.org/way/234736390",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 12811287339
+      },
+      "anchorDistMetres": 54
+    },
+    {
+      "key": "damao",
+      "name": "大毛淮扬菜（市井大排档）",
+      "coordinates": [
+        119.44335,
+        32.38878
+      ],
+      "label": "徐凝门大街 · 何园旁（候选何园店）",
+      "branchMatch": "candidate",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 234901845,
+        "name": "徐凝门大街",
+        "url": "https://www.openstreetmap.org/way/234901845",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 12810990134
+      },
+      "anchorDistMetres": 34
+    },
+    {
+      "key": "xiaopangzi",
+      "name": "小胖子大排档（望月路店）",
+      "coordinates": [
+        119.38061,
+        32.38658
+      ],
+      "label": "望月路西段美食街",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 1334686730,
+        "name": "望月路",
+        "url": "https://www.openstreetmap.org/way/1334686730",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 2429233854
+      },
+      "anchorDistMetres": 77
+    },
+    {
+      "key": "hongda",
+      "name": "洪达面馆餐厅",
+      "coordinates": [
+        119.456,
+        32.3835
+      ],
+      "label": "施井路 / 东花园东路口",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 234793627,
+        "name": "施井路",
+        "url": "https://www.openstreetmap.org/way/234793627",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 2429271251
+      },
+      "anchorDistMetres": 173
+    },
+    {
+      "key": "mahua",
+      "name": "小家平麻花王（广陵路）",
+      "coordinates": [
+        119.4408,
+        32.3908
+      ],
+      "label": "广陵路中段老街",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 234736390,
+        "name": "广陵路",
+        "url": "https://www.openstreetmap.org/way/234736390",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 12820406412
+      },
+      "anchorDistMetres": 23
+    },
+    {
+      "key": "jingangti",
+      "name": "广陵路金刚蹄 & 青稞饼",
+      "coordinates": [
+        119.4418,
+        32.3908
+      ],
+      "label": "广陵路近皮市街口",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 234736390,
+        "name": "广陵路",
+        "url": "https://www.openstreetmap.org/way/234736390",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 1433725868
+      },
+      "anchorDistMetres": 57
+    },
+    {
+      "key": "yongxing",
+      "name": "永兴炸鸡（玉器街店）",
+      "coordinates": [
+        119.4384,
+        32.4055
+      ],
+      "label": "玉器街中段",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 234901848,
+        "name": "玉器街",
+        "url": "https://www.openstreetmap.org/way/234901848",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 2430259737
+      },
+      "anchorDistMetres": 29
+    },
+    {
+      "key": "doufujuan",
+      "name": "玉器街豆腐卷",
+      "coordinates": [
+        119.4385,
+        32.4068
+      ],
+      "label": "玉器街中北段",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 234901848,
+        "name": "玉器街",
+        "url": "https://www.openstreetmap.org/way/234901848",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 2430259735
+      },
+      "anchorDistMetres": 37
+    },
+    {
+      "key": "huangshang",
+      "name": "黄尚御膳·赤豆元宵（玉器街）",
+      "coordinates": [
+        119.4386,
+        32.4077
+      ],
+      "label": "玉器街北段",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 234901848,
+        "name": "玉器街",
+        "url": "https://www.openstreetmap.org/way/234901848",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 2430259735
+      },
+      "anchorDistMetres": 93
+    },
+    {
+      "key": "fanji",
+      "name": "樊记火烧店（仁丰里店）",
+      "coordinates": [
+        119.43165,
+        32.39075
+      ],
+      "label": "仁丰里南口 / 甘泉路",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 130071687,
+        "name": "甘泉路",
+        "url": "https://www.openstreetmap.org/way/130071687",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 9735100051
+      },
+      "anchorDistMetres": 19
+    },
+    {
+      "key": "ankangmian",
+      "name": "安康路71-15干拌面馆",
+      "coordinates": [
+        119.4532,
+        32.4049
+      ],
+      "label": "安康路近江都路",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 234740796,
+        "name": "安康路",
+        "url": "https://www.openstreetmap.org/way/234740796",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 12809766959
+      },
+      "anchorDistMetres": 135
+    },
+    {
+      "key": "ankangkaoya",
+      "name": "安康路面馆对面烤鸭店",
+      "coordinates": [
+        119.4536,
+        32.4051
+      ],
+      "label": "安康路居民区沿街",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 234740796,
+        "name": "安康路",
+        "url": "https://www.openstreetmap.org/way/234740796",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 12809766959
+      },
+      "anchorDistMetres": 93
+    },
+    {
+      "key": "lampcoffee",
+      "name": "Lamp 燈 Coffee & Cake",
+      "coordinates": [
+        119.43876,
+        32.39717
+      ],
+      "label": "东圈门历史街区",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 1058548787,
+        "name": "东圈门",
+        "url": "https://www.openstreetmap.org/way/1058548787",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 9726781291
+      },
+      "anchorDistMetres": 29
+    },
+    {
+      "key": "siwangtingshaobing",
+      "name": "四望亭梅干菜烧饼加鸡柳",
+      "coordinates": [
+        119.4258,
+        32.3994
+      ],
+      "label": "四望亭路美食片区",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 832192228,
+        "name": "四望亭路",
+        "url": "https://www.openstreetmap.org/way/832192228",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 1055505630
+      },
+      "anchorDistMetres": 39
+    },
+    {
+      "key": "maopailou",
+      "name": "毛牌楼（刘家人店）",
+      "coordinates": [
+        119.4382,
+        32.3907
+      ],
+      "label": "广陵路西段",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 234736390,
+        "name": "广陵路",
+        "url": "https://www.openstreetmap.org/way/234736390",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 1433725864
+      },
+      "anchorDistMetres": 44
+    },
+    {
+      "key": "liangji",
+      "name": "梁记黄桥烧饼（甘泉路店）",
+      "coordinates": [
+        119.4337,
+        32.3907
+      ],
+      "label": "甘泉路 / 南柳巷口",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 833809321,
+        "name": "甘泉路",
+        "url": "https://www.openstreetmap.org/way/833809321",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 1433725865
+      },
+      "anchorDistMetres": 10
+    },
+    {
+      "key": "yangdaganquan",
+      "name": "扬大康源酸奶直营店（甘泉路）",
+      "coordinates": [
+        119.4345,
+        32.3907
+      ],
+      "label": "甘泉路东段",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 833809321,
+        "name": "甘泉路",
+        "url": "https://www.openstreetmap.org/way/833809321",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 1433725866
+      },
+      "anchorDistMetres": 11
+    },
+    {
+      "key": "panlaoban",
+      "name": "潘老板炸鸡（甘泉路店）",
+      "coordinates": [
+        119.4326,
+        32.3907
+      ],
+      "label": "甘泉路中段",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 130071687,
+        "name": "甘泉路",
+        "url": "https://www.openstreetmap.org/way/130071687",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 1433725858
+      },
+      "anchorDistMetres": 16
+    },
+    {
+      "key": "laohushan",
+      "name": "老虎山锅贴（老虎山路）",
+      "coordinates": [
+        119.43523,
+        32.41425
+      ],
+      "label": "老虎山路中段",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 234890973,
+        "name": "老虎山路",
+        "url": "https://www.openstreetmap.org/way/234890973",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 2430137160
+      },
+      "anchorDistMetres": 63
+    },
+    {
+      "key": "lvdoubing",
+      "name": "纯绿豆饼（渡江路）",
+      "coordinates": [
+        119.4363,
+        32.3883
+      ],
+      "label": "渡江路中段",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 234901840,
+        "name": "渡江路",
+        "url": "https://www.openstreetmap.org/way/234901840",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 1433725850
+      },
+      "anchorDistMetres": 15
+    },
+    {
+      "key": "ganquanmigao",
+      "name": "甘泉米糕（仁丰里旁）",
+      "coordinates": [
+        119.43195,
+        32.39068
+      ],
+      "label": "甘泉路 / 仁丰里口",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 130071687,
+        "name": "甘泉路",
+        "url": "https://www.openstreetmap.org/way/130071687",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 9735100051
+      },
+      "anchorDistMetres": 32
+    },
+    {
+      "key": "chenshiyaxue",
+      "name": "陈氏鸭血粉丝汤（渡江路店）",
+      "coordinates": [
+        119.43622,
+        32.3895
+      ],
+      "label": "渡江路北段近甘泉路",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 234901840,
+        "name": "渡江路",
+        "url": "https://www.openstreetmap.org/way/234901840",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 9726812783
+      },
+      "anchorDistMetres": 25
+    },
+    {
+      "key": "ziqi",
+      "name": "滋奇火锅",
+      "coordinates": [
+        119.43297,
+        32.39628
+      ],
+      "label": "文昌中路 · 珍园商圈（候选珍园店）",
+      "branchMatch": "candidate",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 833758298,
+        "name": "文昌中路",
+        "url": "https://www.openstreetmap.org/way/833758298",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 7783099196
+      },
+      "anchorDistMetres": 24
+    },
+    {
+      "key": "dhymalae",
+      "name": "东花园麻辣鹅",
+      "coordinates": [
+        119.4508,
+        32.3792
+      ],
+      "label": "东花园路西段",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 248653831,
+        "name": "东花园路",
+        "url": "https://www.openstreetmap.org/way/248653831",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 2554137922
+      },
+      "anchorDistMetres": 195
+    },
+    {
+      "key": "dhytiebanshao",
+      "name": "东花园铁板烧",
+      "coordinates": [
+        119.4522,
+        32.3796
+      ],
+      "label": "东花园路小吃段",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 248653831,
+        "name": "东花园路",
+        "url": "https://www.openstreetmap.org/way/248653831",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 2554137922
+      },
+      "anchorDistMetres": 56
+    },
+    {
+      "key": "dhyjidanbing",
+      "name": "东花园鸡蛋饼",
+      "coordinates": [
+        119.4529,
+        32.3796
+      ],
+      "label": "东花园路小吃段",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 248653831,
+        "name": "东花园路",
+        "url": "https://www.openstreetmap.org/way/248653831",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 2554137922
+      },
+      "anchorDistMetres": 22
+    },
+    {
+      "key": "dhypujing",
+      "name": "莆京西餐·珍珠奶茶（东花园）",
+      "coordinates": [
+        119.4538,
+        32.3795
+      ],
+      "label": "东花园路中东段",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 248653831,
+        "name": "东花园路",
+        "url": "https://www.openstreetmap.org/way/248653831",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 2554137922
+      },
+      "anchorDistMetres": 101
+    },
+    {
+      "key": "dhyshaobing",
+      "name": "东花园小烧饼",
+      "coordinates": [
+        119.4539,
+        32.3788
+      ],
+      "label": "东花园片区沿街",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 248653831,
+        "name": "东花园路",
+        "url": "https://www.openstreetmap.org/way/248653831",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 7799986251
+      },
+      "anchorDistMetres": 59
+    },
+    {
+      "key": "dhysongji",
+      "name": "宋记小吃（东花园·王中王鸭血粉丝）",
+      "coordinates": [
+        119.4548,
+        32.379
+      ],
+      "label": "东花园片区东段",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 835657889,
+        "name": "东花园路",
+        "url": "https://www.openstreetmap.org/way/835657889",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 7799986250
+      },
+      "anchorDistMetres": 145
+    },
+    {
+      "key": "dhyhanbao",
+      "name": "东花园鸡蛋汉堡（王阿姨菜煎饼）",
+      "coordinates": [
+        119.4556,
+        32.3788
+      ],
+      "label": "东花园东路片区",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 234901881,
+        "name": "东花园东路",
+        "url": "https://www.openstreetmap.org/way/234901881",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 7799970571
+      },
+      "anchorDistMetres": 45
+    },
+    {
+      "key": "fuchun",
+      "name": "富春茶社（总店）",
+      "coordinates": [
+        119.436771,
+        32.392524
+      ],
+      "label": "得胜桥老街",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 1383723948,
+        "name": "得胜桥",
+        "url": "https://www.openstreetmap.org/way/1383723948",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 12820406630
+      },
+      "anchorDistMetres": 24
+    },
+    {
+      "key": "yiyuan",
+      "name": "怡园饭店（总店）",
+      "coordinates": [
+        119.4282,
+        32.3994
+      ],
+      "label": "四望亭路东口 / 汶河北路",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 234901851,
+        "name": "四望亭路",
+        "url": "https://www.openstreetmap.org/way/234901851",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 12148849079
+      },
+      "anchorDistMetres": 11
+    },
+    {
+      "key": "yingbinguan",
+      "name": "扬州迎宾馆",
+      "coordinates": [
+        119.424699,
+        32.40763
+      ],
+      "label": "瘦西湖路 · 瘦西湖畔",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 991247215,
+        "name": "瘦西湖路",
+        "url": "https://www.openstreetmap.org/way/991247215",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 12149063415
+      },
+      "anchorDistMetres": 63
+    },
+    {
+      "key": "xiangyuan",
+      "name": "香园茶社（红园店）",
+      "coordinates": [
+        119.42704,
+        32.40325
+      ],
+      "label": "大虹桥路 · 红园/瘦西湖南门",
+      "branchMatch": "candidate",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 363114896,
+        "name": "大虹桥路",
+        "url": "https://www.openstreetmap.org/way/363114896",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 2430259745
+      },
+      "anchorDistMetres": 74
+    },
+    {
+      "key": "caiyijie",
+      "name": "彩衣街 · 大东门美食街区合集",
+      "coordinates": [
+        119.433923,
+        32.399627
+      ],
+      "label": "彩衣街 / 小秦淮河桥旁",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 234901853,
+        "name": "彩衣街",
+        "url": "https://www.openstreetmap.org/way/234901853",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 1433725889
+      },
+      "anchorDistMetres": 10
+    },
+    {
+      "key": "rongji",
+      "name": "荣记汤馆·药膳鸡",
+      "coordinates": [
+        119.3945,
+        32.3765
+      ],
+      "label": "邗江中路 / 兴城西路片区",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 1329358141,
+        "name": "邗江中路",
+        "url": "https://www.openstreetmap.org/way/1329358141",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 12149063663
+      },
+      "anchorDistMetres": 14
+    },
+    {
+      "key": "tangshifu",
+      "name": "汤师傅糍饭团（康乐新村北门）",
+      "coordinates": [
+        119.40903,
+        32.39095
+      ],
+      "label": "秋雨东路 · 康乐新村北门",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 234901865,
+        "name": "秋雨东路",
+        "url": "https://www.openstreetmap.org/way/234901865",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 1055502765
+      },
+      "anchorDistMetres": 150
+    },
+    {
+      "key": "dingfeng",
+      "name": "顶峰面馆",
+      "coordinates": [
+        119.4092,
+        32.3832
+      ],
+      "label": "宝带小区北门 / 文汇兴城片区",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 356235998,
+        "name": "兴城东路",
+        "url": "https://www.openstreetmap.org/way/356235998",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 3617137282
+      },
+      "anchorDistMetres": 218
+    },
+    {
+      "key": "yangdayzj",
+      "name": "扬大牛奶直销点（扬子江路店）",
+      "coordinates": [
+        119.4112,
+        32.3855
+      ],
+      "label": "扬子江中路沿街",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 1340062429,
+        "name": "扬子江中路",
+        "url": "https://www.openstreetmap.org/way/1340062429",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 1595595399
+      },
+      "anchorDistMetres": 175
+    },
+    {
+      "key": "laochenkaoya",
+      "name": "老陈烤鸭（渡江桥店）",
+      "coordinates": [
+        119.4367,
+        32.3857
+      ],
+      "label": "渡江路 / 南河下交口",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 1059586098,
+        "name": "南河下",
+        "url": "https://www.openstreetmap.org/way/1059586098",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 9735078259
+      },
+      "anchorDistMetres": 26
+    },
+    {
+      "key": "daqilinge",
+      "name": "大麒麟阁（国庆路店）",
+      "coordinates": [
+        119.4357,
+        32.3948
+      ],
+      "label": "国庆路老字号街段",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 234736389,
+        "name": "国庆路",
+        "url": "https://www.openstreetmap.org/way/234736389",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 1433725877
+      },
+      "anchorDistMetres": 7
+    },
+    {
+      "key": "jiangerchougan",
+      "name": "姜二臭干（荷花池）",
+      "coordinates": [
+        119.4253,
+        32.3832
+      ],
+      "label": "荷花池路 / 荷花池公园旁",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 234737606,
+        "name": "荷花池路",
+        "url": "https://www.openstreetmap.org/way/234737606",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 12148849038
+      },
+      "anchorDistMetres": 10
+    },
+    {
+      "key": "sutouling",
+      "name": "荷花池门口酥头令",
+      "coordinates": [
+        119.4255,
+        32.3823
+      ],
+      "label": "荷花池公园南入口",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 234737604,
+        "name": "荷花池路",
+        "url": "https://www.openstreetmap.org/way/234737604",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 2428791134
+      },
+      "anchorDistMetres": 37
+    },
+    {
+      "key": "xiaotanlu292",
+      "name": "292小炭炉（泰州路店）",
+      "coordinates": [
+        119.4475,
+        32.3982
+      ],
+      "label": "泰州路近东关街",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 755987776,
+        "name": "泰州路",
+        "url": "https://www.openstreetmap.org/way/755987776",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 12981642939
+      },
+      "anchorDistMetres": 28
+    },
+    {
+      "key": "wushifu",
+      "name": "吴师傅炸鸡排条（四季园菜场）",
+      "coordinates": [
+        119.4015,
+        32.3902
+      ],
+      "label": "秋雨路 · 四季园菜场",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 360547411,
+        "name": "秋雨路",
+        "url": "https://www.openstreetmap.org/way/360547411",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 2581663300
+      },
+      "anchorDistMetres": 33
+    },
+    {
+      "key": "sijiyuanlaoe",
+      "name": "四季园菜场老鹅（红老鹅）",
+      "coordinates": [
+        119.4023,
+        32.3902
+      ],
+      "label": "秋雨路 · 四季园南门",
+      "branchMatch": "exact",
+      "anchor": {
+        "kind": "osm-way",
+        "id": 360547411,
+        "name": "秋雨路",
+        "url": "https://www.openstreetmap.org/way/360547411",
+        "sourceDate": "2026-11-25",
+        "method": "original-way-node",
+        "nodeId": 3171698856
+      },
+      "anchorDistMetres": 11
+    }
+  ]
+}
