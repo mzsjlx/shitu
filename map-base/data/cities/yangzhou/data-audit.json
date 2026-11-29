@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "city": "yangzhou",
+  "source": "Protomaps / OpenStreetMap",
+  "scope": "扬州核心城区（涵盖东关街、皮市街、彩衣街、甘泉路、文昌阁商圈、瘦西湖至大明寺、望月路及三湾运河走廊）",
+  "bounds": [
+    119.35,
+    32.35,
+    119.49,
+    32.44
+  ],
+  "sourceZoom": 15,
+  "archiveBytes": 2197955,
+  "archiveHeader": {
+    "minZoom": 0,
+    "maxZoom": 15,
+    "bounds": [
+      119.35,
+      32.35,
+      119.49,
+      32.44
+    ]
+  },
+  "osmReplicationTime": "2026-11-26T04:00:00Z",
+  "counters": {
+    "requestedTiles": 154,
+    "presentTiles": 154,
+    "roadLineFragments": 1949,
+    "namedRoadLineFragments": 1303,
+    "unnamedRoadLineFragments": 646,
+    "nonRoadTransportFragmentsExcluded": 63,
+    "buildingPolygonFragments": 9770,
+    "buildingFragmentsWithPositiveHeight": 458,
+    "buildingFragmentsWithoutPositiveHeight": 9312,
+    "namedRoadGroups": 412
+  },
+  "roadClassCounts": {
+    "highway": 69,
+    "major_road": 1171,
+    "minor_road": 645,
+    "path": 64
+  },
+  "checks": {
+    "finiteAndClippedSearchBoundsAndAnchors": true,
+    "everyRequestedTilePresent": true,
+    "roadFragmentsHaveNamedOrUnnamedCounts": true,
+    "buildingHeightCountsBalance": true
+  },
+  "samples": {
+    "文昌中路": {
+      "exact": {
+        "id": "road:文昌中路",
+        "class": "major_road",
+        "detail": "primary",
+        "name": "文昌中路",
+        "bounds": [
+          119.4101214,
+          32.3955581,
+          119.4714716,
+          32.3976869
+        ],
+        "center": [
+          119.4624862,
+          32.3976167
+        ],
+        "bridge": true,
+        "tunnel": false,
+        "bridgeFragments": 5,
+        "tunnelFragments": 0,
+        "segments": 12
+      },
+      "related": [
+        "文昌中路"
+      ]
+    },
+    "四望亭路": {
+      "exact": {
+        "id": "road:四望亭路",
+        "class": "major_road",
+        "detail": "tertiary",
+        "name": "四望亭路",
+        "bounds": [
+          119.396469,
+          32.3988397,
+          119.4284543,
+          32.39963
+        ],
+        "center": [
+          119.4076994,
+          32.3991069
+        ],
+        "bridge": true,
+        "tunnel": false,
+        "bridgeFragments": 3,
+        "tunnelFragments": 0,
+        "segments": 8
+      },
+      "related": [
+        "四望亭路"
+      ]
+    },
+    "甘泉路": {
+      "exact": {
+        "id": "road:甘泉路",
+        "class": "major_road",
+        "detail": "tertiary",
+        "name": "甘泉路",
+        "bounds": [
+          119.4253108,
+          32.3899956,
+          119.4361576,
+          32.3907815
+        ],
+        "center": [
+          119.4262496,
+          32.3900953
+        ],
+        "bridge": true,
+        "tunnel": false,
+        "bridgeFragments": 1,
+        "tunnelFragments": 0,
+        "segments": 3
+      },
+      "related": [
+        "甘泉路"
+      ]
+    }
+  },
+  "limitations": [
+    "All counts are z15 vector-tile fragments except namedRoadGroups; clipped duplicates are not deduplicated physical assets.",
+    "A positive source height is a supplied basemap height, not a claim of survey accuracy or explicit OSM height provenance.",
+    "Road intersection coordinates, bridge/tunnel/floor connectivity, access and turn restrictions are not validated by this index."
+  ]
+}

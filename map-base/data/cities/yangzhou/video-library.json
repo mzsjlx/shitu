@@ -1,0 +1,2804 @@
+{
+  "schemaVersion": 1,
+  "city": "yangzhou",
+  "updatedAt": "2026-11-28",
+  "rights": {
+    "status": "user-confirmed",
+    "confirmedOn": "2026-11-26",
+    "note": "扬州探店视频全部来自用户本会话提供的 7 条抖音分享链接，严格按来源逐一核验原片、门店与街区线索后入库；未明确门头或街区的门店诚实留存在视频库不造点。"
+  },
+  "sources": [
+    {
+      "id": "yz-jideanchifanluo-7687984686039190847",
+      "author": "记得按吃饭洛",
+      "title": "情侣在扬州爽吃18家！二刷依旧吃到爽的城市 #情侣旅行#扬州美食#扬州攻略#扬州早茶",
+      "url": "https://www.douyin.com/video/7687984686039190847",
+      "shareURL": "https://v.douyin.com/EzMYSlnWyU4/",
+      "publishedOn": "2026-09-22",
+      "durationSeconds": 582.3,
+      "sourceSHA256": "6c7357c24e85fa37b2cdf40f7c4ec3e2cd1daa84376cb4efa25b04600e88290d",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片实拍情侣二刷扬州18家探店全程，涵盖德林玺园、大毛淮扬菜、小胖子大排档、洪达面馆、广陵路麻花与金刚蹄、玉器街永兴炸鸡与豆腐卷、仁丰里樊记火烧、安康路干拌面与烤鸭、东圈门Lamp咖啡及四望亭烧饼等；未完整露出门头/街区的5家仅保留在视频库不造点。",
+      "segments": [
+        {
+          "id": "yz-jideanchifanluo-yaoshanji",
+          "name": "扬州本地药膳鸡火锅（未露完整店名）",
+          "category": "特色火锅 / 药膳鸡",
+          "addressText": null,
+          "start": 24.5,
+          "end": 47.5,
+          "posterSecond": 31,
+          "summary": "傍晚抵达扬州首站打卡的本地多年药膳鸡火锅，68元小锅含6份配菜，蔬菜吸饱鸡汤鲜香浓郁（原片仅见玻璃窗“源药膳鸡”，未露完整店名与街区，暂仅留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "321000",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-jideanchifanluo-hongda",
+          "name": "洪达面馆餐厅",
+          "category": "扬州面馆 / 小炒夜宵",
+          "addressText": "江苏省扬州市广陵区施井路与东花园东路交叉口西北约20米（成康百货烟酒旁）",
+          "start": 48,
+          "end": 83,
+          "posterSecond": 60,
+          "summary": "夜间营业的老字号小炒面馆，现炒浇头配干拌面、煎蛋与鲜汤，烟火气十足。",
+          "coordinates": [
+            119.456,
+            32.3835
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "施井路 / 东花园东路口",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍洪达面馆餐厅与隔壁成康百货烟酒门头，位于施井路与东花园东路交口西北侧，采用施井路路段参照。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234793627,
+              "name": "施井路",
+              "url": "https://www.openstreetmap.org/way/234793627",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2429271251
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-jideanchifanluo-delinxiyuan",
+          "name": "德林玺园（广陵有盐店）",
+          "category": "扬州早茶 / 淮扬菜",
+          "addressText": "江苏省扬州市广陵区广陵路269号（广陵有盐文化街区内，近皮市街/何园）",
+          "start": 91,
+          "end": 163,
+          "posterSecond": 118,
+          "summary": "广陵有盐街区内的典雅老派早茶店，烫干丝、蟹黄汤包、翡翠烧卖与三丁包出品精致，还可边吃早茶边赏戏曲。",
+          "coordinates": [
+            119.43991,
+            32.3903
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "广陵路 · 广陵有盐街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍广陵有盐街区内德林玺园早茶（烫干丝、蟹黄汤包与戏曲表演），按 OSM 广陵有盐（way/1059587483）与广陵路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234736390,
+              "name": "广陵路",
+              "url": "https://www.openstreetmap.org/way/234736390",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 12811287339
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-jideanchifanluo-mahua",
+          "name": "小家平麻花王（广陵路）",
+          "category": "传统小吃 / 现炸麻花",
+          "addressText": "江苏省扬州市广陵区广陵路沿街（近广陵有盐/大东门一带）",
+          "start": 194,
+          "end": 205.5,
+          "posterSecond": 199,
+          "summary": "广陵路开了多年的现炸麻花老店，15元一斤装满一大袋，刚出锅酥脆浓香。",
+          "coordinates": [
+            119.4408,
+            32.3908
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "广陵路中段老街",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均在逛广陵路时现买小家平麻花王粗条现炸麻花，按广陵路中段街区参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234736390,
+              "name": "广陵路",
+              "url": "https://www.openstreetmap.org/way/234736390",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 12820406412
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-jideanchifanluo-jingangti",
+          "name": "广陵路金刚蹄 & 青稞饼",
+          "category": "传统烧饼 / 街头小吃",
+          "addressText": "江苏省扬州市广陵区广陵路沿街（炭炉现烤金刚蹄与青稞饼）",
+          "start": 206,
+          "end": 230,
+          "posterSecond": 215,
+          "summary": "广陵路炭炉现烤2元/个“扬州碱水面包”金刚蹄，外韧内暄软；同店10元一袋青稞饼薄脆焦香。",
+          "coordinates": [
+            119.4418,
+            32.3908
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "广陵路近皮市街口",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍广陵路炭炉现烤2元金刚蹄与10元青稞饼，按广陵路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234736390,
+              "name": "广陵路",
+              "url": "https://www.openstreetmap.org/way/234736390",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 1433725868
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-jideanchifanluo-damao",
+          "name": "大毛淮扬菜（市井大排档）",
+          "category": "淮扬菜 / 市井大排档",
+          "addressText": "江苏省扬州市广陵区徐凝门大街55号（何园店；另设史可法路59-3号瘦西湖店）",
+          "start": 231,
+          "end": 302,
+          "posterSecond": 255,
+          "summary": "本地高人气市井淮扬菜馆，一整条江团鱼煲酱香滑嫩、油脂感足，搭配经典淮扬炒菜性价比高。",
+          "coordinates": [
+            119.44335,
+            32.38878
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "徐凝门大街 · 何园旁（候选何园店）",
+            "basis": "video-address",
+            "branchMatch": "candidate",
+            "note": "两位博主均在游览何园/广陵路后就近前往，按紧邻何园的徐凝门大街55号何园店街区参照落点（品牌另设史可法路59-3号瘦西湖店，出行前请核对分店）。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234901845,
+              "name": "徐凝门大街",
+              "url": "https://www.openstreetmap.org/way/234901845",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 12810990134
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-jideanchifanluo-tangshui",
+          "name": "瘦西湖旁本地老甜品糖水铺（未露完整店名）",
+          "category": "甜品糖水 / 刨冰",
+          "addressText": null,
+          "start": 320,
+          "end": 338,
+          "posterSecond": 326,
+          "summary": "逛完瘦西湖后打卡的本地老牌糖水铺，抹茶绵绵冰清爽解暑，招牌朱古力冻饼奶香醇厚（原片仅见“甜品·糖水铺”局部字样，未明确具体道路门牌，暂仅留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "321000",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-jideanchifanluo-yongxing",
+          "name": "永兴炸鸡（玉器街店）",
+          "category": "老式炸鸡 / 街头小吃",
+          "addressText": "江苏省扬州市邗江区玉器街66号（近窦庄菜场）",
+          "start": 339,
+          "end": 357,
+          "posterSecond": 346,
+          "summary": "玉器街常年排队的现炸老式炸鸡，外皮金黄酥脆、鸡肉鲜嫩多汁。",
+          "coordinates": [
+            119.4384,
+            32.4055
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "玉器街中段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "三位博主均在玉器街排队打卡永兴炸鸡（炸鸡腿、鸡柳），按玉器街开放地图路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234901848,
+              "name": "玉器街",
+              "url": "https://www.openstreetmap.org/way/234901848",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2430259737
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-jideanchifanluo-doufujuan",
+          "name": "玉器街豆腐卷",
+          "category": "街头小吃 / 豆腐卷",
+          "addressText": "江苏省扬州市邗江区玉器街91-3号（永兴炸鸡北行数十米）",
+          "start": 358,
+          "end": 372,
+          "posterSecond": 364,
+          "summary": "永兴炸鸡往前走几十米的街头豆腐卷，3.5元/个，双面煎至金黄焦脆刷秘制酱料。",
+          "coordinates": [
+            119.4385,
+            32.4068
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "玉器街中北段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "三位博主均在永兴炸鸡前行数十米处购买金黄焦脆豆腐卷，按玉器街路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234901848,
+              "name": "玉器街",
+              "url": "https://www.openstreetmap.org/way/234901848",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2430259735
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-jideanchifanluo-fanji",
+          "name": "樊记火烧店（仁丰里店）",
+          "category": "传统早点 / 鸡蛋火烧",
+          "addressText": "江苏省扬州市广陵区仁丰里2号（仁丰里南端巷口，近甘泉路/渡江路）",
+          "start": 373,
+          "end": 387,
+          "posterSecond": 379,
+          "summary": "仁丰里口经典鸡蛋火烧加里脊6.5元，先炸后烤酥脆掉渣，趁热咬下咸香满足。",
+          "coordinates": [
+            119.43165,
+            32.39075
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "仁丰里南口 / 甘泉路",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "三位博主实拍“百年传统小吃·樊记火烧店”门头，位于仁丰里南端近甘泉路，采用甘泉路/仁丰里路段参照。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 130071687,
+              "name": "甘泉路",
+              "url": "https://www.openstreetmap.org/way/130071687",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 9735100051
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-jideanchifanluo-xiaopangzi",
+          "name": "小胖子大排档（望月路店）",
+          "category": "大排档 / 海鲜烧烤",
+          "addressText": "江苏省扬州市邗江区望月路497号",
+          "start": 388,
+          "end": 453,
+          "posterSecond": 410,
+          "summary": "望月路人气爆棚的海鲜烧烤大排档，料足味鲜的夜宵好去处。",
+          "coordinates": [
+            119.38061,
+            32.38658
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "望月路西段美食街",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍小胖子大排档门头及海肠捞饭、罗氏虾、烤大油边，对应 OSM 节点 node/13087437663，采用望月路开放地图路段参照。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1334686730,
+              "name": "望月路",
+              "url": "https://www.openstreetmap.org/way/1334686730",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2429233854
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-jideanchifanluo-ankangmian",
+          "name": "安康路71-15干拌面馆",
+          "category": "扬州面馆 / 干拌面",
+          "addressText": "江苏省扬州市广陵区安康路71-15号（05:30–13:30）",
+          "start": 455,
+          "end": 478,
+          "posterSecond": 465,
+          "summary": "安康路71-15号社区老面馆（05:30–13:30），猪油拌干拌面加煎蛋配大片鲜嫩腰花汤，地道本地早间标配。",
+          "coordinates": [
+            119.4532,
+            32.4049
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "安康路近江都路",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍“安康路 71-15”门牌与早间干拌面、腰花汤，按安康路开放地图路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234740796,
+              "name": "安康路",
+              "url": "https://www.openstreetmap.org/way/234740796",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 12809766959
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-jideanchifanluo-ankangkaoya",
+          "name": "安康路面馆对面烤鸭店",
+          "category": "卤味烤鸭 / 本地小吃",
+          "addressText": "江苏省扬州市广陵区安康路（安康路71-15干拌面馆对面）",
+          "start": 479,
+          "end": 497,
+          "posterSecond": 487,
+          "summary": "安康路干拌面馆对面本地人排队的烤鸭店，1/4下庄17元，鸭皮香脆配咸甜卤汁非常下饭。",
+          "coordinates": [
+            119.4536,
+            32.4051
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "安康路居民区沿街",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍安康路干拌面馆对面本地人排队的烤鸭店（1/4下庄配甜卤），按安康路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234740796,
+              "name": "安康路",
+              "url": "https://www.openstreetmap.org/way/234740796",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 12809766959
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-jideanchifanluo-yangda",
+          "name": "扬大酸奶（茉莉花 / 黄桃芦荟）",
+          "category": "本地乳品 / 扬大酸奶",
+          "addressText": null,
+          "start": 498,
+          "end": 507,
+          "posterSecond": 501,
+          "summary": "扬州必喝特色乳品，茉莉花与黄桃芦荟口味清爽解腻（全城多家直营店与商超有售，原片未指明固定门店，仅留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "321000",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-jideanchifanluo-yunhemian",
+          "name": "大运河博物馆周边本地现煮汤面馆（未露店名）",
+          "category": "扬州面馆 / 家常汤面",
+          "addressText": null,
+          "start": 524,
+          "end": 541,
+          "posterSecond": 532,
+          "summary": "逛完大运河博物馆后打卡的本地社区面馆，腰花牛肚面与猪肝肉丝鸡蛋面现点现煮，家常暖胃（未露门头店名与地址，暂仅留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "321000",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-jideanchifanluo-lampcoffee",
+          "name": "Lamp 燈 Coffee & Cake",
+          "category": "咖啡甜品 / 独立咖啡馆",
+          "addressText": "江苏省扬州市广陵区东圈门42号",
+          "start": 542,
+          "end": 549.5,
+          "posterSecond": 545,
+          "summary": "东圈门42号独立咖啡甜品馆，出品创意特调、美式与奶油水果蛋糕，适合逛老街小憩。",
+          "coordinates": [
+            119.43876,
+            32.39717
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东圈门历史街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍“Red:Lamp 燈 Coffee&Cake”门头与特调、蛋糕，采用东圈门开放地图路段（way/1465079586）参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1058548787,
+              "name": "东圈门",
+              "url": "https://www.openstreetmap.org/way/1058548787",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 9726781291
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-jideanchifanluo-siwangtingshaobing",
+          "name": "四望亭梅干菜烧饼加鸡柳",
+          "category": "街头小吃 / 烧饼鸡柳",
+          "addressText": "江苏省扬州市广陵区四望亭路片区",
+          "start": 550,
+          "end": 563.5,
+          "posterSecond": 556,
+          "summary": "四望亭一带念念不忘的梅干菜烧饼夹现炸鸡柳，内加清爽泡菜解腻，香脆过瘾。",
+          "coordinates": [
+            119.4258,
+            32.3994
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "四望亭路美食片区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片说明专程前往四望亭一带复购梅干菜烧饼夹炸鸡柳配泡菜，按四望亭路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 832192228,
+              "name": "四望亭路",
+              "url": "https://www.openstreetmap.org/way/832192228",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 1055505630
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-jideanchifanluo-lvdoubing",
+          "name": "扬州现烤绿豆饼（临走打包 · 未标注分店）",
+          "category": "传统糕点 / 绿豆饼",
+          "addressText": null,
+          "start": 564,
+          "end": 572,
+          "posterSecond": 567,
+          "summary": "返程前打包的栗子、红豆、绿豆三味现烤绿豆饼，皮薄馅足（原片未明确具体门店街区，暂仅留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "321000",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        }
+      ]
+    },
+    {
+      "id": "yz-enendeditu-7687540999098723252",
+      "author": "恩恩的地图",
+      "title": "大学生24h逛吃一座城—江苏扬州📍好吃好玩好逛（一日游攻略 扬州真是常来常新，能感受到扬州文旅真的在很用心的发展扬州旅游，扬州有十分优越的地理环境和历史文化资源，期待扬州新的变化！恩恩扬州一日游快快码住！#扬州美食 #扬州旅游 #江浙沪周边游 #小胖子大排档 #头号生活玩家",
+      "url": "https://www.douyin.com/video/7687540999098723252",
+      "shareURL": "https://v.douyin.com/9Q8LzepoyRM/",
+      "publishedOn": "2026-09-20",
+      "durationSeconds": 195.43,
+      "sourceSHA256": "a70f8c353defcee4ee5698fe11dafba87e459b0d32dccd7071f144be83f58d8a",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片记录大学生24小时扬州一日游，实拍德林玺园早茶（广陵有盐）、大毛淮扬菜与望月路小胖子大排档3家餐饮店；中间广陵有盐漫步、何园、按摩及非遗珍宝馆等非餐饮游览段落已剔除。",
+      "segments": [
+        {
+          "id": "yz-enendeditu-delinxiyuan",
+          "name": "德林玺园（广陵有盐店）",
+          "category": "扬州早茶 / 淮扬菜",
+          "addressText": "江苏省扬州市广陵区广陵路269号（广陵有盐文化街区内，近皮市街/何园）",
+          "start": 24,
+          "end": 55,
+          "posterSecond": 40,
+          "summary": "广陵有盐内本地朋友力荐的早茶店，烫干丝切得细薄清爽、蟹黄汤包汤汁鲜美，还可边品早茶边看非遗戏曲。",
+          "coordinates": [
+            119.43991,
+            32.3903
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "广陵路 · 广陵有盐街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍广陵有盐街区内德林玺园早茶（烫干丝、蟹黄汤包与戏曲表演），按 OSM 广陵有盐（way/1059587483）与广陵路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234736390,
+              "name": "广陵路",
+              "url": "https://www.openstreetmap.org/way/234736390",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 12811287339
+            }
+          },
+          "placeId": "yz-jideanchifanluo-delinxiyuan",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-enendeditu-damao",
+          "name": "大毛淮扬菜（市井大排档）",
+          "category": "淮扬菜 / 市井大排档",
+          "addressText": "江苏省扬州市广陵区徐凝门大街55号（何园店；另设史可法路59-3号瘦西湖店）",
+          "start": 97,
+          "end": 125,
+          "posterSecond": 108,
+          "summary": "逛完何园后人气火爆的市井淮扬菜馆，江团鱼嫩滑酱香、软兜鳝丝Q弹、神仙鸡炖得酥烂，配扬州炒饭超满足。",
+          "coordinates": [
+            119.44335,
+            32.38878
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "徐凝门大街 · 何园旁（候选何园店）",
+            "basis": "video-address",
+            "branchMatch": "candidate",
+            "note": "两位博主均在游览何园/广陵路后就近前往，按紧邻何园的徐凝门大街55号何园店街区参照落点（品牌另设史可法路59-3号瘦西湖店，出行前请核对分店）。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234901845,
+              "name": "徐凝门大街",
+              "url": "https://www.openstreetmap.org/way/234901845",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 12810990134
+            }
+          },
+          "placeId": "yz-jideanchifanluo-damao",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-enendeditu-xiaopangzi",
+          "name": "小胖子大排档（望月路店）",
+          "category": "大排档 / 海鲜烧烤",
+          "addressText": "江苏省扬州市邗江区望月路497号",
+          "start": 157,
+          "end": 182,
+          "posterSecond": 168,
+          "summary": "夜宵打卡望月路小胖子大排档，海肠蛏子捞饭鲜味爆棚、糖心满黄罗氏虾口感似果冻、炭烤大油边滋滋冒油。",
+          "coordinates": [
+            119.38061,
+            32.38658
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "望月路西段美食街",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍小胖子大排档门头及海肠捞饭、罗氏虾、烤大油边，对应 OSM 节点 node/13087437663，采用望月路开放地图路段参照。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1334686730,
+              "name": "望月路",
+              "url": "https://www.openstreetmap.org/way/1334686730",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2429233854
+            }
+          },
+          "placeId": "yz-jideanchifanluo-xiaopangzi",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        }
+      ]
+    },
+    {
+      "id": "yz-xiaoyuyikouxuan-7624108866884880305",
+      "author": "小宇一口炫",
+      "title": "48小时极限逛吃扬州，吃21顿美食#真实生活分享计划 #扬州美食 #创作者扶持计划 #抖音美食推荐官 #抖音美食创作人",
+      "url": "https://www.douyin.com/video/7624108866884880305",
+      "shareURL": "https://v.douyin.com/UjcxsO4fhbA/",
+      "publishedOn": "2026-04-02",
+      "durationSeconds": 265.43,
+      "sourceSHA256": "42b77ea0ef49b03c388d9a5ff31059954856483800a697c7c27ff25be74a053c",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片实拍48小时极限逛吃扬州21家美食，完整覆盖广陵路毛牌楼、甘泉路小吃、玉器街、老虎山锅贴、渡江路小吃、滋奇火锅、东花园7家高密度社区小吃及施井路洪达面馆。",
+      "segments": [
+        {
+          "id": "yz-xiaoyuyikouxuan-maopailou",
+          "name": "毛牌楼（刘家人店）",
+          "category": "扬州早茶 / 手工包子",
+          "addressText": "江苏省扬州市广陵区广陵路336号（人民商场东行约100米）",
+          "start": 12,
+          "end": 60,
+          "posterSecond": 30,
+          "summary": "广陵路336号毛牌楼（刘家人店）早茶实测：干拌面、烫干丝、腰花汤、千层油糕、三丁包、大个头米烧麦与蒸饺一桌仅47元。",
+          "coordinates": [
+            119.4382,
+            32.3907
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "广陵路西段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍“毛牌楼·刘家人店”门头与早茶干拌面、烫干丝、三丁包、千层油糕、米烧麦，按广陵路336号附近路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234736390,
+              "name": "广陵路",
+              "url": "https://www.openstreetmap.org/way/234736390",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 1433725864
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-xiaoyuyikouxuan-liangji",
+          "name": "梁记黄桥烧饼（甘泉路店）",
+          "category": "传统烧饼 / 黄桥烧饼",
+          "addressText": "江苏省扬州市广陵区甘泉路173号（近南柳巷口）",
+          "start": 60.5,
+          "end": 69,
+          "posterSecond": 64,
+          "summary": "甘泉路梁记黄桥烧饼现烤出炉，酥脆掉渣，甜咸口味齐全，单价3至4.6元亲民实在。",
+          "coordinates": [
+            119.4337,
+            32.3907
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "甘泉路 / 南柳巷口",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均打卡甘泉路梁记黄桥烧饼（甜芝麻、梅干菜、葱油等），按甘泉路近南柳巷路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 833809321,
+              "name": "甘泉路",
+              "url": "https://www.openstreetmap.org/way/833809321",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 1433725865
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-xiaoyuyikouxuan-yangdaganquan",
+          "name": "扬大康源酸奶直营店（甘泉路）",
+          "category": "本地乳品 / 扬大酸奶",
+          "addressText": "江苏省扬州市广陵区甘泉路沿街",
+          "start": 69.5,
+          "end": 75,
+          "posterSecond": 72,
+          "summary": "甘泉路扬大康源酸奶直营店，购入两杯特色口味酸奶仅6.3元，清爽解腻。",
+          "coordinates": [
+            119.4345,
+            32.3907
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "甘泉路东段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍甘泉路“扬大康源乳业”直营店购入茉莉花等口味酸奶，按甘泉路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 833809321,
+              "name": "甘泉路",
+              "url": "https://www.openstreetmap.org/way/833809321",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 1433725866
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-xiaoyuyikouxuan-panlaoban",
+          "name": "潘老板炸鸡（甘泉路店）",
+          "category": "老式炸鸡 / 街头小吃",
+          "addressText": "江苏省扬州市广陵区甘泉路沿街（近文昌商圈/仁丰里）",
+          "start": 75.5,
+          "end": 81.5,
+          "posterSecond": 78,
+          "summary": "甘泉路潘老板炸鸡，现炸脆皮鸡腿外酥里嫩，逛街解馋小食。",
+          "coordinates": [
+            119.4326,
+            32.3907
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "甘泉路中段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均在甘泉路一带打卡潘老板现称脆皮炸鸡腿，按甘泉路中段路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 130071687,
+              "name": "甘泉路",
+              "url": "https://www.openstreetmap.org/way/130071687",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 1433725858
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-xiaoyuyikouxuan-yongxing",
+          "name": "永兴炸鸡（玉器街店）",
+          "category": "老式炸鸡 / 街头小吃",
+          "addressText": "江苏省扬州市邗江区玉器街66号（近窦庄菜场）",
+          "start": 84.5,
+          "end": 94,
+          "posterSecond": 89,
+          "summary": "玉器街永兴炸鸡10元大鸡腿，现炸外皮酥香、内里肉质鲜嫩。",
+          "coordinates": [
+            119.4384,
+            32.4055
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "玉器街中段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "三位博主均在玉器街排队打卡永兴炸鸡（炸鸡腿、鸡柳），按玉器街开放地图路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234901848,
+              "name": "玉器街",
+              "url": "https://www.openstreetmap.org/way/234901848",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2430259737
+            }
+          },
+          "placeId": "yz-jideanchifanluo-yongxing",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-xiaoyuyikouxuan-doufujuan",
+          "name": "玉器街豆腐卷",
+          "category": "街头小吃 / 豆腐卷",
+          "addressText": "江苏省扬州市邗江区玉器街91-3号（永兴炸鸡北行数十米）",
+          "start": 94.5,
+          "end": 101.5,
+          "posterSecond": 98,
+          "summary": "玉器街3元/个现煎豆腐卷，外皮金黄焦脆、内馅鲜嫩。",
+          "coordinates": [
+            119.4385,
+            32.4068
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "玉器街中北段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "三位博主均在永兴炸鸡前行数十米处购买金黄焦脆豆腐卷，按玉器街路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234901848,
+              "name": "玉器街",
+              "url": "https://www.openstreetmap.org/way/234901848",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2430259735
+            }
+          },
+          "placeId": "yz-jideanchifanluo-doufujuan",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-xiaoyuyikouxuan-huangshang",
+          "name": "黄尚御膳·赤豆元宵（玉器街）",
+          "category": "甜品 / 赤豆元宵",
+          "addressText": "江苏省扬州市邗江区玉器街（玉器街豆腐卷对面约100米）",
+          "start": 102,
+          "end": 107.5,
+          "posterSecond": 105,
+          "summary": "玉器街豆腐卷对面约100米的赤豆元宵小铺，软糯香甜暖胃。",
+          "coordinates": [
+            119.4386,
+            32.4077
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "玉器街北段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍玉器街豆腐卷对面约100米处打卡软糯赤豆元宵，按玉器街路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234901848,
+              "name": "玉器街",
+              "url": "https://www.openstreetmap.org/way/234901848",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2430259735
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-xiaoyuyikouxuan-laohushan",
+          "name": "老虎山锅贴（老虎山路）",
+          "category": "传统早点 / 锅贴",
+          "addressText": "江苏省扬州市邗江区老虎山路沿街",
+          "start": 108,
+          "end": 114,
+          "posterSecond": 111,
+          "summary": "老虎山路人气锅贴老店，6元5个现煎锅贴搭配5元一碗红豆汤，酥脆鲜香。",
+          "coordinates": [
+            119.43523,
+            32.41425
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "老虎山路中段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均打卡老虎山锅贴（5只6元配赤豆汤），对应 OSM 节点 node/13607603262，采用老虎山路路段参照。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234890973,
+              "name": "老虎山路",
+              "url": "https://www.openstreetmap.org/way/234890973",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2430137160
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-xiaoyuyikouxuan-lvdoubing",
+          "name": "纯绿豆饼（渡江路）",
+          "category": "传统糕点 / 绿豆饼",
+          "addressText": "江苏省扬州市广陵区渡江路沿街（近老陈烤鸭/甘泉路口）",
+          "start": 114.2,
+          "end": 117.2,
+          "posterSecond": 115.5,
+          "summary": "打车前往渡江路一带打卡现烤纯绿豆饼，皮薄绵密微甜。",
+          "coordinates": [
+            119.4363,
+            32.3883
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "渡江路中段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均在渡江路打卡1元/个现烤纯绿豆饼、红豆饼，按渡江路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234901840,
+              "name": "渡江路",
+              "url": "https://www.openstreetmap.org/way/234901840",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 1433725850
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-xiaoyuyikouxuan-fanji",
+          "name": "樊记火烧店（仁丰里店）",
+          "category": "传统早点 / 鸡蛋火烧",
+          "addressText": "江苏省扬州市广陵区仁丰里2号（仁丰里南端巷口，近甘泉路/渡江路）",
+          "start": 117.5,
+          "end": 126,
+          "posterSecond": 121,
+          "summary": "仁丰里口百年传统小吃樊记火烧店，先油炸再火烤，鸡蛋火烧加里脊香酥似油饼。",
+          "coordinates": [
+            119.43165,
+            32.39075
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "仁丰里南口 / 甘泉路",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "三位博主实拍“百年传统小吃·樊记火烧店”门头，位于仁丰里南端近甘泉路，采用甘泉路/仁丰里路段参照。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 130071687,
+              "name": "甘泉路",
+              "url": "https://www.openstreetmap.org/way/130071687",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 9735100051
+            }
+          },
+          "placeId": "yz-jideanchifanluo-fanji",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-xiaoyuyikouxuan-ganquanmigao",
+          "name": "甘泉米糕（仁丰里旁）",
+          "category": "传统糕点 / 现蒸米糕",
+          "addressText": "江苏省扬州市广陵区仁丰里南口（樊记火烧店隔壁，近甘泉路）",
+          "start": 126.2,
+          "end": 130.5,
+          "posterSecond": 128,
+          "summary": "樊记火烧店隔壁的甘泉米糕，现蒸清甜松软，顺路一站式打卡。",
+          "coordinates": [
+            119.43195,
+            32.39068
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "甘泉路 / 仁丰里口",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍樊记火烧店隔壁“甘泉米糕”，按甘泉路近仁丰里口路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 130071687,
+              "name": "甘泉路",
+              "url": "https://www.openstreetmap.org/way/130071687",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 9735100051
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-xiaoyuyikouxuan-chenshiyaxue",
+          "name": "陈氏鸭血粉丝汤（渡江路店）",
+          "category": "面食小吃 / 鸭血粉丝干拌面",
+          "addressText": "江苏省扬州市广陵区渡江路228号（近渡江路与甘泉路交口）",
+          "start": 131,
+          "end": 141,
+          "posterSecond": 136,
+          "summary": "渡江路老字号陈氏鸭血粉丝汤，招牌鸭油干拌面配鲜美腰花汤，地道市井味。",
+          "coordinates": [
+            119.43622,
+            32.3895
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "渡江路北段近甘泉路",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍渡江路陈氏老鸭粉丝汤招牌干拌面与腰花汤，按渡江路北段路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234901840,
+              "name": "渡江路",
+              "url": "https://www.openstreetmap.org/way/234901840",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 9726812783
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-xiaoyuyikouxuan-ziqi",
+          "name": "滋奇火锅",
+          "category": "扬州本土火锅 / 鸭掌锅",
+          "addressText": "江苏省扬州市广陵区文昌中路492号珍园店（另设淮海路114号瘦西湖店）",
+          "start": 141.5,
+          "end": 165,
+          "posterSecond": 151,
+          "summary": "扬州本土老牌火锅滋奇火锅，鲜香牛油锅底煮招牌酥脆鸭掌、吊龙与肥牛卷，饭后步行逛东关街。",
+          "coordinates": [
+            119.43297,
+            32.39628
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "文昌中路 · 珍园商圈（候选珍园店）",
+            "basis": "video-address",
+            "branchMatch": "candidate",
+            "note": "两位博主均打卡扬州老牌滋奇火锅招牌鸭掌锅，小宇饭后步行至东关街消食；按 OSM 节点 node/13094063530（珍园店）参照落点，另设淮海路114号店，出行前请核对分店。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 833758298,
+              "name": "文昌中路",
+              "url": "https://www.openstreetmap.org/way/833758298",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 7783099196
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-xiaoyuyikouxuan-dhymalae",
+          "name": "东花园麻辣鹅",
+          "category": "扬州卤味 / 麻辣鹅",
+          "addressText": "江苏省扬州市广陵区东花园片区（东花园路近联谊路一带）",
+          "start": 170.5,
+          "end": 184.5,
+          "posterSecond": 176,
+          "summary": "东花园片区人气麻辣鹅，35元购入1/4只现斩拌秘制麻辣酱汁，肉质紧实入味。",
+          "coordinates": [
+            119.4508,
+            32.3792
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东花园路西段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均首站打卡东花园麻辣鹅（1/4鹅拌麻辣卤汁），按东花园路开放地图路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 248653831,
+              "name": "东花园路",
+              "url": "https://www.openstreetmap.org/way/248653831",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2554137922
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-xiaoyuyikouxuan-dhytiebanshao",
+          "name": "东花园铁板烧",
+          "category": "街头夜宵 / 铁板鱿鱼",
+          "addressText": "江苏省扬州市广陵区东花园片区（东花园路沿街，紧邻东花园鸡蛋饼）",
+          "start": 185,
+          "end": 192,
+          "posterSecond": 188,
+          "summary": "东花园铁板烧老摊，铁板猛火现炒酱香浓郁，逛吃必点。",
+          "coordinates": [
+            119.4522,
+            32.3796
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东花园路小吃段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均打卡东花园铁板烧/铁板鱿鱼配洋葱土豆丝，按东花园路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 248653831,
+              "name": "东花园路",
+              "url": "https://www.openstreetmap.org/way/248653831",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2554137922
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-xiaoyuyikouxuan-dhyjidanbing",
+          "name": "东花园鸡蛋饼",
+          "category": "街头小吃 / 鸡蛋饼",
+          "addressText": "江苏省扬州市广陵区东花园片区（东花园铁板烧隔壁）",
+          "start": 192.5,
+          "end": 202.5,
+          "posterSecond": 197,
+          "summary": "东花园铁板烧隔壁现烙鸡蛋饼，夹鸡蛋韭菜在铁锅焙至外脆里香。",
+          "coordinates": [
+            119.4529,
+            32.3796
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东花园路小吃段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均在东花园铁板烧隔壁打卡现烙脆皮鸡蛋饼（卷海带丝与香肠），按东花园路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 248653831,
+              "name": "东花园路",
+              "url": "https://www.openstreetmap.org/way/248653831",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2554137922
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-xiaoyuyikouxuan-dhypujing",
+          "name": "莆京西餐·珍珠奶茶（东花园）",
+          "category": "老牌奶茶 / 街头饮品",
+          "addressText": "江苏省扬州市广陵区东花园片区（东花园鸡蛋饼往前约100米）",
+          "start": 203,
+          "end": 212,
+          "posterSecond": 207,
+          "summary": "东花园鸡蛋饼前行约100米的老牌珍珠奶茶，小时候的古早奶香，性价比超高。",
+          "coordinates": [
+            119.4538,
+            32.3795
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东花园路中东段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均在东花园片区打卡5元大杯古早珍珠奶茶老店，按东花园路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 248653831,
+              "name": "东花园路",
+              "url": "https://www.openstreetmap.org/way/248653831",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2554137922
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-xiaoyuyikouxuan-dhyshaobing",
+          "name": "东花园小烧饼",
+          "category": "传统烧饼 / 街头小吃",
+          "addressText": "江苏省扬州市广陵区东花园片区（东花园珍珠奶茶店对面）",
+          "start": 212.5,
+          "end": 218.5,
+          "posterSecond": 215,
+          "summary": "东花园奶茶店对面现烤小烧饼，个头小巧酥脆，边逛边吃不占地。",
+          "coordinates": [
+            119.4539,
+            32.3788
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东花园片区沿街",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均在东花园奶茶店对面打卡3.5元5个酥脆小烧饼，按东花园路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 248653831,
+              "name": "东花园路",
+              "url": "https://www.openstreetmap.org/way/248653831",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 7799986251
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-xiaoyuyikouxuan-dhysongji",
+          "name": "宋记小吃（东花园·王中王鸭血粉丝）",
+          "category": "小吃面馆 / 鸭血粉丝",
+          "addressText": "江苏省扬州市广陵区东花园片区（东花园路/东花园东路一带）",
+          "start": 219,
+          "end": 225,
+          "posterSecond": 221,
+          "summary": "东花园片区宋记小吃王中王鸭血粉丝，汤鲜料足，本地居民常去。",
+          "coordinates": [
+            119.4548,
+            32.379
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东花园片区东段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均打卡东花园宋记小吃王中王鸭血粉丝汤，按东花园路/东花园东路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 835657889,
+              "name": "东花园路",
+              "url": "https://www.openstreetmap.org/way/835657889",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 7799986250
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-xiaoyuyikouxuan-dhyhanbao",
+          "name": "东花园鸡蛋汉堡（王阿姨菜煎饼）",
+          "category": "街头小吃 / 鸡蛋汉堡",
+          "addressText": "江苏省扬州市广陵区东花园片区（东花园东路一带）",
+          "start": 225.5,
+          "end": 234.5,
+          "posterSecond": 230,
+          "summary": "东花园鸡蛋汉堡·王阿姨菜煎饼，现煎鸡蛋汉堡刷甜辣酱，外焦里嫩。",
+          "coordinates": [
+            119.4556,
+            32.3788
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东花园东路片区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均实拍“东花园鸡蛋汉堡·王阿姨菜煎饼”摊位（3.5元现煎刷甜辣酱），按东花园东路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234901881,
+              "name": "东花园东路",
+              "url": "https://www.openstreetmap.org/way/234901881",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 7799970571
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-xiaoyuyikouxuan-hongda",
+          "name": "洪达面馆餐厅",
+          "category": "扬州面馆 / 小炒夜宵",
+          "addressText": "江苏省扬州市广陵区施井路与东花园东路交叉口西北约20米（成康百货烟酒旁）",
+          "start": 235,
+          "end": 264.8,
+          "posterSecond": 247,
+          "summary": "夜宵打卡施井路老字号洪达面馆餐厅，干拌面加煎蛋、大杂烩与青椒肉丝浇头一共仅28元，锅气十足。",
+          "coordinates": [
+            119.456,
+            32.3835
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "施井路 / 东花园东路口",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍洪达面馆餐厅与隔壁成康百货烟酒门头，位于施井路与东花园东路交口西北侧，采用施井路路段参照。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234793627,
+              "name": "施井路",
+              "url": "https://www.openstreetmap.org/way/234793627",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2429271251
+            }
+          },
+          "placeId": "yz-jideanchifanluo-hongda",
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        }
+      ]
+    },
+    {
+      "id": "yz-holaxiaocelao-7552361985225100583",
+      "author": "HOLA小测佬",
+      "title": "全球十大美食之都！中国国宴之乡！100多种美食！吃什么？ #美食 #旅行 #扬州",
+      "url": "https://www.douyin.com/video/7552361985225100583",
+      "shareURL": "https://v.douyin.com/yRVmsf3v2zw/",
+      "publishedOn": "2025-09-21",
+      "durationSeconds": 337.3,
+      "sourceSHA256": "42738331687e1e4181fc0e319f8b999d07654c1cecc84b35383cc5318a733700",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2025年原片横屏实拍扬州“国宴之乡”一日三餐名店：得胜桥富春茶社总店早茶、四望亭路怡园饭店黑珍珠午宴及瘦西湖路扬州迎宾馆国宴晚餐。",
+      "segments": [
+        {
+          "id": "yz-holaxiaocelao-fuchun",
+          "name": "富春茶社（总店）",
+          "category": "中华老字号 / 扬州早茶",
+          "addressText": "江苏省扬州市广陵区得胜桥35号",
+          "start": 19,
+          "end": 96,
+          "posterSecond": 45,
+          "summary": "百年中华老字号富春茶社总店早茶实拍，品尝魁龙珠茗茶、三丁包、千层油糕、蟹黄汤包与经典烫干丝。",
+          "coordinates": [
+            119.436771,
+            32.392524
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "得胜桥老街",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍百年老字号富春茶社总店早茶（魁龙珠茶、三丁包、千层油糕、蟹黄汤包），对应 OSM 节点 node/2430289562，采用得胜桥路段参照。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1383723948,
+              "name": "得胜桥",
+              "url": "https://www.openstreetmap.org/way/1383723948",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 12820406630
+            }
+          },
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-holaxiaocelao-yiyuan",
+          "name": "怡园饭店（总店）",
+          "category": "黑珍珠 / 经典淮扬菜",
+          "addressText": "江苏省扬州市广陵区四望亭路1号（近四望亭/汶河北路口）",
+          "start": 99,
+          "end": 191,
+          "posterSecond": 145,
+          "summary": "四望亭路怡园饭店展现淮扬极致刀工：横切36片竖切千余刀的文思豆腐与大煮干丝，配十余种配料的金黄扬州炒饭。",
+          "coordinates": [
+            119.4282,
+            32.3994
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "四望亭路东口 / 汶河北路",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍怡园饭店大煮干丝、文思豆腐与金黄扬州炒饭，按四望亭路1号东口路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234901851,
+              "name": "四望亭路",
+              "url": "https://www.openstreetmap.org/way/234901851",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 12148849079
+            }
+          },
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-holaxiaocelao-yingbinguan",
+          "name": "扬州迎宾馆",
+          "category": "国宴淮扬菜 / 园林名宴",
+          "addressText": "江苏省扬州市邗江区瘦西湖路48号",
+          "start": 193,
+          "end": 328,
+          "posterSecond": 258,
+          "summary": "瘦西湖畔扬州迎宾馆定制国宴淮扬菜：蓑衣黄瓜、酥炸鱼鳞、汤清如水的清炖狮子头、脱骨八宝葫芦鸭与虾子阳春面。",
+          "coordinates": [
+            119.424699,
+            32.40763
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "瘦西湖路 · 瘦西湖畔",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍扬州迎宾馆国宴淮扬菜（蓑衣黄瓜、酥炸鱼鳞、清炖狮子头、八宝葫芦鸭、虾子阳春面），对应 OSM 节点 node/2430259943，采用瘦西湖路路段参照。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 991247215,
+              "name": "瘦西湖路",
+              "url": "https://www.openstreetmap.org/way/991247215",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 12149063415
+            }
+          },
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        }
+      ]
+    },
+    {
+      "id": "yz-qilaoban-7487374948118416680",
+      "author": "戚老板样子要有",
+      "title": "烟花三月下扬州，吃美食、看美女、观美景；都说江苏十三太保不团结，这次能不能给扬州点个赞👍#扬州#江苏#旅游#美食#三百块钱来包你",
+      "url": "https://www.douyin.com/video/7487374948118416680",
+      "shareURL": "https://v.douyin.com/u9D11Rp0YOg/",
+      "publishedOn": "2025-03-30",
+      "durationSeconds": 427.6,
+      "sourceSHA256": "d413a9e1195851d032bd8e97164ab2c53c7e1461b0cfec3862ed02b19686d795",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2025年原片记录烟花三月扬州一日游，实拍香园茶社早茶（随后游瘦西湖）、本地巷口豆腐卷与鸭血粉丝及小硕蛋炒饭；后两家未见街区地址线索，诚实保留在视频库不造点。",
+      "segments": [
+        {
+          "id": "yz-qilaoban-xiangyuan",
+          "name": "香园茶社（红园店）",
+          "category": "扬州早茶 / 园林茶社",
+          "addressText": "江苏省扬州市邗江区大虹桥路1号（红园旁，近瘦西湖南门）",
+          "start": 49,
+          "end": 124,
+          "posterSecond": 75,
+          "summary": "打车前往香园茶社喝早茶，实拍现蒸皮薄多汁的蟹黄汤包与传统早点，饭后就近漫步瘦西湖。",
+          "coordinates": [
+            119.42704,
+            32.40325
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "大虹桥路 · 红园/瘦西湖南门",
+            "basis": "video-address",
+            "branchMatch": "candidate",
+            "note": "原片实拍“香园茶社 XIANGYUAN”早茶蟹黄汤包后即逛瘦西湖，按紧邻瘦西湖的大虹桥路1号红园店（OSM 红园 way/1319429661）参照落点，出发前请核对营业与分店。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 363114896,
+              "name": "大虹桥路",
+              "url": "https://www.openstreetmap.org/way/363114896",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2430259745
+            }
+          },
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-qilaoban-doufujuan",
+          "name": "扬州巷口豆腐卷与鸭血粉丝（未露店名街区）",
+          "category": "街头小吃 / 豆腐卷鸭血粉丝",
+          "addressText": null,
+          "start": 205,
+          "end": 227,
+          "posterSecond": 215,
+          "summary": "游览间隙打卡的本地巷口摊位，现煎豆腐卷配热腾腾鸭血粉丝汤（原片未拍到店名招牌与路牌，仅留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "321000",
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-qilaoban-xiaoshuo",
+          "name": "小硕蛋炒饭（未明确街区地址）",
+          "category": "扬州炒饭 / 家常快餐",
+          "addressText": null,
+          "start": 262,
+          "end": 305,
+          "posterSecond": 280,
+          "summary": "原片实拍“小硕蛋炒饭”门头及大火现炒扬州蛋炒饭（公开地图暂未查到确切街区门牌，按规则仅留视频库不造点）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "321000",
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        }
+      ]
+    },
+    {
+      "id": "yz-pingguoweixingxing-7665001553099707899",
+      "author": "苹果味星星🍏",
+      "title": "来扬州你们就就记住这两条街就够了！！！逛吃到爽！！！ #城市老街烟火气 #扬州小吃 #烟火气 #扬州旅游攻略 #扬州美食",
+      "url": "https://www.douyin.com/video/7665001553099707899",
+      "shareURL": "https://v.douyin.com/SI3dQM6hrOw/",
+      "publishedOn": "2026-07-21",
+      "durationSeconds": 45.2,
+      "sourceSHA256": "ccda0263e5797eff6bfccf116ac36bd96e127883bbf8449900119059ea36409f",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片一镜串联过小秦淮河桥后的彩衣街与大东门街8家烟火气老街美食，以街区合集点位落位于 OSM 彩衣街。",
+      "segments": [
+        {
+          "id": "yz-pingguoweixingxing-caiyijie",
+          "name": "彩衣街 · 大东门美食街区合集",
+          "category": "老街小吃合集 / 彩衣街",
+          "addressText": "江苏省扬州市广陵区彩衣街至大东门街沿线（过小秦淮河桥）",
+          "start": 0,
+          "end": 45,
+          "posterSecond": 17,
+          "summary": "过小秦淮河桥直入彩衣街与大东门街，一站式推荐老式炸串刮凉粉、大东门灌饼王、东云米酪、花姐臭豆腐、小觉林麻花王、青稞馍饼、百年福桂花糕、东门饭店与大东门馄饨王。",
+          "coordinates": [
+            119.433923,
+            32.399627
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "彩衣街 / 小秦淮河桥旁",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片一站串联彩衣街与大东门街8家老街口碑小吃（大东门灌饼王、东云米酪、花姐臭豆腐、小觉林麻花王、青稞馍饼、百年福桂花糕、东门饭店、大东门馄饨王），采用 OSM 彩衣街 way/234901853 参照。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234901853,
+              "name": "彩衣街",
+              "url": "https://www.openstreetmap.org/way/234901853",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 1433725889
+            }
+          },
+          "footageNote": "2026年原视频 · 价格、营业及排队情况请以到店最新为准。"
+        }
+      ]
+    },
+    {
+      "id": "yz-yingyingchibubao-7531318727658081570",
+      "author": "盈盈吃不饱🍖",
+      "title": "极限48小时逛吃江苏扬州！两天打卡30家美食！ #不减肥一天吃什么 #爱吃食物的小女孩 #扬州美食 #江苏扬州 #PL蹭不掉粉底液",
+      "url": "https://www.douyin.com/video/7531318727658081570",
+      "shareURL": "https://v.douyin.com/FUgmsSjZOrA/",
+      "publishedOn": "2025-07-26",
+      "durationSeconds": 650.97,
+      "sourceSHA256": "5cb428949217fc654ec7e9bb2a81df9eca120f7fd60928f6d9d1ce939d35d953",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2025年原片记录48小时极限打卡扬州30家美食，涵盖荣记药膳鸡、康乐新村糍饭团、顶峰面馆、渡江路/甘泉路/广陵路/国庆路小吃、荷花池、东花园7家小吃、292小炭炉、毛牌楼、四季园菜场、玉器街、老虎山锅贴及滋奇火锅；已剔除粉底液广告与大运河博物馆非餐饮段，外卖/流动摊/无门头店仅留视频库。",
+      "segments": [
+        {
+          "id": "yz-yingyingchibubao-rongji",
+          "name": "荣记汤馆·药膳鸡",
+          "category": "特色火锅 / 药膳鸡",
+          "addressText": "江苏省扬州市邗江区兴城西路93号附近（邗江中路与兴城西路交汇片区）",
+          "start": 20,
+          "end": 55.5,
+          "posterSecond": 30,
+          "summary": "抵达首站打卡荣记汤馆药膳鸡，68元套餐含鸡肉锅与6份素菜，汤鲜味清配秘制甜醋辣椒蘸料越吃越香。",
+          "coordinates": [
+            119.3945,
+            32.3765
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "邗江中路 / 兴城西路片区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍“荣记汤馆·药膳鸡”门头与68元药膳鸡小锅配6素菜及甜醋辣椒蘸料，按邗江中路与兴城西路片区路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1329358141,
+              "name": "邗江中路",
+              "url": "https://www.openstreetmap.org/way/1329358141",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 12149063663
+            }
+          },
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-xiyou",
+          "name": "西呦gogo炸鸡（外卖夜宵）",
+          "category": "韩式炸鸡 / 外卖",
+          "addressText": null,
+          "start": 56,
+          "end": 79,
+          "posterSecond": 66,
+          "summary": "晚上回酒店点的玉米奶酪与甜辣果酱双拼炸鸡外卖，鲜嫩多汁（外卖未探实体门店，仅留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "321000",
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-tangshifu",
+          "name": "汤师傅糍饭团（康乐新村北门）",
+          "category": "早点小吃 / 糍饭团",
+          "addressText": "江苏省扬州市邗江区秋雨东路康乐新村北门书报亭旁",
+          "start": 110,
+          "end": 131.5,
+          "posterSecond": 120,
+          "summary": "康乐新村北门书报亭旁的汤师傅糍饭团，5元一份红白糯米铺芝麻白糖，可要求脆油条与软油条各加一半。",
+          "coordinates": [
+            119.40903,
+            32.39095
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "秋雨东路 · 康乐新村北门",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片标注“康乐新村北门书报亭买汤师傅糍饭团”（5元双拼油条红白糯米甜糍饭团），紧邻 OSM 康乐片区（秋雨东路）参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234901865,
+              "name": "秋雨东路",
+              "url": "https://www.openstreetmap.org/way/234901865",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 1055502765
+            }
+          },
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-dingfeng",
+          "name": "顶峰面馆",
+          "category": "扬州面馆 / 干拌面腰花汤",
+          "addressText": "江苏省扬州市邗江区苏农路41号（宝带北大门东侧，距康乐新村步行约9分钟）",
+          "start": 132,
+          "end": 155.5,
+          "posterSecond": 142,
+          "summary": "距康乐新村步行约9分钟的顶峰面馆，18元干拌面配鲜腰花汤套餐，趁热拌匀酱油猪油香浓油润。",
+          "coordinates": [
+            119.4092,
+            32.3832
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "宝带小区北门 / 文汇兴城片区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍从康乐新村步行约9分钟打卡顶峰面馆干拌面配鲜腰花汤（18元套餐），按宝带片区邻近道路参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 356235998,
+              "name": "兴城东路",
+              "url": "https://www.openstreetmap.org/way/356235998",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 3617137282
+            }
+          },
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-yangdayzj",
+          "name": "扬大牛奶直销点（扬子江路店）",
+          "category": "本地乳品 / 扬大酸奶",
+          "addressText": "江苏省扬州市邗江区扬子江中路沿线（近文汇东路/宝带片区）",
+          "start": 156,
+          "end": 166.5,
+          "posterSecond": 161,
+          "summary": "扬大牛奶直销点（扬子江路店），实测含真实茉莉花瓣的茉莉酸奶与4.5元紫米爆爆珠酸奶。",
+          "coordinates": [
+            119.4112,
+            32.3855
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "扬子江中路沿街",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍“扬大牛奶直销点（扬子江路店）”门头及茉莉花、紫米爆爆珠酸奶，按扬子江中路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1340062429,
+              "name": "扬子江中路",
+              "url": "https://www.openstreetmap.org/way/1340062429",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 1595595399
+            }
+          },
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-laochenkaoya",
+          "name": "老陈烤鸭（渡江桥店）",
+          "category": "卤味烤鸭 / 渡江路小吃",
+          "addressText": "江苏省扬州市广陵区南河下与渡江路交叉口东约30米路北（渡江桥旁）",
+          "start": 167,
+          "end": 183.5,
+          "posterSecond": 175,
+          "summary": "渡江桥老陈烤鸭，鸭皮油亮微酥、鸭肉偏瘦不腻，浇上咸甜卤汁风味绝佳。",
+          "coordinates": [
+            119.4367,
+            32.3857
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "渡江路 / 南河下交口",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍渡江路首站老陈烤鸭（酥脆鸭皮配咸甜卤汁），按渡江桥南河下与渡江路交口路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1059586098,
+              "name": "南河下",
+              "url": "https://www.openstreetmap.org/way/1059586098",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 9735078259
+            }
+          },
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-lvdoubing",
+          "name": "纯绿豆饼（渡江路）",
+          "category": "传统糕点 / 绿豆饼",
+          "addressText": "江苏省扬州市广陵区渡江路沿街（近老陈烤鸭/甘泉路口）",
+          "start": 184,
+          "end": 198.5,
+          "posterSecond": 190,
+          "summary": "老陈烤鸭步行1分钟即达的纯绿豆饼店，绿豆与红豆口味均1元/个，绵密微甜不油腻。",
+          "coordinates": [
+            119.4363,
+            32.3883
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "渡江路中段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均在渡江路打卡1元/个现烤纯绿豆饼、红豆饼，按渡江路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234901840,
+              "name": "渡江路",
+              "url": "https://www.openstreetmap.org/way/234901840",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 1433725850
+            }
+          },
+          "placeId": "yz-xiaoyuyikouxuan-lvdoubing",
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-liangji",
+          "name": "梁记黄桥烧饼（甘泉路店）",
+          "category": "传统烧饼 / 黄桥烧饼",
+          "addressText": "江苏省扬州市广陵区甘泉路173号（近南柳巷口）",
+          "start": 199,
+          "end": 207.5,
+          "posterSecond": 203,
+          "summary": "甘泉路梁记黄桥烧饼，3元黑芝麻糖口味表面沾满芝麻，香甜酥脆。",
+          "coordinates": [
+            119.4337,
+            32.3907
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "甘泉路 / 南柳巷口",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均打卡甘泉路梁记黄桥烧饼（甜芝麻、梅干菜、葱油等），按甘泉路近南柳巷路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 833809321,
+              "name": "甘泉路",
+              "url": "https://www.openstreetmap.org/way/833809321",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 1433725865
+            }
+          },
+          "placeId": "yz-xiaoyuyikouxuan-liangji",
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-fanji",
+          "name": "樊记火烧店（仁丰里店）",
+          "category": "传统早点 / 鸡蛋火烧",
+          "addressText": "江苏省扬州市广陵区仁丰里2号（仁丰里南端巷口，近甘泉路/渡江路）",
+          "start": 208,
+          "end": 219.5,
+          "posterSecond": 213,
+          "summary": "步行1分钟打卡樊记火烧店，现烤鸡蛋火烧外皮金黄酥脆、一口嘎嘣脆。",
+          "coordinates": [
+            119.43165,
+            32.39075
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "仁丰里南口 / 甘泉路",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "三位博主实拍“百年传统小吃·樊记火烧店”门头，位于仁丰里南端近甘泉路，采用甘泉路/仁丰里路段参照。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 130071687,
+              "name": "甘泉路",
+              "url": "https://www.openstreetmap.org/way/130071687",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 9735100051
+            }
+          },
+          "placeId": "yz-jideanchifanluo-fanji",
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-panlaoban",
+          "name": "潘老板炸鸡（甘泉路店）",
+          "category": "老式炸鸡 / 街头小吃",
+          "addressText": "江苏省扬州市广陵区甘泉路沿街（近文昌商圈/仁丰里）",
+          "start": 220,
+          "end": 230.5,
+          "posterSecond": 225,
+          "summary": "步行5分钟打卡甘泉路潘老板炸鸡，按斤称重的大鸡腿约7.9元，皮脆肉嫩入味。",
+          "coordinates": [
+            119.4326,
+            32.3907
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "甘泉路中段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均在甘泉路一带打卡潘老板现称脆皮炸鸡腿，按甘泉路中段路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 130071687,
+              "name": "甘泉路",
+              "url": "https://www.openstreetmap.org/way/130071687",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 1433725858
+            }
+          },
+          "placeId": "yz-xiaoyuyikouxuan-panlaoban",
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-mahua",
+          "name": "小家平麻花王（广陵路）",
+          "category": "传统小吃 / 现炸麻花",
+          "addressText": "江苏省扬州市广陵区广陵路沿街（近广陵有盐/大东门一带）",
+          "start": 231,
+          "end": 239.5,
+          "posterSecond": 235,
+          "summary": "广陵路小家平麻花王，主打粗条手工现炸麻花，香酥耐嚼。",
+          "coordinates": [
+            119.4408,
+            32.3908
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "广陵路中段老街",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均在逛广陵路时现买小家平麻花王粗条现炸麻花，按广陵路中段街区参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234736390,
+              "name": "广陵路",
+              "url": "https://www.openstreetmap.org/way/234736390",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 12820406412
+            }
+          },
+          "placeId": "yz-jideanchifanluo-mahua",
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-daqilinge",
+          "name": "大麒麟阁（国庆路店）",
+          "category": "中华老字号 / 传统糕点",
+          "addressText": "江苏省扬州市广陵区国庆路52号",
+          "start": 240,
+          "end": 262,
+          "posterSecond": 249,
+          "summary": "国庆路老字号大麒麟阁，甜咸金刚脐2个3.5元无碱味且松软，再配一瓶清甜解渴的宝应鲜莲藕汁。",
+          "coordinates": [
+            119.4357,
+            32.3948
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "国庆路老字号街段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍百年老字号大麒麟阁甜咸金刚脐（2个3.5元）与宝应鲜莲藕汁，按国庆路52号路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234736389,
+              "name": "国庆路",
+              "url": "https://www.openstreetmap.org/way/234736389",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 1433725877
+            }
+          },
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-jiangerchougan",
+          "name": "姜二臭干（荷花池）",
+          "category": "街头小吃 / 炸臭干",
+          "addressText": "江苏省扬州市广陵区荷花池公园周边（荷花池路一带）",
+          "start": 282,
+          "end": 297.5,
+          "posterSecond": 289,
+          "summary": "荷花池片区姜二臭干，5元一份从里到外炸得极酥脆，剪开拌豆芽蒜辣料汁满口生香。",
+          "coordinates": [
+            119.4253,
+            32.3832
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "荷花池路 / 荷花池公园旁",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍荷花池一带5元酥脆炸臭干配豆芽蒜辣汁，按荷花池路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234737606,
+              "name": "荷花池路",
+              "url": "https://www.openstreetmap.org/way/234737606",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 12148849038
+            }
+          },
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-sutouling",
+          "name": "荷花池门口酥头令",
+          "category": "传统酥点 / 街头糕点",
+          "addressText": "江苏省扬州市广陵区荷花池公园门口（荷花池路一带）",
+          "start": 298,
+          "end": 308,
+          "posterSecond": 303,
+          "summary": "荷花池门口现买酥头令，2.5元/个，口感酥软微润带有淡淡甜香。",
+          "coordinates": [
+            119.4255,
+            32.3823
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "荷花池公园南入口",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍荷花池门口2.5元/个酥软微润酥头令，按荷花池路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234737604,
+              "name": "荷花池路",
+              "url": "https://www.openstreetmap.org/way/234737604",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2428791134
+            }
+          },
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-dhymalae",
+          "name": "东花园麻辣鹅",
+          "category": "扬州卤味 / 麻辣鹅",
+          "addressText": "江苏省扬州市广陵区东花园片区（东花园路近联谊路一带）",
+          "start": 309,
+          "end": 327.5,
+          "posterSecond": 317,
+          "summary": "东花园第一站麻辣鹅，1/4只38元淋料汁拌匀，鹅肉紧实不柴、蘸醋更解腻。",
+          "coordinates": [
+            119.4508,
+            32.3792
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东花园路西段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均首站打卡东花园麻辣鹅（1/4鹅拌麻辣卤汁），按东花园路开放地图路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 248653831,
+              "name": "东花园路",
+              "url": "https://www.openstreetmap.org/way/248653831",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2554137922
+            }
+          },
+          "placeId": "yz-xiaoyuyikouxuan-dhymalae",
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-dhyjidanbing",
+          "name": "东花园鸡蛋饼",
+          "category": "街头小吃 / 鸡蛋饼",
+          "addressText": "江苏省扬州市广陵区东花园片区（东花园铁板烧隔壁）",
+          "start": 328,
+          "end": 350.5,
+          "posterSecond": 339,
+          "summary": "东花园鸡蛋饼，外皮煎得脆香，刷甜辣双酱卷入脆爽海带丝与香肠，朴实美味。",
+          "coordinates": [
+            119.4529,
+            32.3796
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东花园路小吃段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均在东花园铁板烧隔壁打卡现烙脆皮鸡蛋饼（卷海带丝与香肠），按东花园路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 248653831,
+              "name": "东花园路",
+              "url": "https://www.openstreetmap.org/way/248653831",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2554137922
+            }
+          },
+          "placeId": "yz-xiaoyuyikouxuan-dhyjidanbing",
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-dhytiebanshao",
+          "name": "东花园铁板烧",
+          "category": "街头夜宵 / 铁板鱿鱼",
+          "addressText": "江苏省扬州市广陵区东花园片区（东花园路沿街，紧邻东花园鸡蛋饼）",
+          "start": 351,
+          "end": 366.5,
+          "posterSecond": 358,
+          "summary": "东花园15元铁板鱿鱼配软糯土豆丝与甜洋葱，酱香浓郁，卷进鸡蛋饼吃更是一绝。",
+          "coordinates": [
+            119.4522,
+            32.3796
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东花园路小吃段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均打卡东花园铁板烧/铁板鱿鱼配洋葱土豆丝，按东花园路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 248653831,
+              "name": "东花园路",
+              "url": "https://www.openstreetmap.org/way/248653831",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2554137922
+            }
+          },
+          "placeId": "yz-xiaoyuyikouxuan-dhytiebanshao",
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-dhypujing",
+          "name": "莆京西餐·珍珠奶茶（东花园）",
+          "category": "老牌奶茶 / 街头饮品",
+          "addressText": "江苏省扬州市广陵区东花园片区（东花园鸡蛋饼往前约100米）",
+          "start": 367,
+          "end": 372.5,
+          "posterSecond": 369.5,
+          "summary": "东花园5元大杯古早珍珠奶茶，逛吃解渴高性价比之选。",
+          "coordinates": [
+            119.4538,
+            32.3795
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东花园路中东段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均在东花园片区打卡5元大杯古早珍珠奶茶老店，按东花园路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 248653831,
+              "name": "东花园路",
+              "url": "https://www.openstreetmap.org/way/248653831",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2554137922
+            }
+          },
+          "placeId": "yz-xiaoyuyikouxuan-dhypujing",
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-dhyshaobing",
+          "name": "东花园小烧饼",
+          "category": "传统烧饼 / 街头小吃",
+          "addressText": "江苏省扬州市广陵区东花园片区（东花园珍珠奶茶店对面）",
+          "start": 373,
+          "end": 383.5,
+          "posterSecond": 378,
+          "summary": "东花园奶茶店对面小烧饼，3.5元5个小巧酥脆，满口芝麻麦香。",
+          "coordinates": [
+            119.4539,
+            32.3788
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东花园片区沿街",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均在东花园奶茶店对面打卡3.5元5个酥脆小烧饼，按东花园路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 248653831,
+              "name": "东花园路",
+              "url": "https://www.openstreetmap.org/way/248653831",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 7799986251
+            }
+          },
+          "placeId": "yz-xiaoyuyikouxuan-dhyshaobing",
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-dhyhanbao",
+          "name": "东花园鸡蛋汉堡（王阿姨菜煎饼）",
+          "category": "街头小吃 / 鸡蛋汉堡",
+          "addressText": "江苏省扬州市广陵区东花园片区（东花园东路一带）",
+          "start": 384,
+          "end": 395.5,
+          "posterSecond": 389,
+          "summary": "东花园鸡蛋汉堡3.5元/个，双面煎至焦脆刷甜辣酱，热乎扎实。",
+          "coordinates": [
+            119.4556,
+            32.3788
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东花园东路片区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均实拍“东花园鸡蛋汉堡·王阿姨菜煎饼”摊位（3.5元现煎刷甜辣酱），按东花园东路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234901881,
+              "name": "东花园东路",
+              "url": "https://www.openstreetmap.org/way/234901881",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 7799970571
+            }
+          },
+          "placeId": "yz-xiaoyuyikouxuan-dhyhanbao",
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-dhysongji",
+          "name": "宋记小吃（东花园·王中王鸭血粉丝）",
+          "category": "小吃面馆 / 鸭血粉丝",
+          "addressText": "江苏省扬州市广陵区东花园片区（东花园路/东花园东路一带）",
+          "start": 396,
+          "end": 419.5,
+          "posterSecond": 405,
+          "summary": "东花园收尾宋记小吃大碗王中王鸭血粉丝，含兰花干、鸭血、海带、豆芽与粉丝，吃半碗加醋更提鲜。",
+          "coordinates": [
+            119.4548,
+            32.379
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东花园片区东段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均打卡东花园宋记小吃王中王鸭血粉丝汤，按东花园路/东花园东路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 835657889,
+              "name": "东花园路",
+              "url": "https://www.openstreetmap.org/way/835657889",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 7799986250
+            }
+          },
+          "placeId": "yz-xiaoyuyikouxuan-dhysongji",
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-xiaotanlu292",
+          "name": "292小炭炉（泰州路店）",
+          "category": "夜宵烧烤 / 扬州小炭炉",
+          "addressText": "江苏省扬州市广陵区泰州路59号（近东关街/个园）",
+          "start": 420,
+          "end": 440,
+          "posterSecond": 429,
+          "summary": "泰州路292小炭炉夜宵，低矮小炭炉直烤无腌制鲜肉，25串猪肉20元、10串吊龙20元，肉香扎实。",
+          "coordinates": [
+            119.4475,
+            32.3982
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "泰州路近东关街",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍“292小炭炉”门头与低炉炭烤鲜切猪肉串、吊龙串，按泰州路59号路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 755987776,
+              "name": "泰州路",
+              "url": "https://www.openstreetmap.org/way/755987776",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 12981642939
+            }
+          },
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-maopailou",
+          "name": "毛牌楼（刘家人店）",
+          "category": "扬州早茶 / 手工包子",
+          "addressText": "江苏省扬州市广陵区广陵路336号（人民商场东行约100米）",
+          "start": 451,
+          "end": 480.5,
+          "posterSecond": 463,
+          "summary": "次日早茶打卡毛牌楼：10元小份麻油烫干丝、4.5元暄软咸甜三丁包、2.5元猪油香千层油糕与糯米肉丁烧麦。",
+          "coordinates": [
+            119.4382,
+            32.3907
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "广陵路西段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍“毛牌楼·刘家人店”门头与早茶干拌面、烫干丝、三丁包、千层油糕、米烧麦，按广陵路336号附近路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234736390,
+              "name": "广陵路",
+              "url": "https://www.openstreetmap.org/way/234736390",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 1433725864
+            }
+          },
+          "placeId": "yz-xiaoyuyikouxuan-maopailou",
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-chagan",
+          "name": "街头流动五香茶干大叔",
+          "category": "传统豆干 / 街头流动摊",
+          "addressText": null,
+          "start": 481,
+          "end": 495.5,
+          "posterSecond": 488,
+          "summary": "早茶后路遇的街头流动五香茶干摊，2元一包鲜嫩微香不咸（流动摊位无固定店址，仅留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "321000",
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-wushifu",
+          "name": "吴师傅炸鸡排条（四季园菜场）",
+          "category": "菜场小吃 / 炸鸡排条",
+          "addressText": "江苏省扬州市邗江区四季园菜场（四季园南门/秋雨路一带）",
+          "start": 496,
+          "end": 508.5,
+          "posterSecond": 502,
+          "summary": "四季园菜场吴师傅炸鸡排条，酥脆鸡柳出锅配洋葱孜然辣椒现炒，香气扑鼻。",
+          "coordinates": [
+            119.4015,
+            32.3902
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "秋雨路 · 四季园菜场",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍四季园菜场吴师傅炸鸡排条（酥脆鸡柳配洋葱孜然辣椒翻炒），按四季园南门秋雨路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 360547411,
+              "name": "秋雨路",
+              "url": "https://www.openstreetmap.org/way/360547411",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2581663300
+            }
+          },
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-sijiyuanlaoe",
+          "name": "四季园菜场老鹅（红老鹅）",
+          "category": "扬州盐水鹅 / 菜场老鹅",
+          "addressText": "江苏省扬州市邗江区四季园菜场门口（红老鹅摊位）",
+          "start": 509,
+          "end": 521.5,
+          "posterSecond": 515,
+          "summary": "四季园菜场门口红老鹅，现斩1/4前夹鹅37元，表面淋一层浓香鹅油配老卤汁。",
+          "coordinates": [
+            119.4023,
+            32.3902
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "秋雨路 · 四季园南门",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍四季园菜场门口“红老鹅”现斩1/4前夹鹅浇鹅油与老卤，按四季园南门秋雨路路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 360547411,
+              "name": "秋雨路",
+              "url": "https://www.openstreetmap.org/way/360547411",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 3171698856
+            }
+          },
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-huaiyangguan",
+          "name": "扬州本地淮扬家常菜馆（未露门头店名）",
+          "category": "淮扬菜 / 家常小馆",
+          "addressText": null,
+          "start": 522,
+          "end": 579.5,
+          "posterSecond": 545,
+          "summary": "午间打卡的本地淮扬菜馆，12元软嫩狮子头、28元高汤大煮干丝、洋葱响油鳝丝与15元蛋酥炒饭配老鹅（原片未拍到门头店名，按规则仅留视频库）。",
+          "coordinates": null,
+          "locationStatus": "unmapped-no-address",
+          "routeEligible": false,
+          "amapCityCode": "321000",
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-yongxing",
+          "name": "永兴炸鸡（玉器街店）",
+          "category": "老式炸鸡 / 街头小吃",
+          "addressText": "江苏省扬州市邗江区玉器街66号（近窦庄菜场）",
+          "start": 580,
+          "end": 597.5,
+          "posterSecond": 587,
+          "summary": "玉器街永兴炸鸡个头扎实、辣椒孜然撒粉给得足；门口还有奶奶摊位现刮凉粉，夏日解暑绝配。",
+          "coordinates": [
+            119.4384,
+            32.4055
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "玉器街中段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "三位博主均在玉器街排队打卡永兴炸鸡（炸鸡腿、鸡柳），按玉器街开放地图路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234901848,
+              "name": "玉器街",
+              "url": "https://www.openstreetmap.org/way/234901848",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2430259737
+            }
+          },
+          "placeId": "yz-jideanchifanluo-yongxing",
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-doufujuan",
+          "name": "玉器街豆腐卷",
+          "category": "街头小吃 / 豆腐卷",
+          "addressText": "江苏省扬州市邗江区玉器街91-3号（永兴炸鸡北行数十米）",
+          "start": 598,
+          "end": 607.5,
+          "posterSecond": 602,
+          "summary": "玉器街豆腐卷3.5元/个，面皮包豆腐煎至两面金黄刷辣椒酱，香脆烫口。",
+          "coordinates": [
+            119.4385,
+            32.4068
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "玉器街中北段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "三位博主均在永兴炸鸡前行数十米处购买金黄焦脆豆腐卷，按玉器街路段参照落点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234901848,
+              "name": "玉器街",
+              "url": "https://www.openstreetmap.org/way/234901848",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2430259735
+            }
+          },
+          "placeId": "yz-jideanchifanluo-doufujuan",
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-laohushan",
+          "name": "老虎山锅贴（老虎山路）",
+          "category": "传统早点 / 锅贴",
+          "addressText": "江苏省扬州市邗江区老虎山路沿街",
+          "start": 608,
+          "end": 627.5,
+          "posterSecond": 616,
+          "summary": "老虎山锅贴6元5只，底部微脆咬得到脆嫩笋丁，配5元冰赤豆汤冰爽透心凉。",
+          "coordinates": [
+            119.43523,
+            32.41425
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "老虎山路中段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "两位博主均打卡老虎山锅贴（5只6元配赤豆汤），对应 OSM 节点 node/13607603262，采用老虎山路路段参照。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 234890973,
+              "name": "老虎山路",
+              "url": "https://www.openstreetmap.org/way/234890973",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2430137160
+            }
+          },
+          "placeId": "yz-xiaoyuyikouxuan-laohushan",
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        },
+        {
+          "id": "yz-yingyingchibubao-ziqi",
+          "name": "滋奇火锅",
+          "category": "扬州本土火锅 / 鸭掌锅",
+          "addressText": "江苏省扬州市广陵区文昌中路492号珍园店（另设淮海路114号瘦西湖店）",
+          "start": 628,
+          "end": 650.5,
+          "posterSecond": 636,
+          "summary": "收官晚宴打卡滋奇火锅，69元小份招牌鸭掌锅底分量实在、6元/位自助小料，最后下麻酱火锅面满足收尾。",
+          "coordinates": [
+            119.43297,
+            32.39628
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "321000",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "文昌中路 · 珍园商圈（候选珍园店）",
+            "basis": "video-address",
+            "branchMatch": "candidate",
+            "note": "两位博主均打卡扬州老牌滋奇火锅招牌鸭掌锅，小宇饭后步行至东关街消食；按 OSM 节点 node/13094063530（珍园店）参照落点，另设淮海路114号店，出行前请核对分店。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 833758298,
+              "name": "文昌中路",
+              "url": "https://www.openstreetmap.org/way/833758298",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 7783099196
+            }
+          },
+          "placeId": "yz-xiaoyuyikouxuan-ziqi",
+          "footageNote": "2025年原视频 · 价格、营业及分店情况请以到店最新为准。"
+        }
+      ]
+    }
+  ]
+}

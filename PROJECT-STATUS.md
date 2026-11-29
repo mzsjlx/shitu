@@ -1,3 +1,21 @@
+## 2026-11-29 扬州（yangzhou）第一批闭环交付与公开 Release 发布（7 作品、7 作者、80 片段、46 在图点，待 PR 合入主线）
+
+在工作分支 `codex/city-yangzhou-prep`（已无冲突同步至最新 11 城 `origin/main` `c1264bd`，含泉州 PR #15）下，按 `PR-CHECKLIST.md` 两阶段策略与 10 条红线完成扬州第一批全链路交付，并向 `mzsjlx/shitu` 提交正式 PR：
+
+1. **真实道路与主连通 OSM 路网**：
+   - 基于 Geofabrik `jiangsu-261125.osm.pbf` 生成 `map-base/data/cities/yangzhou/food-road-network.json`（`1,025,110` 字节，严格 LF，SHA256 `b08e878c7bf43e71fae5dc4a9d827f001233fea00db139d647b71fad014b876b`；`13,856` 节点 / `3,447` 道路），并在 `.gitattributes` 显式锁定 LF；
+   - 提取 Protomaps `20261126.pmtiles` 扬州 3D 底图（`2,197,955` 字节，154/154 z15 瓦片）与 78 张 Terrarium DEM 地形瓦片；
+   - 70 段在图记录全部绑定主连通分量真实整型 OSM `way`/`nodeId`（`nodeId !== wayId`、`way.nodes.includes(nodeId)`，最大锚点距 218m），46 个在图点位双向 A* 路由 100% 连通、0 孤立断路。
+2. **第一批内容与诚实定位口径**：
+   - 全部 7 个来源均来自用户提供的抖音分享链接（7 位独立作者：记得按吃饭洛、恩恩的地图、小宇一口炫、HOLA小测佬、戚老板样子要有、苹果味星星🍏、盈盈吃不饱🍖），其中 3 条 2025 年旧片全部分段补齐 `2025年原视频` `footageNote`；
+   - 精准切分 **80 段 H.264+AAC 单店片段**（实测 FFprobe，80 张实拍封面入仓，全站封面库增至 **1,282 张**），去重为 **56 处地点**（**46 处在图点位** + **0 处范围外** + **10 段未露完整店名/外卖/流动摊诚实标 `coordinates: null` 留视频库不造点**），包含 **21 处跨博主同店归并**（含永兴炸鸡、玉器街豆腐卷、樊记火烧店 3 处三博主同店）。
+3. **公开 Release 附件全量核验与远端下载隔离导入**：
+   - 主仓公开 Release [media-2026-11-29-yangzhou](https://github.com/mzsjlx/shitu/releases/tag/media-2026-11-29-yangzhou)（ID `462141344`）分页核对 **14/14** 附件（7 ZIP + 7 `.zip.json`，ZIP 共 `2,450,654,995` 字节，约 `2.28 GiB`，全部单包 `< 1 GiB`）全部 `state=uploaded`、0 `starter`，14/14 服务端 SHA256 digest 与本地及 `map-base/data/media-bundles.json`（全库现 14 套 Release / 480 条来源）0 偏差；
+   - 远端真实下载抽样包校验本地 SHA256 并在全新隔离空目录实测 `media:import` 首次新增文件与重复导入幂等 `newFiles: 0`。完整核验清单见 [release-audit-20261129.json](output/research/yangzhou/release-audit-20261129.json) 与 [扬州阶段 1 交接记录](output/research/yangzhou/yangzhou-city-prep-20261126.md)。
+4. **12 城零污染构建与端到端强断言**：
+   - 保持 `activeCity: "chongqing"`、公共源码 `map-base/src/*` 与既有 11 城 `video-library-assets.json` 0 改动；
+   - `review-yangzhou-data.mjs` **10/10 PASS**、`review-yangzhou-browser.py` **18/18 PASS**（4 视口媒体占比 ≥ 2/3、双采样实播推进、切店/三博主切换/Escape 旧 `<video>` 严格停音断言、多站直线↔沿路切换、离线单页包与跨城零串台，0 控制台与网络错误），并完成无 `.local` 媒体的干净新检出 `npm ci && npm run build` 复测。
+
 ## 2026-11-27 泉州 PR #15 已通过独立复核并合入主线（11 城基线就绪）
 
 泉州 `f8b107f` 已通过接收端独立复核与 11 城无损合并终检，并以 `37445fb`（[PR #15](https://github.com/mzsjlx/shitu/pull/15)）合入 `origin/main`。主线现包含 **11 城**：重庆、长沙、柳州（51 点版）、南京、潮汕、武汉、郑州、哈尔滨、成都、杭州、泉州。

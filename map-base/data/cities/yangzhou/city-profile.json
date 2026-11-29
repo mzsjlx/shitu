@@ -1,0 +1,48 @@
+{
+  "name": "扬州",
+  "regionLabel": "广陵古城 · 瘦西湖",
+  "coverageLabel": "扬州核心城区（涵盖东关街、皮市街、彩衣街、甘泉路、文昌阁商圈、瘦西湖至大明寺、望月路及三湾运河走廊）",
+  "bounds": [
+    119.35,
+    32.35,
+    119.49,
+    32.44
+  ],
+  "center": [
+    119.4316,
+    32.3936
+  ],
+  "zoom": 15.5,
+  "pitch": 52,
+  "bearing": -15,
+  "minZoom": 11.5,
+  "maxZoom": 19,
+  "tiles": "data/cities/yangzhou/yangzhou.pmtiles",
+  "demTiles": "data/cities/yangzhou/terrain/{z}/{x}/{y}.png",
+  "demMinZoom": 11,
+  "demMaxZoom": 13,
+  "amapCityCode": "321000",
+  "landmarks": [],
+  "roadAuditSamples": [
+    "文昌中路",
+    "四望亭路",
+    "甘泉路"
+  ],
+  "foodContent": {
+    "city": "yangzhou",
+    "records": "data/cities/yangzhou/food-records.json",
+    "videoLibrary": "data/cities/yangzhou/video-library.json",
+    "videoAssets": "data/cities/yangzhou/video-library-assets.json",
+    "videoPosters": "data/cities/yangzhou/video-posters.json",
+    "sprite": "assets/food-concepts.jpg",
+    "roadNetwork": "data/cities/yangzhou/food-road-network.json"
+  },
+  "dataFiles": {
+    "index": "data/cities/yangzhou/roads-index.json",
+    "audit": "data/cities/yangzhou/data-audit.json",
+    "manifest": "data/cities/yangzhou/source-manifest.json",
+    "tileMetadata": "data/cities/yangzhou/tile-metadata.json",
+    "terrainManifest": "data/cities/yangzhou/terrain-manifest.json"
+  },
+  "status": "local-validation-only"
+}
