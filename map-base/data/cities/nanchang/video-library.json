@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "city": "nanchang",
-  "updatedAt": "2026-11-28",
+  "updatedAt": "2026-11-29",
   "rights": {
     "status": "user-confirmed",
-    "note": "首期4条与二期4条共8条南昌探店视频均由用户在当前会话（2026-11-27 / 2026-11-28）提供抖音分享链接，仅整理所给作品，保留原作者、原页及发布日期，原片与切分MP4留.local，封面及公开索引随库提交。"
+    "note": "一期4条（2026-11-27）、二期4条（2026-11-28）与三期新增3条（2026-11-29，另有1条与首期番茄酱酱同作品链接已去重跳过）共11条南昌探店视频均由用户提供抖音分享链接，仅整理所给作品，保留原作者、原页及发布日期，原片与切分MP4留.local，封面及公开索引随库提交。"
   },
   "sources": [
     {
@@ -1955,6 +1955,438 @@
           "locationStatus": "unlocated",
           "routeEligible": false,
           "coordinateSystem": "WGS84"
+        }
+      ]
+    },
+    {
+      "id": "nc-tulaoshi-7663796810565078298",
+      "author": "不爱做攻略的兔老师",
+      "title": "谁说南昌是旅游荒漠？兔老师第一个不同意！ 来南昌之前我也说谁来南昌玩的。但是来之后，我对南昌唯一的评价就是：南来的、北往的、老的少的、高预算的、低预算的，不管是谁都能在南昌吃好玩好！#南昌 #南昌攻略 #暑假去哪儿玩 #昌大南号 #宝藏小城",
+      "url": "https://www.douyin.com/video/7663796810565078298",
+      "shareURL": "https://v.douyin.com/tHSe53bPBIc/",
+      "publishedOn": "2026-07-18",
+      "durationSeconds": 235.17,
+      "sourceSHA256": "ad2b85950f31b786a5d195a0909ffe9c88a7b5464b826afcf9dcf43910e80d7e",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片为南昌旅游整体动线复盘，明确指出并实拍万寿宫对面的大型江西特产集合店“昌大南号”（112-140s），同时串联大士院、蛤蟆街、珠宝街、羊子巷与船山路五大美食街分布。",
+      "segments": [
+        {
+          "id": "nc-tulaoshi-changdananhao",
+          "name": "昌大南号·江西特产（万寿宫店）",
+          "category": "伴手礼 / 江西特产",
+          "addressText": "江西省南昌市西湖区中山路（万寿宫历史文化街区对面）",
+          "start": 112,
+          "end": 140,
+          "posterSecond": 114,
+          "summary": "万寿宫对面大型江西特产集合店，可一站买齐老南昌酱鸭、手撕酱鸭、南酸枣糕、瓦罐汤与江西各色伴手礼。",
+          "coordinates": [
+            115.8832,
+            28.6788
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "万寿宫对面 / 中山路",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片112s手绘地图标出位于万寿宫对面，114s实拍“昌大南号”大型门头，对应中山路近万寿宫段。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 116599963,
+              "name": "中山路",
+              "url": "https://www.openstreetmap.org/way/116599963",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 1835415643
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "nc-wangxun-7477054091148021019",
+      "author": "演员王迅",
+      "title": "老邻居们20多年的口味选择，吃一碗实惠的南昌拌粉再走呀~#心动打卡指南 #忙忙碌碌迅宝藏 #南昌拌粉 #南昌宝藏小店",
+      "url": "https://www.douyin.com/video/7477054091148021019",
+      "shareURL": "https://v.douyin.com/9NIvNxUujIM/",
+      "publishedOn": "2025-03-02",
+      "durationSeconds": 193.47,
+      "sourceSHA256": "43f06f3ba193e70e35203c56fe4c7e6536d71778397160e9e6f0e5ca58e9f727",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片发布于2025-03-02，实拍探访东湖区老社区二十余年拌粉汤店“浪琴汤店”（下水路74号），记录3.5元拌粉配3.5元光肉饼汤及老邻居日常。",
+      "segments": [
+        {
+          "id": "nc-wangxun-langqing",
+          "name": "浪琴汤店（下水路店）",
+          "category": "拌粉 / 瓦罐汤",
+          "addressText": "江西省南昌市东湖区下水路74号",
+          "start": 0,
+          "end": 193.4,
+          "posterSecond": 36,
+          "summary": "老居民区巷子里开了二十多年的社区老汤店，老邻居常自带碗来打 3.5 元拌粉配 3.5 元光肉饼汤与水蒸蛋，分量扎实价格实惠。",
+          "coordinates": [
+            115.8858,
+            28.6866
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "下水路 / 墩子塘老社区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍老居民区小巷并多次口播及老板娘姓氏“浪琴汤店”，核实为东湖区下水路74号社区老店。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 217277347,
+              "name": "下水路",
+              "url": "https://www.openstreetmap.org/way/217277347",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2397274953
+            }
+          },
+          "footageNote": "原片发布于 2025-03-02，为 2025 年老社区探店影像。"
+        }
+      ]
+    },
+    {
+      "id": "nc-rishiji-7585041411716730148",
+      "author": "日食记",
+      "title": "来南昌之前，你不会知道，一碗粉能有多好吃。#城市探店 #南昌美食 #各地乡村冬至美食图鉴 #江西辣度天花板",
+      "url": "https://www.douyin.com/video/7585041411716730148",
+      "shareURL": "https://v.douyin.com/3zx0ncX0uzU/",
+      "publishedOn": "2025-12-18",
+      "durationSeconds": 454.68,
+      "sourceSHA256": "89d0b949c4557ec55b1e21bcaad2e2d083b9cb480433cd639bc25284e15d4a1c",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片发布于2025-12-18，实拍并并入小罗子汤店、杨大娘粽子、熊庆彬小锅小灶（莲塘力高总店，范围外）、酥合太陈记绿豆饼与老南昌白糖糕，新增下水巷老太婆小吃店、建德观老字号姐妹快餐与永叔路美味鲜牛肉火锅直营1店；未标注明确街巷的小顺水煮、陈记油条包麻糍与宫廷臭豆腐诚实记为未定位。",
+      "segments": [
+        {
+          "id": "nc-rishiji-xiaoluozi",
+          "placeId": "nc-fanqiejiangjiang-xiaoluozi",
+          "name": "小罗子汤店（大士院总店）",
+          "category": "拌粉 / 瓦罐汤",
+          "addressText": "江西省南昌市东湖区叠山路大士院菜场南区",
+          "start": 0,
+          "end": 22.8,
+          "posterSecond": 14,
+          "summary": "大士院清晨人气第一碗，三勺肉末拌粉 13.5 元，大姐十秒急速拌粉爽滑够味。",
+          "coordinates": [
+            115.8805,
+            28.6879
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "大士院南区 / 叠山路北侧",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片6-14s实拍大士院“小罗子汤店”碗印与店员工作服字样，与首期番茄酱酱同店合并。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 170998926,
+              "name": "大士院街",
+              "url": "https://www.openstreetmap.org/way/170998926",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 13036773164
+            }
+          },
+          "footageNote": "原片发布于 2025-12-18，为 2025 年冬季南昌探店影像。"
+        },
+        {
+          "id": "nc-rishiji-yangdaniang",
+          "placeId": "nc-fanqiejiangjiang-yangdaniang",
+          "name": "杨大娘粽子（带子街店）",
+          "category": "传统小吃 / 粽子",
+          "addressText": "江西省南昌市西湖区带子街（近珠宝街）",
+          "start": 47.5,
+          "end": 75.5,
+          "posterSecond": 66,
+          "summary": "整颗皮蛋包进糯米里的带子街现包皮蛋肉粽，拌两勺自制辣椒末后咸鲜够劲。",
+          "coordinates": [
+            115.8846,
+            28.6769
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "带子街 / 珠宝街路口西侧",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片54s实拍杨大娘围裙现场包粽，68s可见“我在南昌吃粽子”街景，与带子街杨大娘粽子同店合并。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 172659233,
+              "name": "带子街",
+              "url": "https://www.openstreetmap.org/way/172659233",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 4005165815
+            }
+          },
+          "footageNote": "原片发布于 2025-12-18，为 2025 年冬季南昌探店影像。"
+        },
+        {
+          "id": "nc-rishiji-xiaoshun",
+          "name": "小顺水煮（未标注具体点位）",
+          "category": "水煮 / 街头小吃",
+          "addressText": "视频未标注固定街区或具体门牌",
+          "start": 75.5,
+          "end": 112,
+          "posterSecond": 84,
+          "summary": "老卤汤底慢炖脚板、豆泡、香肠与吸汤麻圆，搭配白墙“南昌”打卡标语，建议外地朋友从微辣起步。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "footageNote": "原片发布于 2025-12-18，为 2025 年冬季南昌探店影像。"
+        },
+        {
+          "id": "nc-rishiji-xiongqingbin",
+          "placeId": "nc-yituoxiaocaomei-xiongqingbin",
+          "name": "熊庆彬小锅小灶（莲塘力高总店）",
+          "category": "赣菜 / 小炒",
+          "addressText": "江西省南昌市南昌县莲塘镇莲富路398号力高君御华府11栋111室",
+          "start": 112,
+          "end": 170,
+          "posterSecond": 114,
+          "summary": "直击江西爆辣天花板：油浸鱼外皮脆口、烧大鸡脚软烂入味、炒豆皮与茄子极下饭，配维他奶豆奶解辣。",
+          "coordinates": [
+            115.929,
+            28.5407
+          ],
+          "locationStatus": "out-of-bounds",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "熊庆彬小锅小灶（莲塘力高总店）",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片114s实拍“熊庆彬小锅小灶”门头及印字桌布，核实其在南昌以莲塘力高总店（范围外）经营，与一期同店合并保留真实范围外坐标。",
+            "reviewedOn": "2026-11-29"
+          },
+          "footageNote": "原片发布于 2025-12-18，为 2025 年冬季南昌探店影像。"
+        },
+        {
+          "id": "nc-rishiji-laotaipo",
+          "name": "老太婆小吃店（下水巷店）",
+          "category": "赣菜 / 招牌蹄膀",
+          "addressText": "江西省南昌市东湖区墩子塘街道下水巷48号",
+          "start": 170,
+          "end": 228,
+          "posterSecond": 174,
+          "summary": "藏在老居民区三十多年的不辣宝藏小馆，招牌酱香蹄膀每天炖足三个半小时软烂脱骨，配炒饭香而不腻。",
+          "coordinates": [
+            115.8867,
+            28.6863
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "下水巷 / 下水路老居民区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片174s实拍“老太婆小吃店 蹄膀 0791-86769943”完整门头，对应东湖区下水巷48号。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 217277347,
+              "name": "下水路",
+              "url": "https://www.openstreetmap.org/way/217277347",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2397274952
+            }
+          },
+          "footageNote": "原片发布于 2025-12-18，为 2025 年冬季南昌探店影像。"
+        },
+        {
+          "id": "nc-rishiji-jiemeikuaican",
+          "name": "老字号姐妹快餐（建德观店）",
+          "category": "赣味快餐 / 家常菜",
+          "addressText": "江西省南昌市西湖区建德观街",
+          "start": 228,
+          "end": 255.5,
+          "posterSecond": 232,
+          "summary": "街头大锅现做地道家常快餐，15元四个菜三荤一素，烟火气十足给周边上班族满满安全感。",
+          "coordinates": [
+            115.8898,
+            28.6857
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "建德观街老巷",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片232s实拍“老字号姐妹快餐”红底门头与复古彩纸价目表，核实位于建德观街。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 268561259,
+              "name": "建德观街",
+              "url": "https://www.openstreetmap.org/way/268561259",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 1835395075
+            }
+          },
+          "footageNote": "原片发布于 2025-12-18，为 2025 年冬季南昌探店影像。"
+        },
+        {
+          "id": "nc-rishiji-chenjilvdoubing",
+          "placeId": "nc-xiaomoyu-chenji",
+          "name": "酥合太·陈记手工绿豆饼（珠宝街店）",
+          "category": "绿豆饼 / 传统糕点",
+          "addressText": "江西省南昌市西湖区珠宝街71号",
+          "start": 255.5,
+          "end": 285.5,
+          "posterSecond": 268,
+          "summary": "认准R标颜合太正宗绿豆饼，出炉电扇吹凉让外皮酥到掉渣，绿豆馅甜度克制刚刚好。",
+          "coordinates": [
+            115.8852,
+            28.6772
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "珠宝街中段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片268-276s实拍“酥合太 陈记手工绿豆饼 请认准颜合太”门头及店内海报，与珠宝街同店合并。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 172659227,
+              "name": "珠宝街",
+              "url": "https://www.openstreetmap.org/way/172659227",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 1835415585
+            }
+          },
+          "footageNote": "原片发布于 2025-12-18，为 2025 年冬季南昌探店影像。"
+        },
+        {
+          "id": "nc-rishiji-baitanggao",
+          "placeId": "nc-fanqiejiangjiang-baitanggao",
+          "name": "老南昌白糖糕（大士院）",
+          "category": "街头小吃 / 白糖糕",
+          "addressText": "江西省南昌市东湖区大士院街",
+          "start": 285.5,
+          "end": 299.5,
+          "posterSecond": 292,
+          "summary": "现炸出锅滚满白糖粉的老南昌白糖糕，热吃外皮酥脆、冷后依然带糯米韧劲。",
+          "coordinates": [
+            115.8798,
+            28.6884
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "大士院街西段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片256-298s串联大士院碳水小吃现炸白糖糕，与大士院同点位合并。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 170998926,
+              "name": "大士院街",
+              "url": "https://www.openstreetmap.org/way/170998926",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 13036773170
+            }
+          },
+          "footageNote": "原片发布于 2025-12-18，为 2025 年冬季南昌探店影像。"
+        },
+        {
+          "id": "nc-rishiji-chenjibaomaci",
+          "name": "陈记正宗油条包麻糍（大士院 / 珠宝街片区）",
+          "category": "麻糍 / 街头小吃",
+          "addressText": "视频未标注固定街区或具体门牌",
+          "start": 299.5,
+          "end": 317.5,
+          "posterSecond": 312,
+          "summary": "脆油条夹拉丝热麻糍再撒肉松海苔与黑芝麻白糖粉，“碳水包碳水”咸甜越嚼越香。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "footageNote": "原片发布于 2025-12-18，为 2025 年冬季南昌探店影像。"
+        },
+        {
+          "id": "nc-rishiji-gongtingchouduofu",
+          "name": "宫廷臭豆腐",
+          "category": "臭豆腐 / 街头小吃",
+          "addressText": "视频未标注固定街区或具体门牌",
+          "start": 317.5,
+          "end": 345.5,
+          "posterSecond": 326,
+          "summary": "现炸宫廷臭豆腐外壳酥脆内里嫩软，蘸老板秘制辣椒汁配维他奶又香又解馋。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "footageNote": "原片发布于 2025-12-18，为 2025 年冬季南昌探店影像。"
+        },
+        {
+          "id": "nc-rishiji-meiweixian",
+          "name": "美味鲜牛肉火锅（永叔路直营1店）",
+          "category": "潮汕牛肉火锅 / 夜宵",
+          "addressText": "江西省南昌市西湖区永叔路169号-107室",
+          "start": 349.5,
+          "end": 391.5,
+          "posterSecond": 352,
+          "summary": "被本地辣锅同化却意外好吃的赣味微辣锅底潮汕鲜牛肉，吊龙匙柄胸口油自带辣椒咸鲜，不用蘸料就很入味。",
+          "coordinates": [
+            115.8992,
+            28.6712
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "永叔路西段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片352s实拍“美味鲜牛肉火锅 直营1店 潮汕”完整门头及左侧总店告示，对应西湖区永叔路169号-107室。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 880593562,
+              "name": "永叔路口地下通道",
+              "url": "https://www.openstreetmap.org/way/880593562",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 8190632533
+            }
+          },
+          "footageNote": "原片发布于 2025-12-18，为 2025 年冬季南昌探店影像。"
         }
       ]
     }
