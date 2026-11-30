@@ -6,7 +6,7 @@ from playwright.sync_api import sync_playwright
 root = Path(__file__).resolve().parents[1]
 output_dir = root / '../output/playwright/nanchang'
 output_dir.mkdir(parents=True, exist_ok=True)
-report_path = root / '../output/research/nanchang/nanchang-browser-qa-20261129.json'
+report_path = root / '../output/research/nanchang/nanchang-browser-qa-20261130.json'
 report_path.parent.mkdir(parents=True, exist_ok=True)
 
 base_url = os.environ.get('PREVIEW_URL', 'http://127.0.0.1:8799').rstrip('/')
@@ -210,8 +210,8 @@ with sync_playwright() as pw:
     page.fill('#video-library-search', '熊庆彬')
     time.sleep(0.3)
     filtered_names = page.evaluate("() => Array.from(document.querySelectorAll('#video-library-grid .video-clip-card strong')).map(e => e.textContent.trim())")
-    check('10. Video library displays all 11 creator tabs (73 clips total) and filters out-of-bounds 熊庆彬',
-          len(tab_counts) == 11 and sum(tab_counts.values()) == 73 and any('熊庆彬' in n for n in filtered_names),
+    check('10. Video library displays all 15 creator tabs (77 clips total) and filters out-of-bounds 熊庆彬',
+          len(tab_counts) == 15 and sum(tab_counts.values()) == 77 and any('熊庆彬' in n for n in filtered_names),
           {'tabCounts': tab_counts, 'filtered': filtered_names})
     page.click('#video-library-close')
     page.evaluate("() => { const d = document.getElementById('food-pick-dialog'); if (d?.open) d.close(); }")
@@ -279,8 +279,8 @@ with sync_playwright() as pw:
     place_cards = p_pg.locator('.card').count()
     p_pg.goto(f"{base_url}/places/video-nc-tczhongguo-chunjiao.html", wait_until='networkidle', timeout=20000)
     has_video = p_pg.locator('video').count() == 1
-    check('17. videos-nanchang.html (73 clip cards), places-nanchang.html (59 place cards) and detail page render cleanly',
-          vid_cards == 73 and place_cards == 59 and has_video,
+    check('17. videos-nanchang.html (77 clip cards), places-nanchang.html (60 place cards) and detail page render cleanly',
+          vid_cards == 77 and place_cards == 60 and has_video,
           {'vidCards': vid_cards, 'placeCards': place_cards, 'hasVideo': has_video})
     c_pg.close()
 
