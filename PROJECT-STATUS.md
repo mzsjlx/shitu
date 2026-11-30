@@ -1,3 +1,19 @@
+## 2026-11-30 昆明（kunming）第二批扩充与 14 城无损同步闭环交付（累计 22 作品、20 作者、129 片段、84 在图点，待 PR #18 合入主线）
+
+在独立工作树 `codex/city-kunming-prep`（已于 `380c3b4` 无损同步最新 13 城 `origin/main` `1f4f255`，含广州 PR #19）下，在首批 8 作品基础上增量接入用户提供的第二批 **14 条**昆明抖音探店视频，完成全部 10 条 PR 准入红线核验并更新 [PR #18](https://github.com/mzsjlx/shitu/pull/18)：
+
+1. **累计规模与诚实定位口径**：
+   - 累计 **22 个来源 / 20 位独立作者**（首批 8 + 第二批 14），其中 4 条 2024/2025 年旧片全部 13/13 分段补齐对应年份 `footageNote`；
+   - 累计精准切分 **129 段 H.264+AAC 单店片段**（129/129 实测 FFprobe，129 张实拍封面入仓，全站 14 城封面库增至 **1,475 张**、来源增至 **722 个**），去重为 **118 处地点**（**84 处在图点位** + **2 处范围外**「邱记老坛酸菜牛肉火锅（马金铺总店）」「蒜村43年老牛菜馆（茨坝蒜村）」保留真实坐标标 `out-of-bounds` + **32 段未露完整店名/流动摊诚实标 `coordinates: null` 留视频库不造点**），包含 **10 处跨博主同店归并**（共 **11 处**多片段点位）；
+   - 冻结 OSM 原始拓扑路网 `food-road-network.json`（`8,947,110` 字节，严格 LF，SHA256 `4d052bb1...`）保持不变，**95/95（100%）** 在图片段绑定主连通分量 `13354085086` 真实整型 OSM `way`/`nodeId`（最大锚点距 `156.9 m`），双向 A* 路由 0 孤立断路。
+2. **两套公开 Release 增量发布与验收范围边界**：
+   - 首批 8 包原样保留在 [media-2026-11-29-kunming](https://github.com/mzsjlx/shitu/releases/tag/media-2026-11-29-kunming)（ID `462317722`，16/16 `uploaded`，`1,229,230,971 B` ≈ `1.14 GiB`）；
+   - 第二批 14 包增量发布于 [media-2026-11-30-kunming-batch2](https://github.com/mzsjlx/shitu/releases/tag/media-2026-11-30-kunming-batch2)（ID `463111184`，分页核对 **28/28** `uploaded`、0 `starter`，ZIP 精确总计 `1,535,982,389 B` ≈ `1.43 GiB`，全部单包 `< 1 GiB`，服务端 SHA256 与 `media-bundles.json` 全库 17 套 Release / 509 条来源 0 偏差；两批合计 `44/44` 附件、`2,765,213,360 B` ≈ `2.58 GiB`）；
+   - 第二批远端真实下载 2 个代表性 ZIP（11 段切片）复核本地 SHA256 并在全新隔离空目录通过首次导入（`newFiles: 3 / 21`）、重复导入幂等（`newFiles: 0`）及错城 `--city chongqing` 拒绝（核验边界：全量 44/44 服务端 digest 分页核对 + 4 包 29 段远端实测下载隔离导入，不冒充回拉全部 `2.58 GiB`）。完整记录见 [release-audit-batch2-20261130.json](output/research/kunming/release-audit-batch2-20261130.json)、[remote-import-batch2-20261130.json](output/research/kunming/remote-import-batch2-20261130.json) 与 [昆明第二批交付记录](output/research/kunming/kunming-batch2-20261130.md)。
+3. **14 城零污染构建与端到端强断言**：
+   - 保持 `activeCity: "chongqing"`、公共源码 `map-base/src/*` 与既往 13 城 `video-library-assets.json` 0 改动、5 份共享文件 0 误删行且纯 LF；
+   - `review-kunming-data.mjs` **10/10 PASS**、`review-kunming-browser.py` **18/18 PASS**（84 张在图卡片、4 视口媒体占比 ≥ 2/3、双采样实播推进、切店/双博主切换/Escape 旧 `<video>` 严格停音断言、6 站直线↔沿路切换、22 源视频库检索、离线单页包与重庆/扬州/广州/昆明四城零串台，0 页面/控制台/网络错误，见 [kunming-browser-qa-20261130.json](output/research/kunming/kunming-browser-qa-20261130.json)），并完成无 `.local` 媒体的 14 城干净新检出构建复测。
+
 ## 2026-11-30 广州 PR #19 已通过独立复核并合入主线（13 城基线就绪）
 
 广州 `650734d` 已通过接收端独立全项复核（0 阻塞、0 冲突一次通过），并以 `7b68042`（[PR #19](https://github.com/mzsjlx/shitu/pull/19)）合入 `origin/main`。主线现包含 **13 城**：重庆、长沙、柳州（51 点版）、南京、潮汕、武汉、郑州、哈尔滨、成都、杭州、泉州、扬州、广州。

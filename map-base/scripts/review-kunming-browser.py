@@ -1,4 +1,4 @@
-"""Verify Kunming 3D map, 49 on-map food cards, video popover ratio >= 2/3 across 4 viewports,
+"""Verify Kunming 3D map, 84 on-map food cards, video popover ratio >= 2/3 across 4 viewports,
 real playback + strict retained-video audio-stop, multi-creator switcher, on-road distance routing,
 road search, video library search, standalone preview-kunming.html, and cross-city isolation."""
 import json
@@ -14,7 +14,7 @@ from playwright.sync_api import sync_playwright
 root = Path(__file__).resolve().parents[1]
 output_dir = root / '../output/research/kunming/screenshots'
 output_dir.mkdir(parents=True, exist_ok=True)
-report_path = root / '../output/research/kunming/kunming-browser-qa-20261129.json'
+report_path = root / '../output/research/kunming/kunming-browser-qa-20261130.json'
 report_path.parent.mkdir(parents=True, exist_ok=True)
 
 def find_free_preview_port():
@@ -135,16 +135,19 @@ try:
 
         page.wait_for_selector('.food-card', timeout=10000)
         card_count = page.locator('.food-card').count()
-        check('2. Exact 49 on-map food cards rendered for Kunming',
-              card_count == 49, {'cardCount': card_count})
+        check('2. Exact 84 on-map food cards rendered for Kunming',
+              card_count == 84, {'cardCount': card_count})
 
         card_names = page.evaluate("() => Array.from(document.querySelectorAll('.food-card strong')).map(el => el.textContent)")
-        check('3. Authentic Kunming shop & street names present across districts',
+        check('3. Authentic Kunming shop & street names present across districts (Batch 1 + Batch 2)',
               any('花满楼' in n for n in card_names) and
               any('云平风味园' in n for n in card_names) and
               any('双桥夜市' in n for n in card_names) and
               any('篆新农贸市场' in n for n in card_names) and
-              any('桂春小吃' in n for n in card_names),
+              any('桂春小吃' in n for n in card_names) and
+              any('太小食堂' in n for n in card_names) and
+              any('五里多农贸市场' in n for n in card_names) and
+              any('月牙潭公园拽豆腐' in n for n in card_names),
               {'sampleNames': card_names[:10]})
 
         open_first_visible_popover(page)
@@ -321,26 +324,29 @@ try:
         page.locator('#video-library-sources .video-source-tab').nth(1).click()
         time.sleep(0.4)
         mixian_tab2 = page.evaluate("() => Array.from(document.querySelectorAll('#video-library-grid .video-clip-card strong')).map(e => e.textContent.trim())")
-        check('11. Video library shows all 8 creators, searches "米线", and switches creator tabs',
-              bool(tab_count >= 8 and any('小锅米线' in x for x in mixian) and any('春燕' in x for x in mixian_tab2)),
+        check('11. Video library shows all 22 sources, searches "米线", and switches creator tabs',
+              bool(tab_count >= 22 and any('小锅米线' in x for x in mixian) and any('春燕' in x for x in mixian_tab2)),
               {'tabCount': tab_count, 'tab1Results': mixian[:6], 'tab2Results': mixian_tab2[:6]})
         page.click('#video-library-close')
         page.evaluate("() => { const d = document.getElementById('food-pick-dialog'); if (d && d.open) d.close(); }")
         time.sleep(0.3)
 
-        # 12. Multi-city switcher isolation (kunming -> chongqing -> yangzhou -> kunming)
+        # 12. Multi-city switcher isolation (kunming -> chongqing -> yangzhou -> guangzhou -> kunming)
         page.select_option('.city-chip select', 'chongqing')
         page.wait_for_function("() => window.foodCityMap && window.foodCityMap.ready && window.foodCityMap.city.name === '重庆'", timeout=30000)
         cq_name = page.evaluate("() => window.foodCityMap.city.name")
         page.select_option('.city-chip select', 'yangzhou')
         page.wait_for_function("() => window.foodCityMap && window.foodCityMap.ready && window.foodCityMap.city.name === '扬州'", timeout=30000)
         yz_name = page.evaluate("() => window.foodCityMap.city.name")
+        page.select_option('.city-chip select', 'guangzhou')
+        page.wait_for_function("() => window.foodCityMap && window.foodCityMap.ready && window.foodCityMap.city.name === '广州'", timeout=30000)
+        gz_name = page.evaluate("() => window.foodCityMap.city.name")
         page.select_option('.city-chip select', 'kunming')
         page.wait_for_function("() => window.foodCityMap && window.foodCityMap.ready && window.foodCityMap.city.name === '昆明'", timeout=30000)
         km_name = page.evaluate("() => window.foodCityMap.city.name")
-        check('12. Multi-city switching preserves Chongqing, Yangzhou & Kunming isolation',
-              cq_name == '重庆' and yz_name == '扬州' and km_name == '昆明',
-              {'cq': cq_name, 'yz': yz_name, 'km': km_name})
+        check('12. Multi-city switching preserves Chongqing, Yangzhou, Guangzhou & Kunming isolation',
+              cq_name == '重庆' and yz_name == '扬州' and gz_name == '广州' and km_name == '昆明',
+              {'cq': cq_name, 'yz': yz_name, 'gz': gz_name, 'km': km_name})
         ctx.close()
 
         # 13. Road search in base street mode (?city=kunming)
@@ -375,9 +381,9 @@ try:
         p_sa.goto(f"{base_url}/places-kunming.html", wait_until='networkidle', timeout=20000)
         places_text = p_sa.evaluate("() => document.body.innerText || ''")
         check('14. Standalone preview-kunming.html, videos-kunming.html & places-kunming.html render Kunming content',
-              sa_city == '昆明' and sa_cards == 49 and shot_sa.exists()
-              and '昆明' in videos_text and '桂春小吃' in videos_text and '重庆' not in videos_text[:200]
-              and '昆明' in places_text and '双桥夜市' in places_text,
+              sa_city == '昆明' and sa_cards == 84 and shot_sa.exists()
+              and '昆明' in videos_text and '桂春小吃' in videos_text and '太小食堂' in videos_text and '重庆' not in videos_text[:200]
+              and '昆明' in places_text and '双桥夜市' in places_text and '五里多农贸市场' in places_text,
               {'city': sa_city, 'cardCount': sa_cards, 'videosLen': len(videos_text), 'placesLen': len(places_text)})
         ctx_sa.close()
 
@@ -429,7 +435,7 @@ summary = {
     'total': len(checks),
     'checks': checks,
 }
-report_path.write_text(json.dumps(summary, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+report_path.write_bytes((json.dumps(summary, ensure_ascii=False, indent=2) + '\n').encode('utf-8'))
 print(f"\nSummary: {summary['passed']}/{summary['total']} checks passed. Report: {report_path}")
 if summary['passed'] != summary['total']:
     sys.exit(1)

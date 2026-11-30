@@ -26,7 +26,7 @@ async function check(name, fn) {
 const BOUNDS = [102.61, 24.94, 102.8, 25.1];
 const CENTER = [102.7088, 25.0415];
 
-await check('1. config/cities.json includes valid kunming entry preserving activeCity and all 12 existing cities', async () => {
+await check('1. config/cities.json includes valid kunming entry preserving activeCity and all 13 existing cities', async () => {
   const content = JSON.parse(await readFile(path.join(root, 'config/cities.json'), 'utf8'));
   const km = content.cities.kunming;
   assert(km, 'kunming key exists');
@@ -36,7 +36,7 @@ await check('1. config/cities.json includes valid kunming entry preserving activ
   assert.deepEqual(km.center, CENTER);
   assert.equal(km.tiles, 'data/cities/kunming/kunming.pmtiles');
   assert.equal(content.activeCity, 'chongqing', 'activeCity must stay chongqing');
-  for (const cid of ['chongqing', 'changsha', 'liuzhou', 'nanjing', 'chaoshan', 'wuhan', 'zhengzhou', 'harbin', 'chengdu', 'hangzhou', 'quanzhou', 'yangzhou']) {
+  for (const cid of ['chongqing', 'changsha', 'liuzhou', 'nanjing', 'chaoshan', 'wuhan', 'zhengzhou', 'harbin', 'chengdu', 'hangzhou', 'quanzhou', 'yangzhou', 'guangzhou']) {
     assert(content.cities[cid], `${cid} must be preserved`);
   }
   return { totalCities: Object.keys(content.cities).length };
@@ -120,34 +120,37 @@ await check('7. food-road-router computes real Kunming A* routes and rejects out
 await check('8. video-library.json validates cleanly, OSM anchors belong to ways, 100% on-map stops route on main component, out-of-bounds preserved', async () => {
   const catalog = JSON.parse(await readFile(path.join(root, 'data/cities/kunming/video-library.json'), 'utf8'));
   const validated = validateVideoLibrary(catalog, 'kunming');
-  assert.equal(validated.sources.length, 8);
+  assert.equal(validated.sources.length, 22);
   const authors = new Set(validated.sources.map(s => s.author));
-  assert.equal(authors.size, 8);
+  assert.equal(authors.size, 20);
 
   const allSegments = validated.sources.flatMap(s => s.segments);
-  assert.equal(allSegments.length, 70);
+  assert.equal(allSegments.length, 129);
 
-  // Verify 2025 footageNote rule
+  // Verify non-2026 old-video footageNote rule (2024 & 2025)
   for (const src of validated.sources) {
-    if ((src.publishedOn || '').startsWith('2025-')) {
+    const yr = (src.publishedOn || '').slice(0, 4);
+    if (yr && yr !== '2026') {
       for (const seg of src.segments) {
-        assert(typeof seg.footageNote === 'string' && seg.footageNote.includes('2025'), `Missing 2025 footageNote on ${seg.id}`);
+        assert(typeof seg.footageNote === 'string' && seg.footageNote.includes(yr), `Missing ${yr} footageNote on ${seg.id}`);
       }
     }
   }
 
   const groups = groupVideoPlaces(catalog);
-  assert.equal(groups.length, 68, `Expected 68 deduped places, got ${groups.length}`);
+  assert.equal(groups.length, 118, `Expected 118 deduped places, got ${groups.length}`);
   const inBoundsGroups = groups.filter(g => withinMapBounds(g.primary.segment, BOUNDS));
-  assert.equal(inBoundsGroups.length, 49, `Expected 49 on-map stops, got ${inBoundsGroups.length}`);
+  assert.equal(inBoundsGroups.length, 84, `Expected 84 on-map stops, got ${inBoundsGroups.length}`);
   const outOfBoundsSegs = allSegments.filter(s => s.coordinates !== null && !withinMapBounds(s, BOUNDS));
-  assert.equal(outOfBoundsSegs.length, 1, `Expected 1 out-of-bounds segment, got ${outOfBoundsSegs.length}`);
-  assert.equal(outOfBoundsSegs[0].locationStatus, 'out-of-bounds');
+  assert.equal(outOfBoundsSegs.length, 2, `Expected 2 out-of-bounds segments, got ${outOfBoundsSegs.length}`);
+  for (const oob of outOfBoundsSegs) assert.equal(oob.locationStatus, 'out-of-bounds');
   const unmappedSegments = allSegments.filter(s => s.coordinates === null);
-  assert.equal(unmappedSegments.length, 18, `Expected 18 unmapped segments, got ${unmappedSegments.length}`);
+  assert.equal(unmappedSegments.length, 32, `Expected 32 unmapped segments, got ${unmappedSegments.length}`);
 
-  const multiGroups = groups.filter(g => g.clips.length >= 2);
-  assert.equal(multiGroups.length, 2, `Expected 2 multi-creator places, got ${multiGroups.length}`);
+  const multiClipGroups = groups.filter(g => g.clips.length >= 2);
+  assert.equal(multiClipGroups.length, 11, `Expected 11 multi-clip places, got ${multiClipGroups.length}`);
+  const multiCreatorGroups = groups.filter(g => new Set(g.clips.map(c => c.source.author)).size >= 2);
+  assert.equal(multiCreatorGroups.length, 10, `Expected 10 multi-creator places, got ${multiCreatorGroups.length}`);
 
   // Verify every in-bounds on-map segment has authentic integer OSM anchor & bidirectional routing
   const net = JSON.parse(await readFile(path.join(root, 'data/cities/kunming/food-road-network.json'), 'utf8'));
@@ -172,15 +175,17 @@ await check('8. video-library.json validates cleanly, OSM anchors belong to ways
 
   return {
     sources: validated.sources.length,
+    authors: authors.size,
     segments: allSegments.length,
     onMapStops: inBoundsGroups.length,
     outOfBoundsSegments: outOfBoundsSegs.length,
     unmappedSegments: unmappedSegments.length,
-    multiCreatorPlaces: multiGroups.length,
+    multiCreatorPlaces: multiCreatorGroups.length,
+    multiClipPlaces: multiClipGroups.length,
   };
 });
 
-await check('9. video-posters.json, global data/video-posters.json & media-bundles.json have all 70 Kunming posters and 8 bundles < 1 GiB', async () => {
+await check('9. video-posters.json, global data/video-posters.json & media-bundles.json have all 129 Kunming posters and 22 bundles < 1 GiB', async () => {
   const catalog = JSON.parse(await readFile(path.join(root, 'data/cities/kunming/video-library.json'), 'utf8'));
   const kmPosters = JSON.parse(await readFile(path.join(root, 'data/cities/kunming/video-posters.json'), 'utf8'));
   const globalPosters = JSON.parse(await readFile(path.join(root, 'data/video-posters.json'), 'utf8'));
@@ -194,24 +199,30 @@ await check('9. video-posters.json, global data/video-posters.json & media-bundl
     assert.equal(b.length, entry.bytes, `Poster bytes mismatch for ${s.id}`);
     assert.equal(crypto.createHash('sha256').update(b).digest('hex'), entry.sha256, `Poster sha mismatch for ${s.id}`);
   }
-  assert(Object.keys(globalPosters.segments).length >= 1352, `Global posters shrunk: ${Object.keys(globalPosters.segments).length}`);
+  assert(Object.keys(globalPosters.segments).length >= 1475, `Global posters shrunk: ${Object.keys(globalPosters.segments).length}`);
   const bundles = JSON.parse(await readFile(path.join(root, 'data/media-bundles.json'), 'utf8'));
-  const rel = bundles.releases.find(r => r.tag === 'media-2026-11-29-kunming');
-  assert(rel && rel.url.includes('/releases/tag/media-2026-11-29-kunming'), 'Kunming release entry present in media-bundles.json');
+  const rel1 = bundles.releases.find(r => r.tag === 'media-2026-11-29-kunming');
+  const rel2 = bundles.releases.find(r => r.tag === 'media-2026-11-30-kunming-batch2');
+  assert(rel1 && rel1.url.includes('/releases/tag/media-2026-11-29-kunming'), 'Kunming Batch 1 release entry present in media-bundles.json');
+  assert(rel2 && rel2.url.includes('/releases/tag/media-2026-11-30-kunming-batch2'), 'Kunming Batch 2 release entry present in media-bundles.json');
   for (const src of catalog.sources) {
     const b = bundles.sources.find(item => item.city === 'kunming' && item.sourceId === src.id);
     assert(b, `Missing media-bundles.json entry for ${src.id}`);
     assert.equal(b.clips, src.segments.length, `Bundle clips parity for ${src.id}`);
     assert(b.bytes > 0 && b.bytes < 1024 * 1024 * 1024, `Bundle bytes valid & < 1 GiB for ${src.id}`);
     assert(/^[a-f0-9]{64}$/.test(b.sha256), `Bundle sha256 valid for ${src.id}`);
-    assert(b.url.startsWith('https://github.com/mzsjlx/shitu/releases/download/media-2026-11-29-kunming/'), `Bundle URL valid for ${src.id}`);
+    assert(
+      b.url.startsWith('https://github.com/mzsjlx/shitu/releases/download/media-2026-11-29-kunming/') ||
+      b.url.startsWith('https://github.com/mzsjlx/shitu/releases/download/media-2026-11-30-kunming-batch2/'),
+      `Bundle URL valid for ${src.id}`
+    );
   }
   return { kunmingPosters: segs.length, globalPosters: Object.keys(globalPosters.segments).length, kunmingBundles: catalog.sources.length };
 });
 
-await check('10. allCityCatalogs loads all 13 cities cleanly with 0 duplicate source/segment IDs', async () => {
+await check('10. allCityCatalogs loads all 14 cities cleanly with 0 duplicate source/segment IDs', async () => {
   const catalogs = await allCityCatalogs(root);
-  assert.equal(catalogs.length, 13, `Expected 13 cities, got ${catalogs.length}`);
+  assert.equal(catalogs.length, 14, `Expected 14 cities, got ${catalogs.length}`);
   const srcIds = new Set(), segIds = new Set();
   for (const ctx of catalogs) {
     for (const s of ctx.catalog.sources) {
