@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "city": "guangzhou",
+  "name": "广州",
+  "province": "广东省",
+  "amapCityCode": "440100",
+  "regionLabel": "老城西关 · 珠江两岸",
+  "coverageLabel": "广州核心城区（涵盖荔湾西关上下九、西华路、陈家祠，越秀北京路、惠福路、德政路、小北，海珠江南西、昌岗、南洲、琶洲，天河体育西、珠江新城、粤垦路至三溪商圈）",
+  "bounds": [
+    113.22,
+    23.055,
+    113.43,
+    23.175
+  ],
+  "center": [
+    113.268,
+    23.122
+  ],
+  "zoom": 15.4,
+  "pitch": 52,
+  "bearing": -15,
+  "minZoom": 11.5,
+  "maxZoom": 19,
+  "tiles": "data/cities/guangzhou/guangzhou.pmtiles",
+  "demTiles": "data/cities/guangzhou/terrain/{z}/{x}/{y}.png",
+  "demMinZoom": 11,
+  "demMaxZoom": 13,
+  "landmarks": [],
+  "status": "local-validation-only",
+  "foodContent": {
+    "city": "guangzhou",
+    "records": "data/cities/guangzhou/food-records.json",
+    "videoLibrary": "data/cities/guangzhou/video-library.json",
+    "videoAssets": "data/cities/guangzhou/video-library-assets.json",
+    "videoPosters": "data/cities/guangzhou/video-posters.json",
+    "sprite": "assets/food-concepts.jpg",
+    "roadNetwork": "data/cities/guangzhou/food-road-network.json"
+  },
+  "workflow": {
+    "rightsStatus": "user-confirmed",
+    "videoIntake": "strict-user-provided-only",
+    "locationAccuracy": "approximate-planning-first",
+    "multiCreatorSupport": true,
+    "roadNetworkTopology": "osm-node-consecutive"
+  },
+  "dataFiles": {
+    "profile": "data/cities/guangzhou/city-profile.json",
+    "tiles": "data/cities/guangzhou/guangzhou.pmtiles",
+    "videoLibrary": "data/cities/guangzhou/video-library.json",
+    "videoPosters": "data/cities/guangzhou/video-posters.json",
+    "videoAssets": "data/cities/guangzhou/video-library-assets.json",
+    "foodRecords": "data/cities/guangzhou/food-records.json",
+    "roadNetwork": "data/cities/guangzhou/food-road-network.json",
+    "index": "data/cities/guangzhou/roads-index.json",
+    "audit": "data/cities/guangzhou/data-audit.json",
+    "manifest": "data/cities/guangzhou/source-manifest.json",
+    "tileMetadata": "data/cities/guangzhou/tile-metadata.json",
+    "terrainManifest": "data/cities/guangzhou/terrain-manifest.json"
+  },
+  "notes": [
+    "严格遵守只处理用户实际提供的探店链接，不自行到外站搜集凑数，不虚构商家或探店视频。",
+    "门店位置采用有充分街区依据的大致规划点（approximate-planning），无充分依据的片段保留视频库不强行造点。",
+    "同一分店多博主探店共用一个地图点（相同的 placeId），浮窗保留各自博主片段供用户切换。",
+    "大文件隔离：原片与剪辑 MP4 保留在 .local/ 隔离目录，仅小封面海报与 JSON 元数据进 Git。",
+    "沿路距离使用保留原始 OSM 节点拓扑的网络，桥梁、隧道和道路层级真实连通，不采用几何交叉连线或直线乘系数。"
+  ]
+}

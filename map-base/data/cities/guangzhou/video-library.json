@@ -1,0 +1,2538 @@
+{
+  "schemaVersion": 1,
+  "city": "guangzhou",
+  "updatedAt": "2026-11-27",
+  "rights": {
+    "status": "user-confirmed",
+    "note": "广州探店视频来自用户在会话中明确提供的抖音分享链接，严格按原片真实门店分段、截取封面并核验开放地图锚点后入库；未出现店招与街区线索的片段诚实保留于视频库不造点。"
+  },
+  "sources": [
+    {
+      "id": "gz-dabingele-7699435161259712675",
+      "author": "大兵饿了",
+      "title": "一条视频带你们吃遍广州那些封神好店 #广州美食推荐 #广州美食攻略 #粤菜 #地方美食大推荐#美食判官已上线",
+      "url": "https://www.douyin.com/video/7699435161259712675",
+      "shareURL": "https://v.douyin.com/96ynv_LQJLY/",
+      "publishedOn": "2026-10-22",
+      "durationSeconds": 767.47,
+      "sourceSHA256": "953fa43b62f23dd7bd68365893d2a9cecd5edcacef096df8e86e5b9972b66da3",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片实拍广州烟火气饭店（10家）、平靓正酒楼（9家）与特色餐馆（6家）共25家门店门头水牌、菜品特写与用餐环境。",
+      "segments": [
+        {
+          "id": "gz-dabingele-tongleju",
+          "name": "同乐居菜馆",
+          "category": "传统粤菜 / 街坊小炒",
+          "addressText": "广东省广州市越秀区惠福西路186号铺",
+          "start": 40.5,
+          "end": 70.7,
+          "posterSecond": 57,
+          "summary": "惠福西路老广街坊饭堂，白切鸡皮爽肉滑，招牌双拼大肠（脆皮大肠酥脆柔润+卤水大肠干香软糯）与双拼两面黄伊面锅气十足。",
+          "coordinates": [
+            113.254387,
+            23.122584
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区惠福西路中段街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【惠福西路】（OSM way 440204575，节点 1599473305）作为街区近似参照，距参考道路约 5.5 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 440204575,
+              "name": "惠福西路",
+              "url": "https://www.openstreetmap.org/way/440204575",
+              "nodeId": 1599473305,
+              "coordinates": [
+                113.2542307,
+                23.1226342
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 5.5
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-xinhaowen",
+          "name": "新浩文菜馆",
+          "category": "传统粤菜 / 老城家常菜",
+          "addressText": "广东省广州市荔湾区杉木栏路84号（近文化公园地铁站）",
+          "start": 70.7,
+          "end": 94.5,
+          "posterSecond": 83,
+          "summary": "杉木栏路陪伴街坊三十余年的平实老馆，皮脆爆汁的红烧乳鸽仅二十余元一只，蜜汁生炒排骨、豉油皇鹅肠与干炒牛河出品稳定。",
+          "coordinates": [
+            113.243821,
+            23.113259
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "荔湾区杉木栏路 / 文化公园北侧街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【杉木栏路】（OSM way 765895657，节点 12616215550）作为街区近似参照，距参考道路约 5.6 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 765895657,
+              "name": "杉木栏路",
+              "url": "https://www.openstreetmap.org/way/765895657",
+              "nodeId": 12616215550,
+              "coordinates": [
+                113.2436965,
+                23.113296
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 5.6
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-jiudagui",
+          "name": "九大簋家宴（北京路店）",
+          "category": "粤菜家宴 / 传统烧味",
+          "addressText": "广东省广州市越秀区珠光路135号（近北京路地铁站）",
+          "start": 94.5,
+          "end": 114.6,
+          "posterSecond": 105,
+          "summary": "藏在北京路旁珠光路的粤菜家宴馆，一鸡三吃白切鸡配特调酱汁，蜜汁黑叉烧松化干香，另有手工七彩皮蛋卷与怀旧猪油捞饭。",
+          "coordinates": [
+            113.266912,
+            23.120983
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区珠光路 / 北京路南侧街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【珠光路】（OSM way 239024056，节点 4355641874）作为街区近似参照，距参考道路约 5.5 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 239024056,
+              "name": "珠光路",
+              "url": "https://www.openstreetmap.org/way/239024056",
+              "nodeId": 4355641874,
+              "coordinates": [
+                113.2672028,
+                23.1210551
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 5.5
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-xingyuan",
+          "name": "星苑饭店",
+          "category": "老字号粤菜 / 街坊小馆",
+          "addressText": "广东省广州市越秀区沿江中路太平通津1号铺（近海珠广场）",
+          "start": 114.6,
+          "end": 138.9,
+          "posterSecond": 121,
+          "summary": "藏在沿江中路旧居民楼里的老字号粤菜小馆，芝麻葱油鸡咸香鲜美，传统卤制红烧乳鸽、咸蛋黄焗鱼皮与啫啫田鸡煲地道惹味。",
+          "coordinates": [
+            113.263805,
+            23.118301
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区沿江中路 / 太平通津巷口",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【太平通津】（OSM way 639095498，节点 6022520711）作为街区近似参照，距参考道路约 5.2 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 639095498,
+              "name": "太平通津",
+              "url": "https://www.openstreetmap.org/way/639095498",
+              "nodeId": 6022520711,
+              "coordinates": [
+                113.2640315,
+                23.1178204
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 5.2
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-haixianjie",
+          "name": "海鲜街菜馆",
+          "category": "老火炖汤 / 传统粤菜",
+          "addressText": "广东省广州市越秀区海珠南路152号之二（近一德路）",
+          "start": 138.9,
+          "end": 160.8,
+          "posterSecond": 147,
+          "summary": "海珠南路挂满传统水牌的街坊老馆，三十多元真材实料老火炖汤（海底椰炖鸡、陈皮青榄炖脊骨）、脆皮烧鹅与松化果汁炸猪扒口碑极高。",
+          "coordinates": [
+            113.251788,
+            23.115163
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区海珠南路 / 一德路北侧街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【海珠南路】（OSM way 449688272，节点 4382094743）作为街区近似参照，距参考道路约 5.2 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 449688272,
+              "name": "海珠南路",
+              "url": "https://www.openstreetmap.org/way/449688272",
+              "nodeId": 4382094743,
+              "coordinates": [
+                113.2518503,
+                23.1151371
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 5.2
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-huagesichu",
+          "name": "华哥私厨",
+          "category": "米其林推荐粤菜 / 西关老店",
+          "addressText": "广东省广州市荔湾区光复北路443号铺（近西门口地铁站）",
+          "start": 160.8,
+          "end": 200.4,
+          "posterSecond": 169,
+          "summary": "光复北路深耕四十余年的米其林推荐老店，招牌白切鸡上桌前以滚烫高汤反复淋熟配秘制姜葱泥，酥脆套肠与热油姜葱淋鱼极具辨识度。",
+          "coordinates": [
+            113.24777,
+            23.127552
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "荔湾区光复北路中段街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【光复北路】（OSM way 440486802，节点 1599458951）作为街区近似参照，距参考道路约 5.1 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 440486802,
+              "name": "光复北路",
+              "url": "https://www.openstreetmap.org/way/440486802",
+              "nodeId": 1599458951,
+              "coordinates": [
+                113.247619,
+                23.1271825
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 5.1
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-huixingyuan",
+          "name": "汇兴源餐馆",
+          "category": "老派粤菜 / 传统小炒",
+          "addressText": "广东省广州市越秀区小北路177号（近越秀公园）",
+          "start": 200.4,
+          "end": 224.2,
+          "posterSecond": 207,
+          "summary": "创始于1981年的小北路老派粤菜馆，选材讲究的白切鸡、刀工细致的啫啫鲜鱿以及焦脆里嫩的怀旧鱼肠焗蛋深受老广认可。",
+          "coordinates": [
+            113.266485,
+            23.137679
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区小北路中段街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【小北路】（OSM way 450189836，节点 6838005657）作为街区近似参照，距参考道路约 5.1 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 450189836,
+              "name": "小北路",
+              "url": "https://www.openstreetmap.org/way/450189836",
+              "nodeId": 6838005657,
+              "coordinates": [
+                113.2665332,
+                23.137602
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 5.1
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-wuchuanhaoweilai",
+          "name": "吴川好味来",
+          "category": "湛江粤西菜 / 白切鸡",
+          "addressText": "广东省广州市海珠区江南大道南440号首层（近江泰路地铁站）",
+          "start": 224.2,
+          "end": 248.2,
+          "posterSecond": 235,
+          "summary": "老饕私藏的地道湛江风味馆，油亮金黄的湛江白切鸡配沙姜花生油堪称一绝，白切牛腩猪肠粉与蒜蓉通菜梗还原纯粹粤西乡味。",
+          "coordinates": [
+            113.274659,
+            23.08625
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "海珠区江南大道南 / 江泰路周边街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【江南大道南】（OSM way 455502010，节点 4518999496）作为街区近似参照，距参考道路约 2.6 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 455502010,
+              "name": "江南大道南",
+              "url": "https://www.openstreetmap.org/way/455502010",
+              "nodeId": 4518999496,
+              "coordinates": [
+                113.2745968,
+                23.0863278
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 2.6
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-shengjilubianji",
+          "name": "生记路边鸡",
+          "category": "清远白切鸡 / 传统粤菜",
+          "addressText": "广东省广州市越秀区广大路22号（近公园前地铁站）",
+          "start": 248.2,
+          "end": 272.4,
+          "posterSecond": 269,
+          "summary": "广大路坚持现做不预制的传统粤菜馆，选用清远麻鸡制作招牌白切鸡配秘制鸡味螺，铁板豉汁鱿鱼须与生炒咕咾肉镬气十足。",
+          "coordinates": [
+            113.262256,
+            23.12914
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区广大路 / 公园前东侧街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【广大路】（OSM way 1346599340，节点 12455634882）作为街区近似参照，距参考道路约 0.8 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1346599340,
+              "name": "广大路",
+              "url": "https://www.openstreetmap.org/way/1346599340",
+              "nodeId": 12455634882,
+              "coordinates": [
+                113.2622787,
+                23.1284477
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 0.8
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-zuixianju",
+          "name": "醉贤居饭店",
+          "category": "西关粤菜 / 盐焗手撕鸡",
+          "addressText": "广东省广州市荔湾区华贵路12号（近长寿路地铁站）",
+          "start": 272.4,
+          "end": 294.3,
+          "posterSecond": 283,
+          "summary": "西关华贵路开了数十年的街坊老店，现拆盐焗手撕鸡咸香入味，搭配爽脆白灼粉肠猪肚与十几元一煲的老火靓汤，尽显市井温情。",
+          "coordinates": [
+            113.236552,
+            23.124219
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "荔湾区华贵路西关老街",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【华贵路】（OSM way 183555687，节点 1948278697）作为街区近似参照，距参考道路约 5.1 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 183555687,
+              "name": "华贵路",
+              "url": "https://www.openstreetmap.org/way/183555687",
+              "nodeId": 1948278697,
+              "coordinates": [
+                113.2364502,
+                23.1240124
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 5.1
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-dengfeng",
+          "name": "登丰酒家",
+          "category": "平靓正粤式酒楼",
+          "addressText": "广东省广州市荔湾区西华路523号粤桂大厦1-3层（近陈家祠）",
+          "start": 300.1,
+          "end": 326.7,
+          "posterSecond": 315,
+          "summary": "西华路人均三十多元吃到饱的实惠老牌酒楼，粉糯莲藕猪骨煲分量扎实，39元半只招牌白切鸡与海参焖猪手性价比惊艳。",
+          "coordinates": [
+            113.247422,
+            23.132022
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "荔湾区西华路东段 / 粤桂大厦",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【西华路】（OSM way 1336813606，节点 12364799830）作为街区近似参照，距参考道路约 10.9 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1336813606,
+              "name": "西华路",
+              "url": "https://www.openstreetmap.org/way/1336813606",
+              "nodeId": 12364799830,
+              "coordinates": [
+                113.247186,
+                23.132024
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 10.9
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-minghuihaiyun",
+          "name": "名荟海韵",
+          "category": "传统粤式酒楼 / 深井烧鹅",
+          "addressText": "广东省广州市越秀区仓边路33号富豪酒店3楼（近农讲所地铁站）",
+          "start": 326.7,
+          "end": 356.9,
+          "posterSecond": 335,
+          "summary": "仓边路以深井烧鹅闻名的家庭聚餐老牌酒楼，烧鹅皮脆爆汁、脂香醇厚，砂锅鱼头、手工韭菜煎藕盒、滑牛肉煲与卤水鹅掌翼皆见传统功底。",
+          "coordinates": [
+            113.266655,
+            23.130792
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区仓边路南段街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【仓边路】（OSM way 447125010，节点 6837807469）作为街区近似参照，距参考道路约 1.9 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 447125010,
+              "name": "仓边路",
+              "url": "https://www.openstreetmap.org/way/447125010",
+              "nodeId": 6837807469,
+              "coordinates": [
+                113.2666104,
+                23.130984
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 1.9
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-qingping",
+          "name": "清平饭店（陈家祠店）",
+          "category": "中华老字号 / 清平鸡",
+          "addressText": "广东省广州市荔湾区中山七路333号1906科技园·扬韬广场",
+          "start": 356.9,
+          "end": 400.3,
+          "posterSecond": 375,
+          "summary": "承载老广“广州第一鸡”记忆的清平饭店，竹林清远麻鸡以白卤水浸制，骨髓微红、皮爽含汁，另有啫啫黄鳝煲、化皮烧肉与酥皮蛋挞。",
+          "coordinates": [
+            113.244843,
+            23.128308
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "荔湾区中山七路 / 陈家祠西侧街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【中山七路】（OSM way 448466297，节点 7183788741）作为街区近似参照，距参考道路约 4.5 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 448466297,
+              "name": "中山七路",
+              "url": "https://www.openstreetmap.org/way/448466297",
+              "nodeId": 7183788741,
+              "coordinates": [
+                113.2448728,
+                23.1283458
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 4.5
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-yichu",
+          "name": "壹厨",
+          "category": "烧腊粤菜 / 乳鸽烧鹅",
+          "addressText": "广东省广州市越秀区德政中路171号（近农讲所地铁站）",
+          "start": 400.3,
+          "end": 432.4,
+          "posterSecond": 421,
+          "summary": "德政中路平靓正老牌饭堂，二十多元皇牌深井烧鹅与红烧乳鸽皮脆肉香，入口即化的咸蛋黄叉烧、传统松子鱼与豉油皇鹅肠广受好评。",
+          "coordinates": [
+            113.270115,
+            23.12547
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区德政中路街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【德政中路】（OSM way 452829013，节点 9122432468）作为街区近似参照，距参考道路约 5.1 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 452829013,
+              "name": "德政中路",
+              "url": "https://www.openstreetmap.org/way/452829013",
+              "nodeId": 9122432468,
+              "coordinates": [
+                113.2700717,
+                23.1255989
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 5.1
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-dagefan",
+          "name": "大鸽饭（北京路西湖路店）",
+          "category": "乳鸽专门店 / 粤菜",
+          "addressText": "广东省广州市越秀区西湖路68号2-3楼（近北京路步行街）",
+          "start": 432.4,
+          "end": 456.6,
+          "posterSecond": 441,
+          "summary": "北京路西湖路高人气乳鸽专门店，招牌红烧乳鸽火候精准、皮脆汁水甘甜，盐焗乳鸽咸香出众，配粒粒分明的鸽油饭与鸽杂炒菜心。",
+          "coordinates": [
+            113.26183,
+            23.125798
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区西湖路 / 北京路商圈",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【西湖路】（OSM way 1346599334，节点 14346501728）作为街区近似参照，距参考道路约 0.1 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1346599334,
+              "name": "西湖路",
+              "url": "https://www.openstreetmap.org/way/1346599334",
+              "nodeId": 14346501728,
+              "coordinates": [
+                113.2619869,
+                23.1258088
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 0.1
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-xiangqun",
+          "name": "向群饭店（北京路天河城店）",
+          "category": "米其林必比登老字号粤菜",
+          "addressText": "广东省广州市越秀区北京路168号北京路天河城B区3楼",
+          "start": 456.6,
+          "end": 491,
+          "posterSecond": 465,
+          "summary": "开进商场仍保持平实烟火气的米其林必比登老字号，葱油淋鸡、脆皮烧鹅、豉油皇鹅肠、葱油鲩鱼与酥炸虾卷出品稳定扎实。",
+          "coordinates": [
+            113.264254,
+            23.121767
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区北京路南段商圈",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【解悟里】（OSM way 599150590，节点 9823833623）作为街区近似参照，距参考道路约 3.9 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 599150590,
+              "name": "解悟里",
+              "url": "https://www.openstreetmap.org/way/599150590",
+              "nodeId": 9823833623,
+              "coordinates": [
+                113.264315,
+                23.1217439
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 3.9
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-shijiuyong",
+          "name": "十九涌美食",
+          "category": "街坊烧腊 / 传统住家菜",
+          "addressText": "广东省广州市荔湾区龙津西路176号（近荔枝湾涌）",
+          "start": 491,
+          "end": 520.8,
+          "posterSecond": 503,
+          "summary": "荔枝湾旁街坊当饭堂的平靓正烧腊小馆，分量惊人的大盆烧鹅濑粉肉嫩汁浓，滑蛋炒生鱼片与黑椒啫啫生肠极具老广锅气。",
+          "coordinates": [
+            113.233446,
+            23.125207
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "荔湾区龙津西路 / 荔枝湾街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【龙津西路】（OSM way 304103318，节点 4357207216）作为街区近似参照，距参考道路约 5.5 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 304103318,
+              "name": "龙津西路",
+              "url": "https://www.openstreetmap.org/way/304103318",
+              "nodeId": 4357207216,
+              "coordinates": [
+                113.2327284,
+                23.1248027
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 5.5
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-yinzuo",
+          "name": "银座餐厅",
+          "category": "老牌平民粤菜 / 街坊饭堂",
+          "addressText": "广东省广州市海珠区昌岗中路125号（近宝岗大道地铁站）",
+          "start": 520.8,
+          "end": 546.1,
+          "posterSecond": 531,
+          "summary": "海珠昌岗开了数十年的平民粤菜饭堂，二十多元脸盆大的酥脆酸甜五柳炸蛋堪称独一档，三十多元整只红烧乳鸽与干炒牛河实在感人。",
+          "coordinates": [
+            113.264511,
+            23.08898
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "海珠区昌岗中路 / 宝岗大道口街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【昌岗中路】（OSM way 443031726，节点 4384890526）作为街区近似参照，距参考道路约 16.9 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 443031726,
+              "name": "昌岗中路",
+              "url": "https://www.openstreetmap.org/way/443031726",
+              "nodeId": 4384890526,
+              "coordinates": [
+                113.2644513,
+                23.0888195
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 16.9
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-xiangxiafanzhuang",
+          "name": "广州乡下饭庄",
+          "category": "广府乡下菜 / 果木烧味",
+          "addressText": "广东省广州市天河区汇彩路12号（近三溪地铁站商圈）",
+          "start": 546.1,
+          "end": 577.7,
+          "posterSecond": 565,
+          "summary": "主打广府记忆乡下味的特色粤菜馆，炭火瓦罐慢熬老火靓汤醇厚浓郁，乡下葱油鸡姜香四溢，龙眼木蜜汁叉烧配柴火米饭香气扑鼻。",
+          "coordinates": [
+            113.411958,
+            23.111463
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "天河区汇彩路 / 三溪商圈街区",
+            "basis": "video-address",
+            "branchMatch": "approximate",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【汇彩路】（OSM way 461520128，节点 4557176800）作为街区近似参照，距参考道路约 5.1 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 461520128,
+              "name": "汇彩路",
+              "url": "https://www.openstreetmap.org/way/461520128",
+              "nodeId": 4557176800,
+              "coordinates": [
+                113.4118788,
+                23.1116686
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 5.1
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-chaolaiyunzhuan",
+          "name": "潮来运转（中华广场店）",
+          "category": "潮汕海鲜大排档 / 潮汕鱼生",
+          "addressText": "广东省广州市越秀区中山三路71号铺（近农讲所/烈士陵园站）",
+          "start": 581.4,
+          "end": 618.9,
+          "posterSecond": 601,
+          "summary": "海鲜池现点现做的地道潮汕菜馆，正宗潮汕鱼生薄如蝉翼配十余种小料层次丰富，另有生腌膏蟹、卤水粉肝鹅肉与各类潮汕杂鱼。",
+          "coordinates": [
+            113.276064,
+            23.129674
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区中山三路 / 中华广场北侧街区",
+            "basis": "video-address",
+            "branchMatch": "approximate",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【中山三路】（OSM way 437398462，节点 7183199335）作为街区近似参照，距参考道路约 5.3 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 437398462,
+              "name": "中山三路",
+              "url": "https://www.openstreetmap.org/way/437398462",
+              "nodeId": 7183199335,
+              "coordinates": [
+                113.2759523,
+                23.1297272
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 5.3
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-yesdapaidang",
+          "name": "YES也是大排档（江南西店）",
+          "category": "海鲜夜宵大排档",
+          "addressText": "广东省广州市海珠区江南大道中162号润亿购物广场1层",
+          "start": 618.9,
+          "end": 654.7,
+          "posterSecond": 635,
+          "summary": "江南西人气火爆的烟火气海鲜大排档，招牌爆膏奶油罗氏虾奶香浓郁，生腌流心膏蟹、避风塘皮皮虾与锡纸花甲是老广夜宵聚会心头好。",
+          "coordinates": [
+            113.26893,
+            23.099217
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "海珠区江南大道中 / 江南西商圈",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【江南大道中】（OSM way 945119803，节点 6383519239）作为街区近似参照，距参考道路约 3.8 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 945119803,
+              "name": "江南大道中",
+              "url": "https://www.openstreetmap.org/way/945119803",
+              "nodeId": 6383519239,
+              "coordinates": [
+                113.2688695,
+                23.0992295
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 3.8
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-xiongji",
+          "name": "熊记虾王",
+          "category": "小龙虾 / 爆膏罗氏虾宵夜",
+          "addressText": "广东省广州市海珠区东晓南片区（近瑞宝/东晓南商圈）",
+          "start": 654.7,
+          "end": 685.1,
+          "posterSecond": 661,
+          "summary": "广州夜宵人气排队虾馆，油焖小龙虾香而不腻、汤汁拌面一绝，蒜蓉开背爆膏罗氏虾与虾滑酿油条鲜香过瘾。",
+          "coordinates": [
+            113.302497,
+            23.087713
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "海珠区东晓南 / 瑞宝街区",
+            "basis": "video-address",
+            "branchMatch": "approximate",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【叠景路】（OSM way 440558952，节点 4383025816）作为街区近似参照，距参考道路约 16.4 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 440558952,
+              "name": "叠景路",
+              "url": "https://www.openstreetmap.org/way/440558952",
+              "nodeId": 4383025816,
+              "coordinates": [
+                113.3023047,
+                23.0878499
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 16.4
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-xizuo",
+          "name": "喜作",
+          "category": "特色乳鸽 / 煲仔饭",
+          "addressText": "广东省广州市海珠区南洲路188号（近南洲地铁站）",
+          "start": 685.1,
+          "end": 712.6,
+          "posterSecond": 695,
+          "summary": "专注多口味乳鸽与煲仔饭的特色馆子，滚烫鲜甜的鸽汤泡饭、爆汁红烧乳鸽、柠檬香茅盐焗乳鸽与黑松露牛肉煲仔饭各具巧思。",
+          "coordinates": [
+            113.299252,
+            23.066717
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "海珠区南洲路街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【南洲路辅路】（OSM way 263473711，节点 2690915335）作为街区近似参照，距参考道路约 5.6 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 263473711,
+              "name": "南洲路辅路",
+              "url": "https://www.openstreetmap.org/way/263473711",
+              "nodeId": 2690915335,
+              "coordinates": [
+                113.2990605,
+                23.0666876
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 5.6
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-yixitonglao",
+          "name": "一喜同捞同煲（天河店）",
+          "category": "榴莲鸡煲 / 粤式打边炉",
+          "addressText": "广东省广州市天河区粤垦路（近燕塘/广州东站片区）",
+          "start": 712.6,
+          "end": 736.5,
+          "posterSecond": 721,
+          "summary": "把榴莲吃出花样的粤式鸡煲店，招牌芝士榴莲鸡煲果肉绵密浓郁，汤汁涮华丰伊面吸满精华，配抹茶芝士榴莲饼甜香满足。",
+          "coordinates": [
+            113.328685,
+            23.154427
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "天河区粤垦路街区",
+            "basis": "video-address",
+            "branchMatch": "approximate",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【粤垦路】（OSM way 442879346，节点 4404306796）作为街区近似参照，距参考道路约 26.4 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 442879346,
+              "name": "粤垦路",
+              "url": "https://www.openstreetmap.org/way/442879346",
+              "nodeId": 4404306796,
+              "coordinates": [
+                113.3283549,
+                23.1546857
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 26.4
+            }
+          }
+        },
+        {
+          "id": "gz-dabingele-yuzuiwuguyu",
+          "name": "鱼醉无骨鱼",
+          "category": "中山脆肉鲩 / 一鱼多吃",
+          "addressText": "广东省广州市荔湾区荔湾路龙源新街1号（近陈家祠/彩虹桥）",
+          "start": 736.5,
+          "end": 767.4,
+          "posterSecond": 745,
+          "summary": "低调讲究品质的中山脆肉鲩专门店，现片无骨鱼片爽脆弹牙、毫无泥腥味，搭配手打鱼丸、紫苏油条、豉汁焖骨腩与鱼肉煎蛋实现一鱼多吃。",
+          "coordinates": [
+            113.238896,
+            23.131903
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "荔湾区荔湾路街区",
+            "basis": "video-address",
+            "branchMatch": "approximate",
+            "note": "按原片门头/字幕与地址线索，采用开放地图道路【荔湾路】（OSM way 448241939，节点 4392922894）作为街区近似参照，距参考道路约 5.1 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-24",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 448241939,
+              "name": "荔湾路",
+              "url": "https://www.openstreetmap.org/way/448241939",
+              "nodeId": 4392922894,
+              "coordinates": [
+                113.238957,
+                23.1319677
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 5.1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gz-ximanjiozz-7711007605205004361",
+      "author": "西蛮几ozz",
+      "title": "估计是广州目前topppp1好吃的！！！ #广州美食 #广州大排档 #椰子冰粥 #西洋菜汤",
+      "url": "https://www.douyin.com/video/7711007605205004361",
+      "shareURL": "https://v.douyin.com/FpnPCnaYx7Q/",
+      "publishedOn": "2026-11-22",
+      "durationSeconds": 27.68,
+      "sourceSHA256": "fae62adc848e5a85bec4c7f81c5085fe09eba8321727236a1553eddb46dd2781",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片实拍广州大排档椰子冰粥、南乳鳗鱼、甜辣玉米鸡翅与西洋菜汤等菜品，作者在评论区明确回复门店为洪当当。",
+      "segments": [
+        {
+          "id": "gz-ximanjiozz-hongdangdang",
+          "name": "洪当当大排档（学山同德里店）",
+          "category": "广州大排档 / 顺德小炒",
+          "addressText": "广东省广州市白云区西槎路129号学山同德里1层（近地铁鹅掌坦站）",
+          "start": 0,
+          "end": 27.6,
+          "posterSecond": 1,
+          "summary": "白云区鹅掌坦附近人气大排档，招牌椰子冰粥清甜解腻，南乳鳗鱼外酥里嫩、甜辣玉米鸡翅与西洋菜汤锅气十足。",
+          "coordinates": [
+            113.22985,
+            23.16125
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "白云区西槎路 / 鹅掌坦附近街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片作者评论确认店名及公开地址线索，采用开放地图道路【西槎路】（OSM way 183189134，节点 1949942874）作为街区近似参照，距参考道路约 11.3 米，出发前请核对具体营业时间。",
+            "reviewedOn": "2026-11-25",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 183189134,
+              "name": "西槎路",
+              "url": "https://www.openstreetmap.org/way/183189134",
+              "nodeId": 1949942874,
+              "coordinates": [
+                113.2299541,
+                23.1612157
+              ],
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "offsetMetres": 11.3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gz-ninichifanji-7711591007457009894",
+      "author": "妮妮吃饭记",
+      "title": "原来广东早茶真不是预制菜啊！！#手工美食 #广东美食 #早茶 #广式茶点 #广州美食",
+      "url": "https://www.douyin.com/video/7711591007457009894",
+      "shareURL": "https://v.douyin.com/Sp7KGUTsJuE/",
+      "publishedOn": "2026-11-24",
+      "durationSeconds": 24.18,
+      "sourceSHA256": "b7b056a3d7e4e16cc382d1456ce676194a819cd1dd9ba9510e216ffcc41f518c",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片实拍手工现包广式早茶点心（紫薯红米三角饺、流心包、现烤蛋挞），点心师工服胸牌清晰可见“禄运茶居 手工点心”。",
+      "segments": [
+        {
+          "id": "gz-ninichifanji-luyunchaju",
+          "name": "禄运茶居（体育西总店）",
+          "category": "广式早茶 / 手工点心",
+          "addressText": "广东省广州市天河区六运一街17号文昌商务楼1-3层（近地铁体育西路站G口）",
+          "start": 0,
+          "end": 24.1,
+          "posterSecond": 1,
+          "summary": "藏在六运小区居民楼里的老广手工早茶茶居，现场手工现包紫薯红米三角饺、流心包与现烤点心，烟火气与出品俱佳。",
+          "coordinates": [
+            113.31718,
+            23.13305
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "天河区六运一街 / 体育西商圈街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片点心师工服“禄运茶居”标识及总店公开地址线索，采用开放地图道路【六运一街】（OSM way 583112055，节点 5575233464）作为街区近似参照，距参考道路约 4.9 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-25",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 583112055,
+              "name": "六运一街",
+              "url": "https://www.openstreetmap.org/way/583112055",
+              "nodeId": 5575233464,
+              "coordinates": [
+                113.3172093,
+                23.1330154
+              ],
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "offsetMetres": 4.9
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gz-miaojiangele-7674957630279914481",
+      "author": "喵酱饿了",
+      "title": "广州太好吃了！3天两晚吃了28顿选出的精髓，特色又好吃（下） #我的广州美食清单 #广州美食 #老广这口经典真的有东西 #满级吃商通关赛 #认识一座城从老字号招牌开始",
+      "url": "https://www.douyin.com/video/7674957630279914481",
+      "shareURL": "https://v.douyin.com/mW_4CTs1GaE/",
+      "publishedOn": "2026-08-17",
+      "durationSeconds": 134.87,
+      "sourceSHA256": "68d4580a1e2c053bac9f5aa64da73ad1030a670fe0cdcf2f462bd2722c3a1a80",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片字幕与门店实拍涵盖东山口肥姨牛杂、文明路玫瑰甜品、稻香酒家、701融合粤菜、岭南颂手工早茶、惠食佳啫啫煲、熊记鸡粥与向群饭店共8家广州代表美食门店。",
+      "segments": [
+        {
+          "id": "gz-miaojiangele-feiyiniuza",
+          "name": "肥姨牛杂（东山口店）",
+          "category": "广式牛杂 / 老城小吃",
+          "addressText": "广东省广州市越秀区龟岗大马路30号（近东山口地铁站）",
+          "start": 13.4,
+          "end": 22.9,
+          "posterSecond": 18.5,
+          "summary": "东山口开了近二十年的老城牛杂铺，满满一碗牛肠牛肚萝卜才20元，卤香浓郁微甜不腻。",
+          "coordinates": [
+            113.291148,
+            23.123788
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区东山口 / 庙前直街街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【庙前直街】（OSM way 237056500，节点 5295579902）作为街区近似参照，距参考道路约 5.6 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 237056500,
+              "name": "庙前直街",
+              "url": "https://www.openstreetmap.org/way/237056500",
+              "nodeId": 5295579902,
+              "coordinates": [
+                113.291106,
+                23.1237558
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 5.6
+            }
+          }
+        },
+        {
+          "id": "gz-miaojiangele-meiguitianpin",
+          "name": "玫瑰甜品",
+          "category": "广式糖水 / 传统甜品",
+          "addressText": "广东省广州市越秀区文明路218号（近农讲所地铁站）",
+          "start": 22.9,
+          "end": 32.9,
+          "posterSecond": 28.5,
+          "summary": "文明路老牌广式糖水铺，招牌凤凰炒奶糊蛋奶香气醇厚浓郁，是老广街坊常去的手工甜品店。",
+          "coordinates": [
+            113.271926,
+            23.125364
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区文明路糖水街街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【文明路】（OSM way 446480162，节点 6461820094）作为街区近似参照，距参考道路约 10.5 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 446480162,
+              "name": "文明路",
+              "url": "https://www.openstreetmap.org/way/446480162",
+              "nodeId": 6461820094,
+              "coordinates": [
+                113.2718658,
+                23.125287
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 10.5
+            }
+          }
+        },
+        {
+          "id": "gz-miaojiangele-daoxiang",
+          "name": "稻香酒家（侨光店）",
+          "category": "粤式茶楼 / 传统粤菜",
+          "addressText": "广东省广州市越秀区侨光路8号华厦大酒店（近海珠广场站）",
+          "start": 32.9,
+          "end": 58.3,
+          "posterSecond": 38.5,
+          "summary": "三十余年老牌粤菜酒家，现蒸烧鹅腿肠粉皮滑肉脆，配松软爆浆的芋泥咸蛋黄流心沙翁与鲜虾蟹肉海鲜伊面。",
+          "coordinates": [
+            113.261689,
+            23.116281
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区海珠广场 / 沿江西路街区",
+            "basis": "video-address",
+            "branchMatch": "approximate",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【沿江西路】（OSM way 439168235，节点 4355637098）作为街区近似参照，距参考道路约 9.6 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 439168235,
+              "name": "沿江西路",
+              "url": "https://www.openstreetmap.org/way/439168235",
+              "nodeId": 4355637098,
+              "coordinates": [
+                113.2616109,
+                23.1162338
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 9.6
+            }
+          }
+        },
+        {
+          "id": "gz-miaojiangele-701bistro",
+          "name": "701bistro·镬气小馆",
+          "category": "融合粤菜 / 创意小酒馆",
+          "addressText": "广东省广州市天河区林和中路ICC环贸天地1层（近林和西站D口）",
+          "start": 58.3,
+          "end": 80.1,
+          "posterSecond": 68.5,
+          "summary": "天河林和商圈人气融合粤菜小馆，芋泥香酥鸭外酥内绵，猪颈肉黯然销魂叉烧饭拌红葱头酱油香气扑鼻，另有活缔熟成鱼刺身。",
+          "coordinates": [
+            113.320452,
+            23.144479
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "天河区林和西 / 环贸天地街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【林和中路】（OSM way 440897782，节点 4376827566）作为街区近似参照，距参考道路约 14.2 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 440897782,
+              "name": "林和中路",
+              "url": "https://www.openstreetmap.org/way/440897782",
+              "nodeId": 4376827566,
+              "coordinates": [
+                113.3203557,
+                23.1443872
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 14.2
+            }
+          }
+        },
+        {
+          "id": "gz-miaojiangele-lingnansong",
+          "name": "岭南颂·手工点心茶楼",
+          "category": "广式早茶 / 手工点心",
+          "addressText": "广东省广州市天河区林和东路121号3楼自编303房",
+          "start": 80.1,
+          "end": 100.2,
+          "posterSecond": 90.5,
+          "summary": "坚持明档现包现蒸的手工早茶茶楼，濑尿虾黑虎虾饺鲜甜弹牙，沙沙咸蛋黄牛肉肠粉与拳头大水晶虾饺用料扎实。",
+          "coordinates": [
+            113.323138,
+            23.144149
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "天河区林和东路街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【林和东路】（OSM way 439976643，节点 4376836739）作为街区近似参照，距参考道路约 13.6 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 439976643,
+              "name": "林和东路",
+              "url": "https://www.openstreetmap.org/way/439976643",
+              "nodeId": 4376836739,
+              "coordinates": [
+                113.3230235,
+                23.1440871
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 13.6
+            }
+          }
+        },
+        {
+          "id": "gz-miaojiangele-huishijia",
+          "name": "惠食佳（滨江西总店）",
+          "category": "粤菜老字号 / 啫啫煲",
+          "addressText": "广东省广州市海珠区滨江西路172号",
+          "start": 100.2,
+          "end": 107.9,
+          "posterSecond": 103.5,
+          "summary": "广州经典啫啫煲代表名店，猛火砂锅生啫脆弹猪生肠与酥香啫蚝烙锅气十足。",
+          "coordinates": [
+            113.250519,
+            23.109376
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "海珠区滨江西路街区",
+            "basis": "video-address",
+            "branchMatch": "approximate",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【滨江西路】（OSM way 450310809，节点 267600801）作为街区近似参照，距参考道路约 5.5 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 450310809,
+              "name": "滨江西路",
+              "url": "https://www.openstreetmap.org/way/450310809",
+              "nodeId": 267600801,
+              "coordinates": [
+                113.2504775,
+                23.1093445
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 5.5
+            }
+          }
+        },
+        {
+          "id": "gz-miaojiangele-xiongjijizhou",
+          "name": "熊记鸡粥（同福中路店）",
+          "category": "广式生滚粥 / 传统肠粉",
+          "addressText": "广东省广州市海珠区同福中路416号铺",
+          "start": 107.9,
+          "end": 118.4,
+          "posterSecond": 110.5,
+          "summary": "始创于1996年的海珠老广粥铺，招牌鸡皇粥熬至浓稠米油，窝蛋拌嫩滑鸡肉与碎鸡胗鲜美顺口，牛肉肠粉米香浓郁。",
+          "coordinates": [
+            113.254132,
+            23.107128
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "海珠区同福中路街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【同福中路】（OSM way 633798072，节点 3679755503）作为街区近似参照，距参考道路约 10.5 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 633798072,
+              "name": "同福中路",
+              "url": "https://www.openstreetmap.org/way/633798072",
+              "nodeId": 3679755503,
+              "coordinates": [
+                113.254072,
+                23.1070514
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 10.5
+            }
+          }
+        },
+        {
+          "id": "gz-miaojiangele-xiangqunzongdian",
+          "name": "向群饭店（龙津东路总店）",
+          "category": "传统粤菜 / 老字号饭店",
+          "addressText": "广东省广州市荔湾区龙津东路853-857号",
+          "start": 118.4,
+          "end": 134.5,
+          "posterSecond": 120.5,
+          "summary": "西关老牌粤菜街坊饭堂，招牌古法碌鹅酱香入味、白切葱油鸡皮爽肉嫩，猛火炒猪肠粉焦香滑软。",
+          "coordinates": [
+            113.248103,
+            23.12386
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "荔湾区龙津东路西关街区",
+            "basis": "video-address",
+            "branchMatch": "approximate",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【龙津东路】（OSM way 437987418，节点 4359997370）作为街区近似参照，距参考道路约 9.5 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 437987418,
+              "name": "龙津东路",
+              "url": "https://www.openstreetmap.org/way/437987418",
+              "nodeId": 4359997370,
+              "coordinates": [
+                113.248025,
+                23.1238135
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 9.5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gz-panini-7692782965358093290",
+      "author": "帕尼尼🥪（YAYA）",
+      "title": "广州天河5家街坊小店汇总清单！全部均价几十！特别是最后一家只有老广老土著才知道… #广州天河美食 #广州小破店 #广州一日游 #旅行测评vlong #广州早茶推荐",
+      "url": "https://www.douyin.com/video/7692782965358093290",
+      "shareURL": "https://v.douyin.com/Oj5q7rrBgSI/",
+      "publishedOn": "2026-10-04",
+      "durationSeconds": 121.33,
+      "sourceSHA256": "10e2a364a64f59463238ce27f59116291ce8b530e817b0d710ca8f080d81bc1e",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片实拍广州天河区5家平价街坊老店：顺心知味（佳兆业店）、好味牛杂屋、鸿记甜品、人人小食与六运阿姨咖喱串串，均含门头或点单页实拍。",
+      "segments": [
+        {
+          "id": "gz-panini-shunxinzhiwei",
+          "name": "顺心知味（佳兆业店）",
+          "category": "手工早茶 / 广式茶楼",
+          "addressText": "广东省广州市天河区体育西路191号佳兆业广场3层",
+          "start": 16.9,
+          "end": 54.7,
+          "posterSecond": 38.5,
+          "summary": "天河体育西街坊手工茶楼，整颗芋头现做黄埔特色酥皮芋泥，另有芥末三文鱼塔、烧鹅肠粉与爆浆绿茶流沙包，早茶时段性价比高。",
+          "coordinates": [
+            113.316476,
+            23.139408
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "天河区体育西路北段街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【体育西路辅路】（OSM way 439902328，节点 4375802540）作为街区近似参照，距参考道路约 14.2 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 439902328,
+              "name": "体育西路辅路",
+              "url": "https://www.openstreetmap.org/way/439902328",
+              "nodeId": 4375802540,
+              "coordinates": [
+                113.3163798,
+                23.1393161
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 14.2
+            }
+          }
+        },
+        {
+          "id": "gz-panini-haoweiniuzawu",
+          "name": "好味牛杂屋",
+          "category": "街坊牛杂 / 猪肠粉",
+          "addressText": "广东省广州市天河区员村二横路11号都市兰亭侧",
+          "start": 54.7,
+          "end": 73.8,
+          "posterSecond": 62.5,
+          "summary": "员村路边开了十余年的平价牛杂老店，10元一份浓稠挂汁牛腩猪肠粉与10元鲜甜牛三星汤分量十足。",
+          "coordinates": [
+            113.357916,
+            23.121026
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "天河区员村二横路街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【员村二横路】（OSM way 403857592，节点 4061622716）作为街区近似参照，距参考道路约 13.6 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 403857592,
+              "name": "员村二横路",
+              "url": "https://www.openstreetmap.org/way/403857592",
+              "nodeId": 4061622716,
+              "coordinates": [
+                113.3578016,
+                23.1209644
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 13.6
+            }
+          }
+        },
+        {
+          "id": "gz-panini-hongjitianpin",
+          "name": "鸿记甜品",
+          "category": "广式糖水 / 传统刨冰",
+          "addressText": "广东省广州市天河区员村二横路5号（员村新村牌坊旁）",
+          "start": 73.8,
+          "end": 85,
+          "posterSecond": 80.5,
+          "summary": "开在员村居民楼旁的老式糖水铺，19元招牌红豆刨冰堆成小山，铺满绵软红豆与香甜炼奶。",
+          "coordinates": [
+            113.35809,
+            23.120216
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "天河区员村二横路南段街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【员村二横路】（OSM way 403857592，节点 1184781747）作为街区近似参照，距参考道路约 5.6 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 403857592,
+              "name": "员村二横路",
+              "url": "https://www.openstreetmap.org/way/403857592",
+              "nodeId": 1184781747,
+              "coordinates": [
+                113.3580478,
+                23.1201836
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 5.6
+            }
+          }
+        },
+        {
+          "id": "gz-panini-renrenxiaoshi",
+          "name": "人人小食",
+          "category": "广式快餐 / 砂锅汤饭",
+          "addressText": "广东省广州市天河区东圃大马路西一巷（近东圃地铁站）",
+          "start": 85,
+          "end": 104.9,
+          "posterSecond": 91.5,
+          "summary": "充满年代感的居民楼下平价小食老店，23元一人食砂锅猪肚鸡冬瓜饭胡椒汤底鲜浓暖胃。",
+          "coordinates": [
+            113.397444,
+            23.122863
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "天河区东圃大马路街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【东圃大马路】（OSM way 480142983，节点 14274816225）作为街区近似参照，距参考道路约 10.6 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 480142983,
+              "name": "东圃大马路",
+              "url": "https://www.openstreetmap.org/way/480142983",
+              "nodeId": 14274816225,
+              "coordinates": [
+                113.3973837,
+                23.1227855
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 10.6
+            }
+          }
+        },
+        {
+          "id": "gz-panini-liuyunayi",
+          "name": "六运阿姨咖喱串串",
+          "category": "广式小吃 / 咖喱串串",
+          "addressText": "广东省广州市天河区天河南一路六运小区内（近体育西路站）",
+          "start": 104.9,
+          "end": 121,
+          "posterSecond": 112.5,
+          "summary": "六运小区人气自选炸物咖喱串串店，现炸串串淋满浓郁咖喱酱、蜂蜜芥末酱再撒木鱼花，风味丰富。",
+          "coordinates": [
+            113.318029,
+            23.133036
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "天河区六运小区街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【六运一街】（OSM way 583112055，节点 5575233477）作为街区近似参照，距参考道路约 9.5 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 583112055,
+              "name": "六运一街",
+              "url": "https://www.openstreetmap.org/way/583112055",
+              "nodeId": 5575233477,
+              "coordinates": [
+                113.3179509,
+                23.1329893
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 9.5
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gz-zhizhi-7711684160512335077",
+      "author": "汁汁冰激凌",
+      "title": "广州48小时吃了20顿…好吃到不讲武德！ #广州美食 #广东美食 #市井烟火气美食 #广州美食攻略",
+      "url": "https://www.douyin.com/video/7711684160512335077",
+      "shareURL": "https://v.douyin.com/dqnY_ARCT8k/",
+      "publishedOn": "2026-11-24",
+      "durationSeconds": 309.47,
+      "sourceSHA256": "dcb5e3fe5863a890ade1a138aa93d051815b2f84186437ef1c83df3c554df57d",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片实拍广州48小时市井觅食共17个探店片段，其中14家具有清晰门头招牌或员工工服店名并落图，3段未出现具体店招与街巷线索按规范留库待核。",
+      "segments": [
+        {
+          "id": "gz-zhizhi-cunliyecha",
+          "name": "广州城中村手工夜茶排档",
+          "category": "广式夜茶 / 市井点心",
+          "addressText": null,
+          "start": 14.7,
+          "end": 33.8,
+          "posterSecond": 26.5,
+          "summary": "市井烟火气夜茶档，15元18个现做干蒸烧卖（可蒸可炸）、手打大颗牛肉丸、酱香凤爪与排骨布拉肠。",
+          "coordinates": null,
+          "locationStatus": "pending-verification",
+          "routeEligible": false,
+          "addressNote": "原片仅口播“直奔村子里的夜茶”，未拍到具体村名或店招，按“没线索不造点”规范保留视频片段待核实。"
+        },
+        {
+          "id": "gz-zhizhi-lilinshidian",
+          "name": "荔林食店",
+          "category": "西关粉面 / 干捞河粉",
+          "addressText": "广东省广州市荔湾区西华路165号",
+          "start": 33.8,
+          "end": 43.2,
+          "posterSecond": 38.5,
+          "summary": "西华路始创于2005年的街坊粉面名店，招牌杂锦干捞河粉汇集软烂牛腩、爽弹鱼滑与鲜嫩猪肉，酱汁挂粉十分浓郁。",
+          "coordinates": [
+            113.243897,
+            23.133928
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "荔湾区西华路西段街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【西华路】（OSM way 439626692，节点 6551069559）作为街区近似参照，距参考道路约 14.2 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 439626692,
+              "name": "西华路",
+              "url": "https://www.openstreetmap.org/way/439626692",
+              "nodeId": 6551069559,
+              "coordinates": [
+                113.2438007,
+                23.1338359
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 14.2
+            }
+          }
+        },
+        {
+          "id": "gz-zhizhi-gelinduo",
+          "name": "哥林多三明治",
+          "category": "西关茶餐 / 现烤三明治",
+          "addressText": "广东省广州市荔湾区西华路165号之二（荔林食店旁）",
+          "start": 43.2,
+          "end": 50.3,
+          "posterSecond": 47.5,
+          "summary": "西华路人气排号小食店，现烘松脆薄吐司夹满香浓金枪鱼泥与嫩滑煎蛋，香而不腻。",
+          "coordinates": [
+            113.244591,
+            23.133558
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "荔湾区西华路西段街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【西华路】（OSM way 439626692，节点 12098257971）作为街区近似参照，距参考道路约 13.6 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 439626692,
+              "name": "西华路",
+              "url": "https://www.openstreetmap.org/way/439626692",
+              "nodeId": 12098257971,
+              "coordinates": [
+                113.2444768,
+                23.133496
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 13.6
+            }
+          }
+        },
+        {
+          "id": "gz-zhizhi-yingjiexiannai",
+          "name": "英姐鲜奶",
+          "category": "广式鲜奶 / 水牛奶饮品",
+          "addressText": "广东省广州市荔湾区西华路280号附近",
+          "start": 50.3,
+          "end": 56,
+          "posterSecond": 51.5,
+          "summary": "西华路街边手工鲜奶铺，冰镇瓶装水牛奶与西米薏米牛奶奶香醇厚、清爽解腻。",
+          "coordinates": [
+            113.246051,
+            23.132683
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "荔湾区西华路中段街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【西华路】（OSM way 439626692，节点 4360206752）作为街区近似参照，距参考道路约 5.5 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 439626692,
+              "name": "西华路",
+              "url": "https://www.openstreetmap.org/way/439626692",
+              "nodeId": 4360206752,
+              "coordinates": [
+                113.246009,
+                23.1326514
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 5.5
+            }
+          }
+        },
+        {
+          "id": "gz-zhizhi-fangjixiaoshi",
+          "name": "芳记小食店",
+          "category": "传统布拉肠 / 西关小吃",
+          "addressText": "广东省广州市荔湾区西华路280号",
+          "start": 56,
+          "end": 67.1,
+          "posterSecond": 64.5,
+          "summary": "西华路老字号传统布拉肠专门店，现拉劲道鸳鸯肠粉搭配酥脆油条（炸两）吸饱豉油甜香。",
+          "coordinates": [
+            113.2463,
+            23.132577
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "荔湾区西华路中段街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【西华路】（OSM way 439626692，节点 4360206751）作为街区近似参照，距参考道路约 10.5 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 439626692,
+              "name": "西华路",
+              "url": "https://www.openstreetmap.org/way/439626692",
+              "nodeId": 4360206751,
+              "coordinates": [
+                113.2462404,
+                23.1324996
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 10.5
+            }
+          }
+        },
+        {
+          "id": "gz-zhizhi-lanfangyuan",
+          "name": "兰芳园甜品（西华路店）",
+          "category": "广式糖水 / 榴莲甜品",
+          "addressText": "广东省广州市荔湾区西华路（近司马街口）",
+          "start": 67.1,
+          "end": 76.2,
+          "posterSecond": 71.5,
+          "summary": "主打首创榴莲糖水的西华路糖水铺，招牌芒果榴莲糖水榴莲果肉大块饱满、清甜不腻。",
+          "coordinates": [
+            113.246727,
+            23.132305
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "荔湾区西华路中段街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【西华路】（OSM way 439626692，节点 4360206750）作为街区近似参照，距参考道路约 9.5 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 439626692,
+              "name": "西华路",
+              "url": "https://www.openstreetmap.org/way/439626692",
+              "nodeId": 4360206750,
+              "coordinates": [
+                113.2466489,
+                23.1322585
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 9.5
+            }
+          }
+        },
+        {
+          "id": "gz-zhizhi-lingnansong",
+          "placeId": "gz-miaojiangele-lingnansong",
+          "name": "岭南颂·手工点心茶楼",
+          "category": "广式早茶 / 手工点心",
+          "addressText": "广东省广州市天河区林和东路121号3楼自编303房",
+          "start": 76.2,
+          "end": 123.8,
+          "posterSecond": 109.5,
+          "summary": "明档现包纯手工点心茶楼，咸蛋黄牛肉肠粉、脆皮红米肠、雪花和牛蛋挞、濑尿虾虾饺与蜂巢炸芋角出品俱佳。",
+          "coordinates": [
+            113.323138,
+            23.144149
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "天河区林和东路街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【林和东路】（OSM way 439976643，节点 4376836739）作为街区近似参照，距参考道路约 13.6 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 439976643,
+              "name": "林和东路",
+              "url": "https://www.openstreetmap.org/way/439976643",
+              "nodeId": 4376836739,
+              "coordinates": [
+                113.3230235,
+                23.1440871
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 13.6
+            }
+          }
+        },
+        {
+          "id": "gz-zhizhi-hutiantianpin",
+          "name": "糊天甜品",
+          "category": "菜市场糖水 / 手工糕点",
+          "addressText": "广东省广州市荔湾区西华路和安街菜市场旁",
+          "start": 123.8,
+          "end": 141.1,
+          "posterSecond": 131.5,
+          "summary": "藏在西华路菜市场旁的老广甜品铺，多口味手工蒸千层糕（椰汁、桂花、彩虹等）爽滑不粘牙，现炒窝蛋奶顺滑浓郁。",
+          "coordinates": [
+            113.2487,
+            23.131717
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "荔湾区西华路东段 / 和安街街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【西华路】（OSM way 439626692，节点 12158758865）作为街区近似参照，距参考道路约 14.1 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 439626692,
+              "name": "西华路",
+              "url": "https://www.openstreetmap.org/way/439626692",
+              "nodeId": 12158758865,
+              "coordinates": [
+                113.2486039,
+                23.1316255
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 14.1
+            }
+          }
+        },
+        {
+          "id": "gz-zhizhi-lingji",
+          "name": "凌记濑粉",
+          "category": "西关濑粉 / 传统捞面",
+          "addressText": "广东省广州市荔湾区泮塘路（仁威庙对面）",
+          "start": 141.1,
+          "end": 157.7,
+          "posterSecond": 146.5,
+          "summary": "荔枝湾泮塘老字号小食店，牛腩与乳猪手碱水捞粗面挂汁入味，虾米冬瓜濑粉配酥香猪油渣极具西关特色。",
+          "coordinates": [
+            113.231055,
+            23.125921
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "荔湾区泮塘路 / 荔枝湾街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【泮塘路】（OSM way 101375681，节点 4382109553）作为街区近似参照，距参考道路约 13.5 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 101375681,
+              "name": "泮塘路",
+              "url": "https://www.openstreetmap.org/way/101375681",
+              "nodeId": 4382109553,
+              "coordinates": [
+                113.2309408,
+                23.1258593
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 13.5
+            }
+          }
+        },
+        {
+          "id": "gz-zhizhi-changlaixiaoju",
+          "name": "常来小聚（中山二路店）",
+          "category": "传统粤菜 / 老火靓汤",
+          "addressText": "广东省广州市越秀区中山二路（二十六年粤菜老字号）",
+          "start": 157.7,
+          "end": 205.3,
+          "posterSecond": 181.5,
+          "summary": "二十六年广府家常粤菜名店，数十只砂锅慢煲赤小豆鲮鱼猪肘祛湿汤，配爆汁脆皮烧鸡、蜜汁叉烧与禾杆草柴火猪手。",
+          "coordinates": [
+            113.285626,
+            23.127589
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区中山二路街区",
+            "basis": "video-address",
+            "branchMatch": "approximate",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【中山二路】（OSM way 115262082，节点 3009766433）作为街区近似参照，距参考道路约 5.6 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 115262082,
+              "name": "中山二路",
+              "url": "https://www.openstreetmap.org/way/115262082",
+              "nodeId": 3009766433,
+              "coordinates": [
+                113.2855843,
+                23.1275567
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 5.6
+            }
+          }
+        },
+        {
+          "id": "gz-zhizhi-rongyifaniuza",
+          "name": "容意发牛杂店",
+          "category": "老城牛杂 / 药膳羊杂汤",
+          "addressText": "广东省广州市越秀区诗书路56号",
+          "start": 205.3,
+          "end": 221.6,
+          "posterSecond": 218.5,
+          "summary": "越秀诗书路开了二十余年的街坊牛杂老铺，大块牛肠牛肚牛膀炖得软烂入味，药材羊杂汤鲜醇无膻且可续汤。",
+          "coordinates": [
+            113.249324,
+            23.122321
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区诗书路街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【诗书路】（OSM way 395681247，节点 1036824565）作为街区近似参照，距参考道路约 10.5 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 395681247,
+              "name": "诗书路",
+              "url": "https://www.openstreetmap.org/way/395681247",
+              "nodeId": 1036824565,
+              "coordinates": [
+                113.2492641,
+                23.1222444
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 10.5
+            }
+          }
+        },
+        {
+          "id": "gz-zhizhi-xiangjiechaobing",
+          "name": "香姐鲜果炒冰",
+          "category": "鲜果炒冰 / 街头冷饮",
+          "addressText": "广东省广州市海珠区细岗路6号102铺（近晓港站C口）",
+          "start": 221.6,
+          "end": 235.8,
+          "posterSecond": 232.5,
+          "summary": "海珠晓港人气鲜果炒冰档，用现榨新鲜山竹汁炒成绵密冰底，铺满大块新鲜芒果与果仁碎，果香浓郁。",
+          "coordinates": [
+            113.275285,
+            23.093139
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "海珠区晓港 / 细岗路街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【细岗路】（OSM way 191317324，节点 8549122697）作为街区近似参照，距参考道路约 9.5 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 191317324,
+              "name": "细岗路",
+              "url": "https://www.openstreetmap.org/way/191317324",
+              "nodeId": 8549122697,
+              "coordinates": [
+                113.2752072,
+                23.0930923
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 9.5
+            }
+          }
+        },
+        {
+          "id": "gz-zhizhi-hailuyuyusheng",
+          "name": "广式现捞海鲈鱼鱼生煲仔饭馆",
+          "category": "顺德鱼生 / 煲仔饭",
+          "addressText": null,
+          "start": 235.8,
+          "end": 257.9,
+          "posterSecond": 245.5,
+          "summary": "现捞现杀薄切海鲈鱼鱼生拌三文鱼丝、洋葱蒜片秘制酱汁清爽弹牙，配碧绿姜蓉香葱煲仔饭香气四溢。",
+          "coordinates": null,
+          "locationStatus": "pending-verification",
+          "routeEligible": false,
+          "addressNote": "原片仅拍摄鱼生制作与桌面菜品，未出现餐厅店招或街道门牌，按规范保留片段于视频库不造点。"
+        },
+        {
+          "id": "gz-zhizhi-cuipishaoe",
+          "name": "广式现斩脆皮烧鹅专门店",
+          "category": "广式烧腊 / 脆皮烧鹅",
+          "addressText": null,
+          "start": 257.9,
+          "end": 271.4,
+          "posterSecond": 266.5,
+          "summary": "明档新出炉脆皮烧鹅下庄，鹅皮酥脆如薯片、肉厚汁丰，蘸酸梅酱风味绝佳。",
+          "coordinates": null,
+          "locationStatus": "pending-verification",
+          "routeEligible": false,
+          "addressNote": "原片仅展示砧板斩烧鹅特写，未展示烧腊铺名称与地址线索，按规范保留片段于视频库不造点。"
+        },
+        {
+          "id": "gz-zhizhi-zongxiangyuan",
+          "name": "粽香园",
+          "category": "传统裹蒸粽 / 腊味糯米饭",
+          "addressText": "广东省广州市越秀区大德路298号",
+          "start": 271.4,
+          "end": 282,
+          "posterSecond": 278.5,
+          "summary": "大德路街坊糯米饭与手工粽老铺，几块钱一碗油润腊肉腊肠花生糯米饭还附送绿豆海带汤。",
+          "coordinates": [
+            113.256792,
+            23.120888
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区大德路街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【大德路】（OSM way 759834706，节点 4359117778）作为街区近似参照，距参考道路约 14.2 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 759834706,
+              "name": "大德路",
+              "url": "https://www.openstreetmap.org/way/759834706",
+              "nodeId": 4359117778,
+              "coordinates": [
+                113.2566957,
+                23.120796
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 14.2
+            }
+          }
+        },
+        {
+          "id": "gz-zhizhi-feijigezaibing",
+          "name": "飞记鸡蛋仔·格仔饼",
+          "category": "广式街头小食 / 格仔饼",
+          "addressText": "广东省广州市海珠区晓港中马路12号",
+          "start": 282,
+          "end": 298,
+          "posterSecond": 290.5,
+          "summary": "晓港居民楼下现烤古早味格仔饼，软糯Q弹蛋香浓，刷黄油后抹花生酱、巧克力酱再浇炼乳香甜满足。",
+          "coordinates": [
+            113.279143,
+            23.093323
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "海珠区晓港中马路街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【晓港中马路】（OSM way 509576240，节点 4987882323）作为街区近似参照，距参考道路约 13.5 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 509576240,
+              "name": "晓港中马路",
+              "url": "https://www.openstreetmap.org/way/509576240",
+              "nodeId": 4987882323,
+              "coordinates": [
+                113.2790293,
+                23.0932607
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 13.5
+            }
+          }
+        },
+        {
+          "id": "gz-zhizhi-anledunpin",
+          "name": "安乐炖品",
+          "category": "广式原盅炖汤 / 老字号炖品",
+          "addressText": "广东省广州市海珠区同福东路582号",
+          "start": 298,
+          "end": 309.1,
+          "posterSecond": 305.5,
+          "summary": "同福东路老牌广式蒸笼原盅炖品铺，丝竹鸡配椰奶炖汤清润鲜甜，另有特色鲜果炖肉饼汤。",
+          "coordinates": [
+            113.263659,
+            23.10902
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "海珠区同福东路街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【同福东路】（OSM way 439704753，节点 1935190127）作为街区近似参照，距参考道路约 5.6 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 439704753,
+              "name": "同福东路",
+              "url": "https://www.openstreetmap.org/way/439704753",
+              "nodeId": 1935190127,
+              "coordinates": [
+                113.2636169,
+                23.1089885
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 5.6
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "gz-kuailexiaoyali-7481591797471382842",
+      "author": "快乐小鸭梨",
+      "title": "在广州炫美食必吃的一条街！！直接mark #本地人爱吃的店 #广州北京路步行街 #广州美食 #北京路美食 #广州美食攻略",
+      "url": "https://www.douyin.com/video/7481591797471382842",
+      "shareURL": "https://v.douyin.com/P0SLZzdlymY/",
+      "publishedOn": "2025-03-14",
+      "durationSeconds": 107.57,
+      "sourceSHA256": "752060c69e094705cbec97a0ef28a665d4dfb507fe534ccb06c7da7517a8924b",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片实拍广州北京路商圈周边7家小吃甜品店：阿婆牛杂、达杨原味炖品、蟹叁寳、五代同糖、步步高昇钵仔糕、肥肥油炸与龜金正龟苓膏，全部包含门头招牌实拍。",
+      "segments": [
+        {
+          "id": "gz-kuailexiaoyali-aponiuza",
+          "name": "阿婆牛杂（北京路南胜东里店）",
+          "category": "广式牛杂 / 街头小吃",
+          "addressText": "广东省广州市越秀区北京路南胜东里（仰忠汇北门对面巷口）",
+          "start": 13.6,
+          "end": 27.7,
+          "posterSecond": 20.5,
+          "summary": "北京路巷口浓汤牛杂铺，琥珀色萝卜吸饱浓郁卤汁，牛肠与牛脆骨软糯入味。",
+          "coordinates": [
+            113.264554,
+            23.121301
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区北京路步行街南段街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【北京路】（OSM way 437762286，节点 1936377351）作为街区近似参照，距参考道路约 10.5 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 437762286,
+              "name": "北京路",
+              "url": "https://www.openstreetmap.org/way/437762286",
+              "nodeId": 1936377351,
+              "coordinates": [
+                113.2644943,
+                23.121224
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 10.5
+            }
+          },
+          "footageNote": "2025年视频 · 营业情况待确认"
+        },
+        {
+          "id": "gz-kuailexiaoyali-dayangdunpin",
+          "name": "达杨原味炖品",
+          "category": "广式炖汤 / 百年老字号",
+          "addressText": "广东省广州市越秀区文明路160号-1铺",
+          "start": 27.7,
+          "end": 38.6,
+          "posterSecond": 33.5,
+          "summary": "文明路常年排队的广式原只椰子炖汤老字号，原只椰子炖竹丝鸡汤融合清甜椰香与药材鲜味。",
+          "coordinates": [
+            113.270135,
+            23.125334
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区文明路糖水炖品街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【文明路】（OSM way 437765074，节点 4437408205）作为街区近似参照，距参考道路约 9.5 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 437765074,
+              "name": "文明路",
+              "url": "https://www.openstreetmap.org/way/437765074",
+              "nodeId": 4437408205,
+              "coordinates": [
+                113.2700569,
+                23.1252874
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 9.5
+            }
+          },
+          "footageNote": "2025年视频 · 营业情况待确认"
+        },
+        {
+          "id": "gz-kuailexiaoyali-xiesanbao",
+          "name": "蟹叁寳·蟹家宴（北京路店）",
+          "category": "蟹黄料理 / 特色面食",
+          "addressText": "广东省广州市越秀区教育路26号铺（近公园前地铁站）",
+          "start": 38.6,
+          "end": 60.3,
+          "posterSecond": 45.5,
+          "summary": "教育路人气蟹料理专门店，金黄浓稠蟹黄蟹肉浇满拌面再淋蟹醋，搭配大只花雕熟醉虾与爆汁蟹粉小笼包。",
+          "coordinates": [
+            113.260769,
+            23.125048
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区教育路 / 北京路西侧街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【教育路】（OSM way 440172208，节点 7594671737）作为街区近似参照，距参考道路约 14.2 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 440172208,
+              "name": "教育路",
+              "url": "https://www.openstreetmap.org/way/440172208",
+              "nodeId": 7594671737,
+              "coordinates": [
+                113.2606728,
+                23.1249562
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 14.2
+            }
+          },
+          "footageNote": "2025年视频 · 营业情况待确认"
+        },
+        {
+          "id": "gz-kuailexiaoyali-wudaitongtang",
+          "name": "五代同糖（北京路店）",
+          "category": "港式甜品 / 抹茶刨冰",
+          "addressText": "广东省广州市越秀区惠福东路590号铺（大佛寺对面）",
+          "start": 60.3,
+          "end": 73.2,
+          "posterSecond": 64.5,
+          "summary": "惠福东路大佛寺旁甜品店，招牌巨型抹茶红豆小丸子刨冰绵密无冰渣，配顺滑拉丝抹茶麻薯。",
+          "coordinates": [
+            113.263334,
+            23.124131
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区惠福东路美食花街街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【惠福东路】（OSM way 288492199，节点 1599473304）作为街区近似参照，距参考道路约 13.6 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 288492199,
+              "name": "惠福东路",
+              "url": "https://www.openstreetmap.org/way/288492199",
+              "nodeId": 1599473304,
+              "coordinates": [
+                113.2632196,
+                23.1240687
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 13.6
+            }
+          },
+          "footageNote": "2025年视频 · 营业情况待确认"
+        },
+        {
+          "id": "gz-kuailexiaoyali-bubugaosheng",
+          "name": "步步高昇钵仔糕",
+          "category": "传统糕点 / 手工钵仔糕",
+          "addressText": "广东省广州市越秀区大南路仙湖街44号地铺",
+          "start": 73.2,
+          "end": 87.8,
+          "posterSecond": 80.5,
+          "summary": "藏在北京路旁小巷里的街坊手工钵仔糕店，米浆味浓郁软糯，招牌姜汁芝士、斑斓叶绿豆与白糖红豆钵仔糕深受欢迎。",
+          "coordinates": [
+            113.261617,
+            23.122715
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区大南路 / 仙湖街街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【大南路】（OSM way 440753789，节点 9891863543）作为街区近似参照，距参考道路约 5.6 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 440753789,
+              "name": "大南路",
+              "url": "https://www.openstreetmap.org/way/440753789",
+              "nodeId": 9891863543,
+              "coordinates": [
+                113.2615747,
+                23.122683
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 5.6
+            }
+          },
+          "footageNote": "2025年视频 · 营业情况待确认"
+        },
+        {
+          "id": "gz-kuailexiaoyali-feifeiyouzha",
+          "name": "肥肥油炸",
+          "category": "潮汕炸串 / 街头小吃",
+          "addressText": "广东省广州市越秀区泰康路解悟里5号之1号铺",
+          "start": 87.8,
+          "end": 96.9,
+          "posterSecond": 91.5,
+          "summary": "北京路周边潮汕风味炸物小店，现炸粿条、无米粿、金针菇与脆藕片外皮酥脆，撒辣椒粉香口过瘾。",
+          "coordinates": [
+            113.262026,
+            23.119463
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区泰康路 / 北京路南端街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【泰康路】（OSM way 255645802，节点 4391395859）作为街区近似参照，距参考道路约 10.6 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 255645802,
+              "name": "泰康路",
+              "url": "https://www.openstreetmap.org/way/255645802",
+              "nodeId": 4391395859,
+              "coordinates": [
+                113.261966,
+                23.1193858
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 10.6
+            }
+          },
+          "footageNote": "2025年视频 · 营业情况待确认"
+        },
+        {
+          "id": "gz-kuailexiaoyali-guijinzheng",
+          "name": "龜金正·鲜制龟苓膏专门店（朝天路店）",
+          "category": "广式凉茶甜品 / 古法龟苓膏",
+          "addressText": "广东省广州市越秀区朝天路6号",
+          "start": 96.9,
+          "end": 107.2,
+          "posterSecond": 104.5,
+          "summary": "开在老城居民区的古法龟苓膏专门店，草本药香浓郁略带颗粒感，淋上红糖浆与椰奶顺滑回甘。",
+          "coordinates": [
+            113.255181,
+            23.125078
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "越秀区朝天路老城街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "按原片门头/字幕与公开地址线索，采用开放地图道路【朝天路】（OSM way 361998238，节点 1036824650）作为街区近似参照，距参考道路约 9.6 米，出发前请核对具体分店与营业时间。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 361998238,
+              "name": "朝天路",
+              "url": "https://www.openstreetmap.org/way/361998238",
+              "nodeId": 1036824650,
+              "coordinates": [
+                113.2551025,
+                23.1250314
+              ],
+              "sourceDate": "2026-11-24",
+              "method": "original-way-node",
+              "offsetMetres": 9.6
+            }
+          },
+          "footageNote": "2025年视频 · 营业情况待确认"
+        }
+      ]
+    }
+  ]
+}
