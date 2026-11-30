@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "city": "guangzhou",
+  "bounds": [
+    113.22,
+    23.055,
+    113.43,
+    23.175
+  ],
+  "source": {
+    "date": "2026-11-24",
+    "sha256": "15b7008111f4c16aaf300f366ae25cfeee17b430a3c270ea931295ce406be23b",
+    "url": "https://download.geofabrik.de/asia/china/guangdong.html",
+    "fileName": "guangzhou-osm.pbf",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0"
+  },
+  "networkSHA256": "6c76f9a4aac239c6f4429e8b9d6f1b6dd51d37548274c974a6d88bc71ffa7cb5",
+  "bytes": 11217190,
+  "nodes": 159807,
+  "ways": 34170,
+  "footRestrictionWays": 0,
+  "topology": "Only consecutive original OSM node IDs connect; missing nodes break ways. No links are invented at geometric crossings.",
+  "profile": "Approximate walking reference: no motorways or known foot/access restrictions; source bridges and tunnels may connect only at their original nodes."
+}

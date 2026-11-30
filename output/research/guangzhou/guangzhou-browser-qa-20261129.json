@@ -1,0 +1,261 @@
+{
+  "city": "guangzhou",
+  "verifiedAt": "2026-11-29T15:09:12.282Z",
+  "previewUrl": "http://127.0.0.1:8796",
+  "total": 15,
+  "passed": 15,
+  "checks": [
+    {
+      "name": "1. Guangzhou 3D map ready, amapCityCode=440100, renders all 60 unique on-map food stops",
+      "passed": true,
+      "details": {
+        "title": "食途 · 广州地图",
+        "cityName": "广州",
+        "amapCityCode": "440100",
+        "cardCount": 60,
+        "collapsedCount": 60,
+        "cityOptions": [
+          "重庆",
+          "长沙",
+          "柳州",
+          "南京",
+          "潮汕",
+          "武汉",
+          "郑州",
+          "哈尔滨",
+          "成都",
+          "杭州",
+          "泉州",
+          "扬州",
+          "广州",
+          "🌶️ 重庆 · 中心城区",
+          "🍜 柳州 · 城中半岛"
+        ]
+      }
+    },
+    {
+      "name": "2. Desktop 1440x960 multi-creator co-point (岭南颂) popover in viewport, ratio >= 2/3, shows 2 creators",
+      "passed": true,
+      "details": {
+        "openedLingnan": "岭南颂·手工点心茶楼",
+        "inViewport": true,
+        "devicePixelRatio": 1.0000000298023224,
+        "viewport": [
+          1440,
+          960
+        ],
+        "popover": [
+          827,
+          211,
+          310,
+          411
+        ],
+        "media": [
+          297,
+          286
+        ],
+        "ratio": 0.6667,
+        "rawRatio": 0.6666823640216624,
+        "rectRatio": 0.6657,
+        "creatorTabs": [
+          "喵酱饿了",
+          "汁汁冰激凌"
+        ]
+      }
+    },
+    {
+      "name": "3. Creator 1 (喵酱饿了) video playback advances across two samples (dt >= 0.3s && !paused)",
+      "passed": true,
+      "details": {
+        "t1": {
+          "t": 0.243131,
+          "paused": false
+        },
+        "t2": {
+          "t": 1.261884,
+          "paused": false
+        },
+        "dt": 1.019
+      }
+    },
+    {
+      "name": "4. Switching multi-creator tab strictly pauses old <video> and removes src (&& assertion)",
+      "passed": true,
+      "details": {
+        "strictStopped": true,
+        "paused": true,
+        "src": null
+      }
+    },
+    {
+      "name": "5. Creator 2 (汁汁冰激凌) video playback advances across two samples (dt >= 0.3s && !paused)",
+      "passed": true,
+      "details": {
+        "tc1": {
+          "t": 0.32291,
+          "paused": false
+        },
+        "tc2": {
+          "t": 1.332627,
+          "paused": false
+        },
+        "dt": 1.01
+      }
+    },
+    {
+      "name": "6. Switching stores strictly pauses previous <video> and removes src (&& assertion)",
+      "passed": true,
+      "details": {
+        "switchedTo": "达杨原味炖品",
+        "strictStopped": true,
+        "paused": true,
+        "src": null
+      }
+    },
+    {
+      "name": "7. Escape closes popover and strictly pauses old <video> & removes src (&& assertion)",
+      "passed": true,
+      "details": {
+        "hidden": true,
+        "strictStopped": true
+      }
+    },
+    {
+      "name": "8. 3-stop cross-river trip switches from straight-line to genuine OSM road distance",
+      "passed": true,
+      "details": {
+        "direct": "我的想去 5 站想去 直线约 16.5 公里 直线 沿路 1 广式早茶 / 手工点心 2 广式炖汤 / 百年老字号 3 传统粤菜 / 街坊小炒 4 广式生滚粥 / 传统肠粉 5 手工早茶 / 广式茶楼 一起看 ↗ 安排顺序",
+        "road": "我的想去 5 站想去 沿路约 19.6 公里 直线 沿路 1 广式早茶 / 手工点心 2 广式炖汤 / 百年老字号 3 传统粤菜 / 街坊小炒 4 广式生滚粥 / 传统肠粉 5 手工早茶 / 广式茶楼 一起看 ↗ 安排顺序"
+      }
+    },
+    {
+      "name": "9. Cross-city isolation across Chongqing (81), Chengdu (71), Quanzhou (66), Yangzhou (46) with 0 leaked wants",
+      "passed": true,
+      "details": {
+        "chongqing": {
+          "city": "重庆",
+          "cards": 81,
+          "wants": "0",
+          "expected": 81
+        },
+        "chengdu": {
+          "city": "成都",
+          "cards": 71,
+          "wants": "0",
+          "expected": 71
+        },
+        "quanzhou": {
+          "city": "泉州",
+          "cards": 66,
+          "wants": "0",
+          "expected": 66
+        },
+        "yangzhou": {
+          "city": "扬州",
+          "cards": 46,
+          "wants": "0",
+          "expected": 46
+        }
+      }
+    },
+    {
+      "name": "10. Guangzhou road search finds genuine OSM street \"西华路\"",
+      "passed": true,
+      "details": {
+        "sampleHits": [
+          "西华路广州 · 命名道路 · 含桥梁路段"
+        ]
+      }
+    },
+    {
+      "name": "11. videos-guangzhou.html & places-guangzhou.html render all 7 creators and preserve unlocated clips",
+      "passed": true,
+      "details": {
+        "hasAll7Creators": true,
+        "hasUnlocatedClipInVideosPage": true
+      }
+    },
+    {
+      "name": "12. Viewport 390x844 popover in viewport & media ratio >= 2/3",
+      "passed": true,
+      "details": {
+        "inViewport": true,
+        "devicePixelRatio": 2.0000000596046448,
+        "viewport": [
+          390,
+          844
+        ],
+        "popover": [
+          12,
+          76,
+          260,
+          302
+        ],
+        "media": [
+          247,
+          212
+        ],
+        "ratio": 0.6669,
+        "rawRatio": 0.666887417218543,
+        "rectRatio": 0.6653
+      }
+    },
+    {
+      "name": "13. Viewport 320x680 popover in viewport & media ratio >= 2/3",
+      "passed": true,
+      "details": {
+        "inViewport": true,
+        "devicePixelRatio": 2.0000000596046448,
+        "viewport": [
+          320,
+          680
+        ],
+        "popover": [
+          12,
+          76,
+          260,
+          302
+        ],
+        "media": [
+          247,
+          212
+        ],
+        "ratio": 0.6669,
+        "rawRatio": 0.666887417218543,
+        "rectRatio": 0.6653
+      }
+    },
+    {
+      "name": "14. Viewport 736x414 popover in viewport & media ratio >= 2/3",
+      "passed": true,
+      "details": {
+        "inViewport": true,
+        "devicePixelRatio": 2.0000000596046448,
+        "viewport": [
+          736,
+          414
+        ],
+        "popover": [
+          256,
+          96,
+          310,
+          306
+        ],
+        "media": [
+          297,
+          213
+        ],
+        "ratio": 0.6669,
+        "rawRatio": 0.666888045540797,
+        "rectRatio": 0.6665
+      }
+    },
+    {
+      "name": "15. Standalone preview-guangzhou.html renders all 60 offline cards",
+      "passed": true,
+      "details": {
+        "cardCount": 60
+      }
+    }
+  ]
+}

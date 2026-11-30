@@ -1,3 +1,21 @@
+## 2026-11-29 广州（guangzhou）第一批闭环交付与公开 Release 发布（7 作品、7 作者、64 片段、60 在图点，待 PR 合入主线）
+
+在工作分支 `codex/city-guangzhou-prep`（已无冲突同步至最新 12 城 `origin/main` `f0513b0`，含扬州 PR #17）下，按 `PR-CHECKLIST.md` 两阶段策略与 10 条红线完成广州第一批全链路交付，并向 `mzsjlx/shitu` 提交正式 PR：
+
+1. **真实道路与跨珠江主连通 OSM 路网**：
+   - 基于 Geofabrik 广东 OSM PBF 源生成 `map-base/data/cities/guangzhou/food-road-network.json`（`11,217,190` 字节，严格 LF，SHA256 `6c76f9a4aac239c6f4429e8b9d6f1b6dd51d37548274c974a6d88bc71ffa7cb5`；`159,807` 节点 / `34,170` 道路），并在 `.gitattributes` 显式锁定 LF；
+   - 提取 Protomaps `20261123.pmtiles` 广州核心四区（荔湾、越秀、海珠、天河）3D 底图（`8,118,104` 字节，260/260 z15 瓦片）与 89 张 Terrarium DEM 地形瓦片；
+   - 61 段在图记录全部绑定主连通分量真实整型 OSM `way`/`nodeId`（`nodeId !== wayId`、`way.nodes.includes(nodeId)`，最大锚点距 `14.2m`），60 个在图点位跨珠江双向 A* 路由 **`1,770/1,770` 对 100% 全通**、0 孤立断路。
+2. **第一批内容与诚实定位口径**：
+   - 全部 7 个来源均来自用户提供的抖音分享链接（7 位独立作者：大兵饿了、西蛮几ozz、妮妮吃饭记、喵酱饿了、帕尼尼🥪（YAYA）、汁汁冰激凌、快乐小鸭梨），其中 `快乐小鸭梨`（`2025-03-14`）全部 7 个分段均补齐 `2025年视频 · 营业情况待确认` `footageNote`；
+   - 精准切分 **64 段 H.264+AAC 单店片段**（64 张实拍封面入仓，全站封面库增至 **1,346 张**），去重为 **63 处地点**（**60 处在图点位** + **0 处范围外** + **3 段未露明确店名/门牌诚实标 `coordinates: null` 留视频库不造点**），包含 **1 处跨博主同店归并**（`岭南颂·手工点心茶楼`：`喵酱饿了` + `汁汁冰激凌`）。
+3. **公开 Release 附件全量核验与远端下载隔离导入**：
+   - 主仓公开 Release [media-2026-11-29-guangzhou](https://github.com/mzsjlx/shitu/releases/tag/media-2026-11-29-guangzhou)（ID `462385214`）分页核对 **14/14** 附件（7 ZIP + 7 `.zip.json`，7 个 ZIP 精确总计 **`1,646,416,852` 字节 ≈ `1.53 GiB`**，全部单包 `< 1 GiB`）全部 `state=uploaded`、0 `starter`，14/14 服务端 SHA256 digest 与本地及 `map-base/data/media-bundles.json`（全库现 15 套 Release / 487 条来源）0 偏差；
+   - 远端真实下载 2 个代表性 ZIP（`gz-panini-7692782965358093290` `79,107,677` 字节 / 5 段、`gz-miaojiangele-7674957630279914481` `86,120,798` 字节 / 8 段，共 13 段切片）校验本地 SHA256 与 FFprobe `h264+aac` 流属性，并在全新无 `.local` 隔离工作树实测 `media:import --city guangzhou` 首次新增文件（`newFiles: 11 / 17`）、重复导入幂等 `newFiles: 0`、错城 `--city chongqing` 拒绝与断包 SHA256 拦截（核验边界：代表全量 14/14 服务端 digest 核验 + 2 包远端真实下载导入，不冒充回拉全部 `1.53 GiB`）。完整核验清单见 [guangzhou-release-audit-20261129.json](output/research/guangzhou/guangzhou-release-audit-20261129.json)、[guangzhou-remote-import-qa-20261129.json](output/research/guangzhou/guangzhou-remote-import-qa-20261129.json) 与 [广州阶段 1 交接记录](output/research/guangzhou/guangzhou-city-handoff.md)。
+4. **13 城零污染构建与端到端强断言**：
+   - 保持 `activeCity: "chongqing"`、公共源码 `map-base/src/*` 与既往 12 城 `video-library-assets.json` 0 改动；
+   - `review-guangzhou-data.mjs` **10/10 PASS**、真实浏览器 E2E **15/15 PASS**（4 视口媒体占比 ≥ 2/3、`岭南颂·手工点心茶楼` 双采样实播推进、切博主/切店/`Escape` 旧 `<video>` 严格停音断言、跨珠江多站直线↔沿路切换、离线单页包与重庆/成都/泉州/扬州跨城零串台，见 [guangzhou-browser-qa-20261129.json](output/research/guangzhou/guangzhou-browser-qa-20261129.json)），并完成无 `.local` 媒体的 13 城干净新检出 `npm.cmd run build` 复测。
+
 ## 2026-11-29 扬州 PR #17 已通过独立复核并合入主线（12 城基线就绪）
 
 扬州 `1320720` 已通过接收端独立全项复核（0 阻塞、0 冲突一次通过），并以 `d66fa55`（[PR #17](https://github.com/mzsjlx/shitu/pull/17)）合入 `origin/main`。主线现包含 **12 城**：重庆、长沙、柳州（51 点版）、南京、潮汕、武汉、郑州、哈尔滨、成都、杭州、泉州、扬州。

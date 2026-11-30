@@ -1,0 +1,181 @@
+{
+  "city": "guangzhou",
+  "verifiedAt": "2026-11-29T15:17:44Z",
+  "scopeNote": "Full 14/14 Release assets verified via GitHub API SHA256 digest & byte size; remote download, FFprobe stream check, and isolated import tested on 2 representative bundles (13 clips).",
+  "cleanMedialessBuild": {
+    "passed": true,
+    "guangzhouLocalClips": 0,
+    "guangzhouPosters": 64,
+    "globalPosters": 1346,
+    "mutatedTrackedFiles": 0,
+    "roadNetworkBytes": 11217190,
+    "roadNetworkSHA256": "6c76f9a4aac239c6f4429e8b9d6f1b6dd51d37548274c974a6d88bc71ffa7cb5",
+    "roadNetworkCRLF": 0
+  },
+  "remoteDownloadedBundles": [
+    {
+      "sourceId": "gz-panini-7692782965358093290",
+      "name": "shitu-media-gz-panini-7692782965358093290-03d6634c69c4fcf7.zip",
+      "bytes": 79107677,
+      "sha256": "63695a492917e144ec10d2dcc9718ee17f078e07bc39fc77291dcf9af7eb6014",
+      "clips": 5
+    },
+    {
+      "sourceId": "gz-miaojiangele-7674957630279914481",
+      "name": "shitu-media-gz-miaojiangele-7674957630279914481-2274e2e4220e5808.zip",
+      "bytes": 86120798,
+      "sha256": "5b0c92dc515890987fbac4f257a800662586f58bcd57d6a167134649393b4c0b",
+      "clips": 8
+    }
+  ],
+  "firstIsolatedImport": [
+    {
+      "city": "guangzhou",
+      "sourceId": "gz-panini-7692782965358093290",
+      "clips": 5,
+      "newFiles": 11
+    },
+    {
+      "city": "guangzhou",
+      "sourceId": "gz-miaojiangele-7674957630279914481",
+      "clips": 8,
+      "newFiles": 17
+    }
+  ],
+  "repeatIdempotentImport": [
+    {
+      "city": "guangzhou",
+      "sourceId": "gz-panini-7692782965358093290",
+      "clips": 5,
+      "newFiles": 0
+    },
+    {
+      "city": "guangzhou",
+      "sourceId": "gz-miaojiangele-7674957630279914481",
+      "clips": 8,
+      "newFiles": 0
+    }
+  ],
+  "wrongCityRejected": true,
+  "corruptedArchiveRejected": true,
+  "ffprobeVerifiedClipsCount": 13,
+  "ffprobeClips": [
+    {
+      "segmentId": "gz-miaojiangele-701bistro",
+      "file": "gz-miaojiangele-701bistro-bb3619e0f3c288f8.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 21.8,
+      "expectedDuration": 21.8,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "gz-miaojiangele-daoxiang",
+      "file": "gz-miaojiangele-daoxiang-7ecb9c76f92c76ae.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 25.4,
+      "expectedDuration": 25.4,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "gz-miaojiangele-feiyiniuza",
+      "file": "gz-miaojiangele-feiyiniuza-19e7c4660703e338.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 9.5,
+      "expectedDuration": 9.5,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "gz-miaojiangele-huishijia",
+      "file": "gz-miaojiangele-huishijia-4776f53d5b8be774.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 7.7,
+      "expectedDuration": 7.7,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "gz-miaojiangele-lingnansong",
+      "file": "gz-miaojiangele-lingnansong-6f875ea1a0bfec3e.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 20.1,
+      "expectedDuration": 20.1,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "gz-miaojiangele-meiguitianpin",
+      "file": "gz-miaojiangele-meiguitianpin-6584cec7a89ea1b2.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 10.0,
+      "expectedDuration": 10.0,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "gz-miaojiangele-xiangqunzongdian",
+      "file": "gz-miaojiangele-xiangqunzongdian-678ebc0f8a785545.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 16.1,
+      "expectedDuration": 16.1,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "gz-miaojiangele-xiongjijizhou",
+      "file": "gz-miaojiangele-xiongjijizhou-48fe573ba06fb3f5.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 10.5,
+      "expectedDuration": 10.5,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "gz-panini-haoweiniuzawu",
+      "file": "gz-panini-haoweiniuzawu-05ffcc8c5802f0cc.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 19.1,
+      "expectedDuration": 19.1,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "gz-panini-hongjitianpin",
+      "file": "gz-panini-hongjitianpin-59e79bba27a3ca26.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 11.2,
+      "expectedDuration": 11.2,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "gz-panini-liuyunayi",
+      "file": "gz-panini-liuyunayi-efe93cb8528f642e.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 16.1,
+      "expectedDuration": 16.1,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "gz-panini-renrenxiaoshi",
+      "file": "gz-panini-renrenxiaoshi-3da036f57cca467d.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 19.9,
+      "expectedDuration": 19.9,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "gz-panini-shunxinzhiwei",
+      "file": "gz-panini-shunxinzhiwei-d1c1615b55da6c85.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 37.8,
+      "expectedDuration": 37.8,
+      "diffSeconds": 0.0
+    }
+  ]
+}
