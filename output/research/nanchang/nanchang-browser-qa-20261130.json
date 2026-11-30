@@ -1,6 +1,6 @@
 {
   "city": "nanchang",
-  "verifiedAt": "2026-11-30 14:21:32",
+  "verifiedAt": "2026-11-30 18:24:42",
   "previewUrl": "http://127.0.0.1:8798",
   "total": 19,
   "passed": 19,
@@ -14,10 +14,10 @@
       }
     },
     {
-      "name": "2. Nanchang renders 45 on-map food cards",
+      "name": "2. Nanchang renders 51 on-map food cards",
       "passed": true,
       "details": {
-        "cardCount": 45
+        "cardCount": 51
       }
     },
     {
@@ -63,14 +63,14 @@
       "passed": true,
       "details": {
         "t1": {
-          "t": 0,
+          "t": 0.006549,
           "paused": false
         },
         "t2": {
-          "t": 0.623685,
+          "t": 0.681689,
           "paused": false
         },
-        "dt": 0.623685
+        "dt": 0.67514
       }
     },
     {
@@ -81,9 +81,9 @@
           "paused": true,
           "src": null
         },
-        "dt2": 0.803523,
+        "dt2": 0.8038580000000001,
         "s2": {
-          "t": 1.139718,
+          "t": 1.114616,
           "paused": false
         }
       }
@@ -104,14 +104,15 @@
         "authors": [
           "番茄酱酱.",
           "小魔鱼",
-          "日食记"
+          "日食记",
+          "嘴馋小迟"
         ],
-        "dt1": 0.803216,
+        "dt1": 0.8034680000000001,
         "old1": {
           "paused": true,
           "src": null
         },
-        "dt2": 0.791645,
+        "dt2": 0.803443,
         "old2": {
           "paused": true,
           "src": null
@@ -147,7 +148,7 @@
       "passed": true
     },
     {
-      "name": "10. Video library displays all 15 creator tabs (77 clips total) and filters out-of-bounds 熊庆彬",
+      "name": "10. Video library displays all 20 creator tabs (96 clips total) and filters out-of-bounds 熊庆彬",
       "passed": true,
       "details": {
         "tabCounts": {
@@ -165,7 +166,12 @@
           "11:老王在中国1": 1,
           "12:特别乌啦啦1": 1,
           "13:芋泥脑袋不装了1": 1,
-          "14:达哥在上海1": 1
+          "14:达哥在上海1": 1,
+          "15:嘴馋小迟9": 9,
+          "16:寻味中国1": 1,
+          "17:TC在中国7": 7,
+          "18:密子君1": 1,
+          "19:朱孝天1": 1
         },
         "filtered": [
           "熊庆彬小锅小灶（莲塘力高总店）"
@@ -190,7 +196,7 @@
         },
         "nanchang": {
           "name": "南昌",
-          "cards": 45
+          "cards": 51
         }
       }
     },
@@ -265,18 +271,18 @@
       }
     },
     {
-      "name": "16. Standalone preview-nanchang.html renders 45 food cards",
+      "name": "16. Standalone preview-nanchang.html renders 51 food cards",
       "passed": true,
       "details": {
-        "offCards": 45
+        "offCards": 51
       }
     },
     {
-      "name": "17. videos-nanchang.html (77 clip cards), places-nanchang.html (60 place cards) and detail page render cleanly",
+      "name": "17. videos-nanchang.html (96 clip cards), places-nanchang.html (69 place cards) and detail page render cleanly",
       "passed": true,
       "details": {
-        "vidCards": 77,
-        "placeCards": 60,
+        "vidCards": 96,
+        "placeCards": 69,
         "hasVideo": true
       }
     },

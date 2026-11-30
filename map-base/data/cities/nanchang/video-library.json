@@ -4,7 +4,7 @@
   "updatedAt": "2026-11-30",
   "rights": {
     "status": "user-confirmed",
-    "note": "一期4条（2026-11-27）、二期4条（2026-11-28）、三期新增3条（2026-11-29）与四期4条（2026-11-30）共15条南昌探店视频均由用户提供抖音分享链接，仅整理所给作品，保留原作者、原页及发布日期，原片与切分MP4留.local，封面及公开索引随库提交。"
+    "note": "一期4条（2026-11-27）、二期4条（2026-11-28）、三期新增3条（2026-11-29）、四期4条及五期5条（2026-11-30）共20条南昌探店视频均由用户提供抖音分享链接，仅整理所给作品，保留原作者、原页及发布日期，原片与切分MP4留.local，封面及公开索引随库提交。"
   },
   "sources": [
     {
@@ -2565,6 +2565,674 @@
             }
           },
           "footageNote": "原片发布于 2025-10-13，为 2025 年秋季探访石头街秦胖子肉陀良心店影像。"
+        }
+      ]
+    },
+    {
+      "id": "nc-zuichanxiaochi-7656848782604176675",
+      "author": "嘴馋小迟",
+      "title": "用100元在南昌过早，你们猜猜能吃到多少种美食 #南昌美食 #大士院 #南昌 #过早 #美食趣胃计划",
+      "url": "https://www.douyin.com/video/7656848782604176675",
+      "shareURL": "https://v.douyin.com/t1EyqgsGjAk/",
+      "publishedOn": "2026-06-30",
+      "durationSeconds": 564.5,
+      "sourceSHA256": "2af4db99bc88547f56b123f373794b9bc0e360cc4f290b711d632c17a8fb0926",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片20s牌坊实拍“大士院美食街”，逐摊打卡小罗子汤店、梅梅小吃店、无矾鸡蛋油条、老南昌白糖糕、江鹰包行、老爷爷热罩子（18年冰糖糕），另含3段无固定招牌摊点诚实标为未定位。",
+      "segments": [
+        {
+          "id": "nc-zuichanxiaochi-xiaoluozi",
+          "placeId": "nc-fanqiejiangjiang-xiaoluozi",
+          "name": "小罗子汤店（大士院总店）",
+          "category": "拌粉 / 瓦罐汤",
+          "addressText": "江西省南昌市东湖区叠山路大士院菜场南区",
+          "start": 26,
+          "end": 115,
+          "posterSecond": 58,
+          "summary": "清晨6点首站打卡大士院小罗子汤店，3.5元拌粉配5元巨大皮蛋肉饼汤，性价比极高。",
+          "coordinates": [
+            115.8805,
+            28.6879
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "大士院南区 / 叠山路北侧",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片12s工服与64s瓷碗均实拍“小罗子汤店”，与首期番茄酱酱同店合并。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 170998926,
+              "name": "大士院街",
+              "url": "https://www.openstreetmap.org/way/170998926",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 13036773164
+            }
+          }
+        },
+        {
+          "id": "nc-zuichanxiaochi-hongtangnuomigao",
+          "name": "大士院早市红糖糯米糕摊",
+          "category": "街头小吃 / 糯米糕",
+          "addressText": "视频未标注固定街区或具体门牌",
+          "start": 115,
+          "end": 138,
+          "posterSecond": 120,
+          "summary": "2元一块现炸红糖糯米糕（牛舌头造型），外脆内糯不齁甜，无固定门头招牌记为未定位。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84"
+        },
+        {
+          "id": "nc-zuichanxiaochi-meimei",
+          "name": "梅梅小吃店（大士院）",
+          "category": "街头小吃 / 南昌三宝",
+          "addressText": "东湖区大士院街安山里货旁",
+          "start": 138,
+          "end": 205,
+          "posterSecond": 174,
+          "summary": "在安山里货楼梯旁红牌“梅梅小吃店”集齐油香、牛舌头与白糖糕“南昌三宝”，3样共5元。",
+          "coordinates": [
+            115.8804,
+            28.6881
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "大士院梅梅小吃店（街区定位）",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片202s清晰可见“梅梅小吃店”红底招牌与“安山里货”门框，沿大士院街锚定。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 170998926,
+              "name": "大士院街",
+              "url": "https://www.openstreetmap.org/way/170998926",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 12778098222
+            }
+          }
+        },
+        {
+          "id": "nc-zuichanxiaochi-wufan",
+          "placeId": "nc-fanqiejiangjiang-wufan",
+          "name": "无矾鸡蛋油条（大士院）",
+          "category": "早点 / 油条豆浆",
+          "addressText": "江西省南昌市东湖区大士院住宅区旁",
+          "start": 205,
+          "end": 277,
+          "posterSecond": 218,
+          "summary": "打卡排队极长的无矾鸡蛋油条摊，1.5元糖油果配1.5元超大油条与茉莉冰豆浆。",
+          "coordinates": [
+            115.8801,
+            28.6883
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "大士院街住宅区旁",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片216-222s实拍红白条纹棚与“不加矾的健康油条”，与首期番茄酱酱同店合并。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 170998926,
+              "name": "大士院街",
+              "url": "https://www.openstreetmap.org/way/170998926",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 13036773166
+            }
+          }
+        },
+        {
+          "id": "nc-zuichanxiaochi-baitanggao",
+          "placeId": "nc-fanqiejiangjiang-baitanggao",
+          "name": "老南昌白糖糕（大士院）",
+          "category": "街头小吃 / 白糖糕",
+          "addressText": "江西省南昌市东湖区大士院街",
+          "start": 277,
+          "end": 311,
+          "posterSecond": 280,
+          "summary": "打卡黄底门头“老南昌白糖糕”，1元一个刚出锅外酥内糯入口即化。",
+          "coordinates": [
+            115.8798,
+            28.6884
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "大士院街西段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片278-282s完整实拍大士院黄底“老南昌白糖糕”门头，与首期同店合并。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 170998926,
+              "name": "大士院街",
+              "url": "https://www.openstreetmap.org/way/170998926",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 13036773170
+            }
+          }
+        },
+        {
+          "id": "nc-zuichanxiaochi-jiangying",
+          "placeId": "nc-fanqiejiangjiang-jiangying",
+          "name": "江鹰包行（大士院店）",
+          "category": "包子 / 早点",
+          "addressText": "江西省南昌市东湖区叠山路大士院四区",
+          "start": 311,
+          "end": 387,
+          "posterSecond": 314,
+          "summary": "在队伍排到街对面的“江鹰”包子铺买3元皮蛋瘦肉包、麻辣牛肉包与艾米果，料足多汁。",
+          "coordinates": [
+            115.8815,
+            28.6885
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "大士院街东段近叠山路",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片312-314s实拍“江鹰”竖匾与特色红白价目牌，与首期江鹰包行同店合并。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 170998926,
+              "name": "大士院街",
+              "url": "https://www.openstreetmap.org/way/170998926",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 13049705843
+            }
+          }
+        },
+        {
+          "id": "nc-zuichanxiaochi-rezaozi",
+          "placeId": "nc-xiaomoyu-rezaozi",
+          "name": "大士院路边热罩子（老爷爷冰糖糕）",
+          "category": "传统糕点 / 街头小吃",
+          "addressText": "江西省南昌市东湖区大士院街区",
+          "start": 387,
+          "end": 437,
+          "posterSecond": 390,
+          "summary": "买老爷爷自制18年的冰糖脆罩糕（3元单买 / 5元两份），造型像磁铁球、米香清甜。",
+          "coordinates": [
+            115.8807,
+            28.6883
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "大士院街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片388-416s口播“做了18年、冰糖脆罩糕”，背后正对南昌糕点街口，与二期小魔鱼同点合并。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 170998926,
+              "name": "大士院街",
+              "url": "https://www.openstreetmap.org/way/170998926",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 12778098232
+            }
+          }
+        },
+        {
+          "id": "nc-zuichanxiaochi-machi",
+          "name": "大士院早市黑芝麻油条包麻糍摊",
+          "category": "麻糍 / 街头小吃",
+          "addressText": "视频未标注固定街区或具体门牌",
+          "start": 437,
+          "end": 471,
+          "posterSecond": 442,
+          "summary": "5元现炸油条裹热麻糍再滚满黑芝麻，无固定门头店招诚实记为未定位。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84"
+        },
+        {
+          "id": "nc-zuichanxiaochi-banmian",
+          "name": "大士院早市拌面肉饼汤小店",
+          "category": "拌面 / 瓦罐汤",
+          "addressText": "视频未标注固定街区或具体门牌",
+          "start": 471,
+          "end": 564.5,
+          "posterSecond": 482,
+          "summary": "收官再吃一碗4元大份干拌面与3.5元肉饼汤，总花47.5元，镜头未拍门头招牌故记未定位。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84"
+        }
+      ]
+    },
+    {
+      "id": "nc-xunweizhongguo-7602642016060722438",
+      "author": "寻味中国",
+      "title": "清晨的一罐汤和一碗拌粉，是每个南昌人最地道的早餐标配！ #瓦罐汤 #江西南昌 #地方特色美食 #南昌美食",
+      "url": "https://www.douyin.com/video/7602642016060722438",
+      "shareURL": "https://v.douyin.com/zIR6RcJb_dU/",
+      "publishedOn": "2026-02-03",
+      "durationSeconds": 174.71,
+      "sourceSHA256": "7064d5c4f90a276d4abe5ffb8fd7eb0df6a8a4d82c65770f7c1bac58da568dd2",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片42s清晰出现“胖子肉陀良心店”门头，旁白全片讲述“缪叔”切前腿制肉饼、炭火大缸煨制及“秦姨”30年手工拌粉，实核对应石头街秦胖子肉陀良心店。",
+      "segments": [
+        {
+          "id": "nc-xunweizhongguo-qinpangzi",
+          "placeId": "nc-yizhikaizi-qinpangzi",
+          "name": "秦胖子肉陀良心店（石头街店）",
+          "category": "拌粉 / 瓦罐汤",
+          "addressText": "江西省南昌市西湖区石头街108号",
+          "start": 0,
+          "end": 174.7,
+          "posterSecond": 42,
+          "summary": "纪实拍摄石头街30余年老店缪叔手剁肉陀、锡纸封口入缸煨汤与秦姨手工拌粉的晨间匠心。",
+          "coordinates": [
+            115.8878,
+            28.6701
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "石头街中段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片42s门头与旁白“缪叔”“秦姨”明确对应“秦胖子肉陀良心店（石头街店）”，与二期一支凯子、四期达哥在上海同店合并。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 217611078,
+              "name": "石头街",
+              "url": "https://www.openstreetmap.org/way/217611078",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2310682003
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "nc-tczhongguo-7633005547062594850",
+      "author": "TC在中国",
+      "title": "家人们，来南昌吃辣那么多次才知道原来南昌还是穷游天堂！#回答一下我的钱花哪了 #这一顿会很疯狂 #五一在现场 #赣超生活季",
+      "url": "https://www.douyin.com/video/7633005547062594850",
+      "shareURL": "https://v.douyin.com/bBCwzWge42A/",
+      "publishedOn": "2026-04-26",
+      "durationSeconds": 492.17,
+      "sourceSHA256": "d32f365d9b987a6eb3de23cbe43593e792ca3d4040f42045a075c2cf1810317c",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片上半程实拍大士院早市（小程鸡蛋烧饼、无矾鸡蛋油条、红歌烧饼店、江鹰包行、小罗子汤店、绝味水煮油炸），下半程转至八一广场广场东路“小柴米”吃瓦罐汤与江西小炒；中后段博物馆/八一广场/滕王阁纯观光片段已跳过。",
+      "segments": [
+        {
+          "id": "nc-tczhongguo-xiaocheng",
+          "name": "小程鸡蛋烧饼（大士院）",
+          "category": "烧饼 / 街头小吃",
+          "addressText": "东湖区大士院街早市摊位",
+          "start": 0,
+          "end": 8.5,
+          "posterSecond": 4,
+          "summary": "大士院清晨起手打卡小程鸡蛋烧饼推车与1.5元传统白糖热罩糕，正式开启20元吃饱大士院挑战。",
+          "coordinates": [
+            115.8808,
+            28.6881
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "大士院小程鸡蛋烧饼（街区定位）",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片4s清晰拍摄“小程鸡蛋烧饼”红底推车价目牌，沿大士院街锚定。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 170998926,
+              "name": "大士院街",
+              "url": "https://www.openstreetmap.org/way/170998926",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 12778098232
+            }
+          }
+        },
+        {
+          "id": "nc-tczhongguo-wufan",
+          "placeId": "nc-fanqiejiangjiang-wufan",
+          "name": "无矾鸡蛋油条（大士院）",
+          "category": "早点 / 油条豆浆",
+          "addressText": "江西省南昌市东湖区大士院住宅区旁",
+          "start": 8.5,
+          "end": 14,
+          "posterSecond": 10,
+          "summary": "手持印有“无矾鸡蛋油条”的2元袋装豆浆配1.5元现炸油条，刚出锅外脆里香。",
+          "coordinates": [
+            115.8801,
+            28.6883
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "大士院街住宅区旁",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片10s豆浆袋清晰印有“无矾鸡蛋油条”，站在炸锅前实拍，与首期番茄酱酱同店合并。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 170998926,
+              "name": "大士院街",
+              "url": "https://www.openstreetmap.org/way/170998926",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 13036773166
+            }
+          }
+        },
+        {
+          "id": "nc-tczhongguo-hongge",
+          "name": "红歌烧饼店（大士院店）",
+          "category": "烧饼 / 街头小吃",
+          "addressText": "东湖区大士院街沿街门面",
+          "start": 14,
+          "end": 30,
+          "posterSecond": 20,
+          "summary": "打卡红歌烧饼店10元6个的鲜肉、梅干菜与榨菜小烧饼，外皮薄脆内馅爆汁。",
+          "coordinates": [
+            115.8811,
+            28.6882
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "红歌烧饼店大士院附近（街区定位）",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片16s墙面价目表及24s红底纸袋明确标示“红歌烧饼店”，在大士院游线中锚定。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 170998926,
+              "name": "大士院街",
+              "url": "https://www.openstreetmap.org/way/170998926",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 13036773131
+            }
+          }
+        },
+        {
+          "id": "nc-tczhongguo-jiangying",
+          "placeId": "nc-fanqiejiangjiang-jiangying",
+          "name": "江鹰包行（大士院店）",
+          "category": "包子 / 早点",
+          "addressText": "江西省南昌市东湖区叠山路大士院四区",
+          "start": 30,
+          "end": 44,
+          "posterSecond": 32,
+          "summary": "在江鹰包行买皮蛋瘦肉包、豆豉瘦肉包与1.5元现蒸肉包，松软入味。",
+          "coordinates": [
+            115.8815,
+            28.6885
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "大士院街东段近叠山路",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片32s可见同一特色红底价目牌与大蒸笼，与首期江鹰包行同店合并。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 170998926,
+              "name": "大士院街",
+              "url": "https://www.openstreetmap.org/way/170998926",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 13049705843
+            }
+          }
+        },
+        {
+          "id": "nc-tczhongguo-xiaoluozi",
+          "placeId": "nc-fanqiejiangjiang-xiaoluozi",
+          "name": "小罗子汤店（大士院总店）",
+          "category": "拌粉 / 瓦罐汤",
+          "addressText": "江西省南昌市东湖区叠山路大士院菜场南区",
+          "start": 44,
+          "end": 94,
+          "posterSecond": 78,
+          "summary": "在红棚“小罗子汤店”点一碗3.5元加满花生萝卜干的传统拌粉，吃得大呼过瘾。",
+          "coordinates": [
+            115.8805,
+            28.6879
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "大士院南区 / 叠山路北侧",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片48-52s工服与78s瓷碗均印“小罗子汤店”并致谢“粒粒姐”，与首期同店合并。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 170998926,
+              "name": "大士院街",
+              "url": "https://www.openstreetmap.org/way/170998926",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 13036773164
+            }
+          }
+        },
+        {
+          "id": "nc-tczhongguo-jueweishuizhu",
+          "name": "绝味水煮油炸（大士院店）",
+          "category": "水煮 / 油炸小吃",
+          "addressText": "东湖区大士院街区水煮门面",
+          "start": 94,
+          "end": 129,
+          "posterSecond": 94,
+          "summary": "在大士院水煮店尝鲜特色油炸皮蛋（皮蛋粽子），外酥内Q配酱汁风味独特。",
+          "coordinates": [
+            115.8814,
+            28.6882
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "绝味水煮油炸大士院店（街区定位）",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片94s墙面灯箱明确标示“绝味水煮油炸价目表”，紧接小罗子汤店后同巷出镜，沿大士院街锚定。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 170998926,
+              "name": "大士院街",
+              "url": "https://www.openstreetmap.org/way/170998926",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 13049705843
+            }
+          }
+        },
+        {
+          "id": "nc-tczhongguo-xiaochaimi",
+          "name": "小柴米·传统江西菜（八一广场恒茂店）",
+          "category": "赣菜 / 江西菜",
+          "addressText": "东湖区广场东路205号恒茂国际华城17号楼西侧",
+          "start": 218,
+          "end": 458,
+          "posterSecond": 236,
+          "summary": "傍晚来到广场东路小柴米体验7小时慢煨瓦罐乳鸽汤、三杯鸡、红烧牛腩炖蛋与藜蒿拌饭，辣到冒汗仍直呼过瘾。",
+          "coordinates": [
+            115.9019,
+            28.6755
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "小柴米八一广场恒茂店（广场东路）",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片218s过街对面为“镇江汤包馆（广场东路209号）”，220-236s实拍“地道江西菜 就吃小柴米”门头及门口双巨型煨汤瓦罐，对应广场东路205号门店。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 218688907,
+              "name": "广场东路",
+              "url": "https://www.openstreetmap.org/way/218688907",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2279157303
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "nc-mizijun-7553581888410078516",
+      "author": "密子君",
+      "title": "一个人吃南昌20年老牌大排档！本命罗氏虾、白糖糕出现了！#妈呀太香了",
+      "url": "https://www.douyin.com/video/7553581888410078516",
+      "shareURL": "https://v.douyin.com/_8j9gPxbc30/",
+      "publishedOn": "2025-09-24",
+      "durationSeconds": 580.83,
+      "sourceSHA256": "72d4d4cc1bf52c1f97799ca4ee758682cea3fb8b4300bdbe89751a25d4128356",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片发布于2025-09-24，16s屋外背景可见亮灯绳金塔飞檐，36s镜面灯牌含“独门羊蝎子”，结合“南昌20年老牌大排档、秘制罗氏虾”等线索核实对应西湖区前进路298号鑫郭氏绳金塔总店。",
+      "segments": [
+        {
+          "id": "nc-mizijun-xinguoshi",
+          "name": "鑫郭氏·南昌20年大排档（绳金塔总店）",
+          "category": "夜宵 / 羊蝎子罗氏虾",
+          "addressText": "西湖区前进路298号（近绳金塔）",
+          "start": 0,
+          "end": 580.8,
+          "posterSecond": 286,
+          "summary": "夜间畅吃南昌20年老牌大排档：秘制罗氏虾、独门羊蝎子锅加米粉、呛锅脆鱼片、酥炸九肚鱼、炭烤鲜肉串与免费送西瓜。",
+          "coordinates": [
+            115.8958,
+            28.6612
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "鑫郭氏绳金塔总店（前进路街区定位）",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片16s实拍绳金塔夜景、36s窗牌“独门羊蝎子”与大排档招牌罗氏虾一致，沿西湖区前进路锚定。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 217396423,
+              "name": "前进路",
+              "url": "https://www.openstreetmap.org/way/217396423",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 12759802816
+            }
+          },
+          "footageNote": "原片发布于 2025-09-24，为 2025 年秋季探访绳金塔鑫郭氏大排档影像。"
+        }
+      ]
+    },
+    {
+      "id": "nc-zhuxiaotian-7497916394617982223",
+      "author": "朱孝天",
+      "title": "是一顿平常又幸福的南昌菜 #心动打卡指南 #遇见城市 #南昌美食 #南昌#ok今天吃点啥",
+      "url": "https://www.douyin.com/video/7497916394617982223",
+      "shareURL": "https://v.douyin.com/aWw_E96earc/",
+      "publishedOn": "2025-05-03",
+      "durationSeconds": 418,
+      "sourceSHA256": "0b3605144b9bf3214593e052e1188ca4409b611e67728398dcfeff30278305fd",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片发布于2025-05-03，4-10s正门实拍红底“堂瓦里”牌坊门头，全片桌布印有“堂瓦里”，核实对应东湖区建德观街门店。",
+      "segments": [
+        {
+          "id": "nc-zhuxiaotian-tangwali",
+          "placeId": "nc-fanqiejiangjiang-tangwali",
+          "name": "堂瓦里·传统赣菜（建德观店）",
+          "category": "赣菜 / 江西小炒",
+          "addressText": "江西省南昌市东湖区建德观街149号（近万寿宫商圈）",
+          "start": 0,
+          "end": 418,
+          "posterSecond": 6,
+          "summary": "走进建德观堂瓦里探讨赣菜风味层次：点食莲花血鸭、藜蒿炒腊肉、四代油浸鱼、瓦罐红烧肉、猪油拌饭、鸡蛋肉饼汤及空心白糖糕。",
+          "coordinates": [
+            115.8869,
+            28.6856
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "建德观街中段",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片4-10s完整门头及全片桌布均为“堂瓦里（建德观店）”，与首期番茄酱酱、四期老王在中国同店合并。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 268561259,
+              "name": "建德观街",
+              "url": "https://www.openstreetmap.org/way/268561259",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 1831942203
+            }
+          },
+          "footageNote": "原片发布于 2025-05-03，为 2025 年春季探访建德观堂瓦里影像。"
         }
       ]
     }

@@ -74,7 +74,7 @@ with sync_playwright() as pw:
 
     page.wait_for_selector('.food-card', timeout=10000)
     card_count = page.locator('.food-card').count()
-    check('2. Nanchang renders 45 on-map food cards', card_count == 45, {'cardCount': card_count})
+    check('2. Nanchang renders 51 on-map food cards', card_count == 51, {'cardCount': card_count})
 
     card_names = page.evaluate("() => Array.from(document.querySelectorAll('.food-card strong')).map(el => el.textContent)")
     check('3. Authentic Nanchang shop names visible across Batch 1, 2, and 3',
@@ -157,7 +157,7 @@ with sync_playwright() as pw:
     time.sleep(0.3)
     old_m2 = page.evaluate("() => ({ paused: window.__vm2 ? window.__vm2.paused : false, src: window.__vm2 ? window.__vm2.getAttribute('src') : 'missing' })")
     check('7b. Multi-creator switcher plays, stops previous clip on switch, plays 2nd creator, and stops on Escape',
-          len(clip_authors) == 3 and '小魔鱼' in clip_authors and '日食记' in clip_authors and dt_m1 >= 0.3 and not m1_b['paused'] and
+          len(clip_authors) == 4 and '小魔鱼' in clip_authors and '日食记' in clip_authors and '嘴馋小迟' in clip_authors and dt_m1 >= 0.3 and not m1_b['paused'] and
           bool(old_m1['paused'] and not old_m1['src']) and dt_m2 >= 0.3 and not m2_b['paused'] and
           bool(old_m2['paused'] and not old_m2['src']),
           {'authors': clip_authors, 'dt1': dt_m1, 'old1': old_m1, 'dt2': dt_m2, 'old2': old_m2})
@@ -210,8 +210,8 @@ with sync_playwright() as pw:
     page.fill('#video-library-search', '熊庆彬')
     time.sleep(0.3)
     filtered_names = page.evaluate("() => Array.from(document.querySelectorAll('#video-library-grid .video-clip-card strong')).map(e => e.textContent.trim())")
-    check('10. Video library displays all 15 creator tabs (77 clips total) and filters out-of-bounds 熊庆彬',
-          len(tab_counts) == 15 and sum(tab_counts.values()) == 77 and any('熊庆彬' in n for n in filtered_names),
+    check('10. Video library displays all 20 creator tabs (96 clips total) and filters out-of-bounds 熊庆彬',
+          len(tab_counts) == 20 and sum(tab_counts.values()) == 96 and any('熊庆彬' in n for n in filtered_names),
           {'tabCounts': tab_counts, 'filtered': filtered_names})
     page.click('#video-library-close')
     page.evaluate("() => { const d = document.getElementById('food-pick-dialog'); if (d?.open) d.close(); }")
@@ -224,7 +224,7 @@ with sync_playwright() as pw:
         time.sleep(0.5)
         switched[cid] = page.evaluate("() => ({ name: window.foodCityMap.city.name, cards: document.querySelectorAll('.food-card').length })")
     check('11. Cross-city switches isolate city names and card counts with 0 contamination',
-          switched['chongqing']['name'] == '重庆' and switched['wuhan']['name'] == '武汉' and switched['zhengzhou']['name'] == '郑州' and switched['nanchang']['name'] == '南昌' and switched['nanchang']['cards'] == 45,
+          switched['chongqing']['name'] == '重庆' and switched['wuhan']['name'] == '武汉' and switched['zhengzhou']['name'] == '郑州' and switched['nanchang']['name'] == '南昌' and switched['nanchang']['cards'] == 51,
           switched)
     ctx.close()
 
@@ -267,7 +267,7 @@ with sync_playwright() as pw:
     p_off.wait_for_function("() => window.foodCityMap && window.foodCityMap.ready", timeout=30000)
     p_off.wait_for_selector('.food-card', timeout=5000)
     off_cards = p_off.locator('.food-card').count()
-    check('16. Standalone preview-nanchang.html renders 45 food cards', off_cards == 45, {'offCards': off_cards})
+    check('16. Standalone preview-nanchang.html renders 51 food cards', off_cards == 51, {'offCards': off_cards})
     c_off.close()
 
     # 17. videos-nanchang.html & places-nanchang.html pages
@@ -279,8 +279,8 @@ with sync_playwright() as pw:
     place_cards = p_pg.locator('.card').count()
     p_pg.goto(f"{base_url}/places/video-nc-tczhongguo-chunjiao.html", wait_until='networkidle', timeout=20000)
     has_video = p_pg.locator('video').count() == 1
-    check('17. videos-nanchang.html (77 clip cards), places-nanchang.html (60 place cards) and detail page render cleanly',
-          vid_cards == 77 and place_cards == 60 and has_video,
+    check('17. videos-nanchang.html (96 clip cards), places-nanchang.html (69 place cards) and detail page render cleanly',
+          vid_cards == 96 and place_cards == 69 and has_video,
           {'vidCards': vid_cards, 'placeCards': place_cards, 'hasVideo': has_video})
     c_pg.close()
 
