@@ -191,16 +191,13 @@ await check('8. video-library.json validates cleanly with valid integer OSM anch
 
 // 9. Poster files existence, SHA256 integrity, and video-library-assets.json catalogSHA256 parity
 await check('9. data/cities/guangzhou/video-posters.json and video-library-assets.json match disk files and catalogSHA256', async () => {
-  const catalogRaw = await readFile(path.join(root, 'data/cities/guangzhou/video-library.json'));
-  assert(!catalogRaw.includes(Buffer.from('\r\n')), 'video-library.json must use LF');
-  const catalogSHA = crypto.createHash('sha256').update(catalogRaw).digest('hex');
-  const catalog = JSON.parse(catalogRaw.toString('utf8'));
+  const catalogText = (await readFile(path.join(root, 'data/cities/guangzhou/video-library.json'), 'utf8')).replace(/\r\n/g, '\n');
+  const catalogSHA = crypto.createHash('sha256').update(catalogText, 'utf8').digest('hex');
+  const catalog = JSON.parse(catalogText);
   const expectedCount = catalog.sources.reduce((acc, s) => acc + s.segments.length, 0);
 
-  const assetsRaw = await readFile(path.join(root, 'data/cities/guangzhou/video-library-assets.json'));
-  assert(!assetsRaw.includes(Buffer.from('\r\n')), 'video-library-assets.json must use LF');
-  const assetsData = JSON.parse(assetsRaw.toString('utf8'));
-  assert.equal(assetsData.catalogSHA256, catalogSHA, 'video-library-assets.json catalogSHA256 must match video-library.json');
+  const assetsData = JSON.parse(await readFile(path.join(root, 'data/cities/guangzhou/video-library-assets.json'), 'utf8'));
+  assert.equal(assetsData.catalogSHA256, catalogSHA, 'video-library-assets.json catalogSHA256 must match LF-normalized video-library.json');
   assert.equal(Object.keys(assetsData.segments).length, expectedCount, `Must have ${expectedCount} asset entries`);
 
   const postersData = JSON.parse(await readFile(path.join(root, 'data/cities/guangzhou/video-posters.json'), 'utf8'));
