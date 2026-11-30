@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "city": "anshun",
+  "bounds": [
+    105.86,
+    26.19,
+    106.0,
+    26.29
+  ],
+  "source": {
+    "date": "2026-11-29",
+    "sha256": "6d0a72b2d680597633d3e63e1bd6ce029f3bf4bf33b6cdb67a7e502b6fba655b",
+    "url": "https://download.geofabrik.de/asia/china/guizhou.html",
+    "fileName": "guizhou-latest.osm.pbf",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0"
+  },
+  "networkSHA256": "596b2ff0b19d09793087342827f8412dd89a956eb2c544de4888214ef563fbbd",
+  "bytes": 545419,
+  "nodes": 8646,
+  "ways": 1034,
+  "footRestrictionWays": 0,
+  "topology": "Only consecutive original OSM node IDs connect; missing nodes break ways. No links are invented at geometric crossings.",
+  "profile": "Approximate walking reference: no motorways or known foot/access restrictions; source bridges and tunnels may connect only at their original nodes."
+}

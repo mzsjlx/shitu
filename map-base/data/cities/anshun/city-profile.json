@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "city": "anshun",
+  "name": "安顺",
+  "province": "贵州省",
+  "amapCityCode": "520400",
+  "regionLabel": "西秀古城 · 虹山湖",
+  "coverageLabel": "安顺西秀主城区及经开区（涵盖安顺古城、儒林路、顾府街好吃街、安顺文庙、虹山湖、民主路、中华东西南北路、南水路、南马广场、塔山广场、黄果树大街、安顺站与安顺西站）",
+  "bounds": [
+    105.86,
+    26.19,
+    106.0,
+    26.29
+  ],
+  "center": [
+    105.9325,
+    26.2485
+  ],
+  "zoom": 15.5,
+  "pitch": 52,
+  "bearing": -15,
+  "minZoom": 11.5,
+  "maxZoom": 19,
+  "tiles": "data/cities/anshun/anshun.pmtiles",
+  "demTiles": "data/cities/anshun/terrain/{z}/{x}/{y}.png",
+  "demMinZoom": 11,
+  "demMaxZoom": 13,
+  "landmarks": [],
+  "roadAuditSamples": [
+    "儒林路",
+    "顾府街",
+    "中华东路",
+    "黄果树大街"
+  ],
+  "status": "in-preparation",
+  "foodContent": {
+    "city": "anshun",
+    "records": "data/cities/anshun/food-records.json",
+    "videoLibrary": "data/cities/anshun/video-library.json",
+    "videoAssets": "data/cities/anshun/video-library-assets.json",
+    "videoPosters": "data/cities/anshun/video-posters.json",
+    "sprite": "assets/food-concepts.jpg",
+    "roadNetwork": "data/cities/anshun/food-road-network.json"
+  },
+  "workflow": {
+    "rightsStatus": "pending-user-confirmation",
+    "videoIntake": "strict-user-provided-only",
+    "locationAccuracy": "approximate-planning-first",
+    "multiCreatorSupport": true,
+    "roadNetworkTopology": "osm-node-consecutive"
+  },
+  "dataFiles": {
+    "profile": "data/cities/anshun/city-profile.json",
+    "tiles": "data/cities/anshun/anshun.pmtiles",
+    "videoLibrary": "data/cities/anshun/video-library.json",
+    "videoPosters": "data/cities/anshun/video-posters.json",
+    "videoAssets": "data/cities/anshun/video-library-assets.json",
+    "videoMapContexts": "data/cities/anshun/video-map-contexts.json",
+    "foodRecords": "data/cities/anshun/food-records.json",
+    "roadNetwork": "data/cities/anshun/food-road-network.json",
+    "index": "data/cities/anshun/roads-index.json",
+    "audit": "data/cities/anshun/data-audit.json",
+    "manifest": "data/cities/anshun/source-manifest.json",
+    "tileMetadata": "data/cities/anshun/tile-metadata.json",
+    "terrainManifest": "data/cities/anshun/terrain-manifest.json"
+  },
+  "notes": [
+    "严格遵守只处理用户实际提供的探店链接，不自行到外站搜集凑数，不虚构商家、授权日期或探店视频。",
+    "覆盖安顺西秀主城区与经开区核心街区；若后续视频含旧州古镇、黄果树等主城范围外门店，按规范保留真实 WGS84 坐标并标记 out-of-bounds 留库，不强行夹回边界。",
+    "门店位置采用有充分街区依据的大致规划点（approximate-planning），无充分依据的片段诚实设 coordinates: null 留视频库不造点。",
+    "同一分店多博主探店共用一个地图点（相同 placeId），浮窗保留各自博主片段供用户切换。",
+    "沿路距离使用保留原始 OSM 节点拓扑的网络（Geofabrik 贵州原始 PBF 提取），严禁从 PMTiles 抽线拼路网或用直线乘系数作假。"
+  ]
+}
