@@ -9,7 +9,7 @@
   "bounds": [
     105.86,
     26.19,
-    106.0,
+    106,
     26.29
   ],
   "center": [
@@ -32,7 +32,7 @@
     "中华东路",
     "黄果树大街"
   ],
-  "status": "in-preparation",
+  "status": "local-validation-only",
   "foodContent": {
     "city": "anshun",
     "records": "data/cities/anshun/food-records.json",
@@ -43,7 +43,7 @@
     "roadNetwork": "data/cities/anshun/food-road-network.json"
   },
   "workflow": {
-    "rightsStatus": "pending-user-confirmation",
+    "rightsStatus": "user-confirmed",
     "videoIntake": "strict-user-provided-only",
     "locationAccuracy": "approximate-planning-first",
     "multiCreatorSupport": true,

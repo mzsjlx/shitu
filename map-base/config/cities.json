@@ -637,6 +637,55 @@
         "terrainManifest": "data/cities/guangzhou/terrain-manifest.json"
       },
       "status": "local-validation-only"
+    },
+    "anshun": {
+      "name": "安顺",
+      "regionLabel": "西秀古城 · 虹山湖",
+      "coverageLabel": "安顺西秀主城区及经开区（涵盖安顺古城、儒林路、顾府街好吃街、安顺文庙、虹山湖、民主路、中华东西南北路、南水路、南马广场、塔山广场、黄果树大街、安顺站与安顺西站）",
+      "bounds": [
+        105.86,
+        26.19,
+        106,
+        26.29
+      ],
+      "center": [
+        105.9325,
+        26.2485
+      ],
+      "zoom": 15.5,
+      "pitch": 52,
+      "bearing": -15,
+      "minZoom": 11.5,
+      "maxZoom": 19,
+      "tiles": "data/cities/anshun/anshun.pmtiles",
+      "demTiles": "data/cities/anshun/terrain/{z}/{x}/{y}.png",
+      "demMinZoom": 11,
+      "demMaxZoom": 13,
+      "amapCityCode": "520400",
+      "landmarks": [],
+      "roadAuditSamples": [
+        "儒林路",
+        "顾府街",
+        "中华东路",
+        "黄果树大街"
+      ],
+      "foodContent": {
+        "city": "anshun",
+        "records": "data/cities/anshun/food-records.json",
+        "videoLibrary": "data/cities/anshun/video-library.json",
+        "videoAssets": "data/cities/anshun/video-library-assets.json",
+        "videoPosters": "data/cities/anshun/video-posters.json",
+        "sprite": "assets/food-concepts.jpg",
+        "roadNetwork": "data/cities/anshun/food-road-network.json"
+      },
+      "dataFiles": {
+        "index": "data/cities/anshun/roads-index.json",
+        "audit": "data/cities/anshun/data-audit.json",
+        "manifest": "data/cities/anshun/source-manifest.json",
+        "tileMetadata": "data/cities/anshun/tile-metadata.json",
+        "terrainManifest": "data/cities/anshun/terrain-manifest.json"
+      },
+      "status": "local-validation-only"
     }
   }
 }
