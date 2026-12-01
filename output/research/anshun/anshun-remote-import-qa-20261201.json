@@ -1,0 +1,129 @@
+{
+  "city": "anshun",
+  "verifiedAt": "2026-12-01T14:56:38Z",
+  "verifiedCommit": "5c265c011dc30dd8090ee68750f45f0aef055bda",
+  "scopeNote": "Full 14/14 Release assets verified via GitHub API paginated SHA256 digest & byte size; remote public download, local SHA256 re-hash, FFprobe H.264+AAC stream check, and isolated empty-dir media:import tested on 2 representative bundles (6 clips) — not claiming full 2.42 GiB re-download or legacy upgrade.",
+  "cleanMedialessBuild": {
+    "passed": true,
+    "anshunLocalClips": 0,
+    "anshunPosters": 59,
+    "globalPosters": 1405,
+    "mutatedTrackedFiles": 0,
+    "dataReviewPassed": "10/10",
+    "chromeSmokeCards": 27,
+    "chromeSmokePostersLoaded": true,
+    "chromeSmokeShowsPendingMediaHint": true,
+    "chromeSmokeErrors": 0,
+    "roadNetworkBytes": 545419,
+    "roadNetworkSHA256": "596b2ff0b19d09793087342827f8412dd89a956eb2c544de4888214ef563fbbd",
+    "roadNetworkCRLF": 0,
+    "roadManifestBytes": 891,
+    "roadManifestSHA256": "7289cd9fa9f1e424ac05b36e027d1c20b8b5d59349281eac56e3757a830e2afc",
+    "roadManifestCRLF": 0
+  },
+  "remoteDownloadedBundles": [
+    {
+      "sourceId": "as-zhangyuzy-7666086654034167205",
+      "name": "shitu-media-as-zhangyuzy-7666086654034167205-68da5a89b88d2efa.zip",
+      "url": "https://github.com/mzsjlx/shitu/releases/download/media-2026-12-01-anshun/shitu-media-as-zhangyuzy-7666086654034167205-68da5a89b88d2efa.zip",
+      "bytes": 47213650,
+      "sha256": "88c5aa3c7575ffd1ea7af3c9fdf634d4570fc5219cffef79095e7d4c2a34fad2",
+      "clips": 1
+    },
+    {
+      "sourceId": "as-aaaashenzaiganfan-7585848895294754091",
+      "name": "shitu-media-as-aaaashenzaiganfan-7585848895294754091-46fd3af3a326c9ec.zip",
+      "url": "https://github.com/mzsjlx/shitu/releases/download/media-2026-12-01-anshun/shitu-media-as-aaaashenzaiganfan-7585848895294754091-46fd3af3a326c9ec.zip",
+      "bytes": 177055193,
+      "sha256": "fef2dcfad5b3619341c3cbeb1c29d85e7b02bec85ac70969b0854ef07d731c63",
+      "clips": 5
+    }
+  ],
+  "firstIsolatedImport": [
+    {
+      "city": "anshun",
+      "sourceId": "as-zhangyuzy-7666086654034167205",
+      "clips": 1,
+      "newFiles": 3
+    },
+    {
+      "city": "anshun",
+      "sourceId": "as-aaaashenzaiganfan-7585848895294754091",
+      "clips": 5,
+      "newFiles": 11
+    }
+  ],
+  "repeatIdempotentImport": [
+    {
+      "city": "anshun",
+      "sourceId": "as-zhangyuzy-7666086654034167205",
+      "clips": 1,
+      "newFiles": 0
+    },
+    {
+      "city": "anshun",
+      "sourceId": "as-aaaashenzaiganfan-7585848895294754091",
+      "clips": 5,
+      "newFiles": 0
+    }
+  ],
+  "wrongCityRejected": true,
+  "corruptedArchiveRejected": true,
+  "ffprobeVerifiedClipsCount": 6,
+  "ffprobeClips": [
+    {
+      "segmentId": "as-zhangyuzy-shunshunshitang",
+      "file": "as-zhangyuzy-shunshunshitang-d4ab0fb30f346265.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 38.2,
+      "expectedDuration": 38.2,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "as-aaaashenzaiganfan-chenjixiaochi",
+      "file": "as-aaaashenzaiganfan-chenjixiaochi-fb1d36986b94a8b9.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 21.0,
+      "expectedDuration": 21.0,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "as-aaaashenzaiganfan-hejiguojuan",
+      "file": "as-aaaashenzaiganfan-hejiguojuan-ea91d4f00a86bfdb.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 18.5,
+      "expectedDuration": 18.5,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "as-aaaashenzaiganfan-huoyoulaoguo",
+      "file": "as-aaaashenzaiganfan-huoyoulaoguo-6a2a2789827d7259.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 25.0,
+      "expectedDuration": 25.0,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "as-aaaashenzaiganfan-longlaotai",
+      "file": "as-aaaashenzaiganfan-longlaotai-2f2dac7a077a9362.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 36.8,
+      "expectedDuration": 36.8,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "as-aaaashenzaiganfan-yangjiniuza",
+      "file": "as-aaaashenzaiganfan-yangjiniuza-e627705fcab0986d.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 37.5,
+      "expectedDuration": 37.5,
+      "diffSeconds": 0.0
+    }
+  ]
+}

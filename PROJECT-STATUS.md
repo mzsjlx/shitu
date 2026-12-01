@@ -1,3 +1,21 @@
+## 2026-12-01 安顺（anshun）第一批闭环交付与公开 Release 发布（7 作品、7 作者、59 片段、27 在图点，待 PR 合入主线）
+
+在独立隔离工作树分支 `codex/city-anshun-prep`（基于最新 13 城 `origin/main` `1f4f255`，含广州 PR #19）下，按 `PR-CHECKLIST.md` 两阶段策略与 10 条红线完成安顺第一批全链路交付，并向 `mzsjlx/shitu` 提交正式 PR：
+
+1. **真实道路与主连通 OSM 路网**：
+   - 基于 Geofabrik 贵州省原始 OSM PBF `guizhou-261129.osm.pbf`（MD5 官方匹配）生成 `map-base/data/cities/anshun/food-road-network.json`（`545,419` 字节，严格 LF，SHA256 `596b2ff0b19d09793087342827f8412dd89a956eb2c544de4888214ef563fbbd`；`8,646` 节点 / `1,034` 道路）与 `food-road-network-manifest.json`（`891` 字节，严格 LF），并在 `.gitattributes` 显式锁定 LF；
+   - 提取 Protomaps 安顺西秀主城 3D 底图 `anshun.pmtiles`（`1,366,471` 字节，154/154 z15 瓦片，72 组命名道路）与 83 张 Tilezen Terrarium DEM 地形瓦片；
+   - 40 段在图记录 100% 绑定同一主连通分量真实整型 OSM `way`/`nodeId`（`nodeId !== wayId`、`way.nodes.includes(nodeId)`，最大节点偏距 `150.4m`），27 个在图点位双向 A* 路由 **`351/351` 对 100% 全通**、0 孤立断路。
+2. **第一批内容与诚实定位口径**：
+   - 全部 7 个来源均来自用户提供的安顺抖音分享链接（7 位独立作者：盗月社食遇记、你的大馋猪、卷毛尼莫、记得按吃饭洛、章鱼zy、AAA阿珅在干饭、wow醒哥），其中 2 条 2025 年旧片（盗月社食遇记 `2025-11-28`、AAA阿珅在干饭 `2025-12-20`）共 14 段均已补齐 `原片发布于 2025-...（待确认）` `footageNote`；
+   - 按门头/字幕/地址卡精准切分 **59 段 H.264+AAC 单店片段**（59 张实拍封面经目视审查入仓，全站封面库增至 **1,405 张**），去重为 **46 处地点**（**27 处在图点位** + **1 处范围外**平坝红艳清真餐馆诚实保留真实坐标留库 + **18 段未露明确地址/流动摊诚实标 `coordinates: null` 留视频库不造点**），包含 **8 处跨博主同店归并**（含 **何记裹卷（小十字分店）** 4 博主共点，及杨记牛杂、黔府豆米火锅、龙老太味全夺夺粉 3 处三博主共点）。
+3. **公开 Release 附件全量核验与远端下载隔离导入**：
+   - 主仓独立公开 Release [media-2026-12-01-anshun](https://github.com/mzsjlx/shitu/releases/tag/media-2026-12-01-anshun)（ID `464786459`）分页核对 **14/14** 附件（7 ZIP + 7 `.zip.json`，7 个 ZIP 精确总计 **`2,596,715,495` 字节 ≈ `2.42 GiB`**，单包均 `< 1 GiB`）全部 `state=uploaded`、0 `starter`，14/14 服务端 SHA256 digest 与本地及 `map-base/data/media-bundles.json`（全库现 16 套 Release / 494 条来源）0 偏差；
+   - 从公开 Release 链接远端实际下载 2 个代表性 ZIP（`as-zhangyuzy-7666086654034167205` `47,213,650` 字节 / 1 段、`as-aaaashenzaiganfan-7585848895294754091` `177,055,193` 字节 / 5 段，共 6 段切片）重算本地 SHA256 与 FFprobe `h264+aac`（时长偏差 `0.000s`），在全新无 `.local` 隔离工作树实测 `media:import --city anshun` 首次新增（`newFiles: 3 / 11`）、重复导入幂等（`newFiles: 0`）、错城 `--city chongqing` 拒绝与断包拒绝（核验边界：代表全量 14/14 服务端 digest 核验 + 2 包/6 段远端下载导入，不冒充回拉全部 `2.42 GiB` 或旧版升级）。详见 [anshun-release-audit-20261201.json](output/research/anshun/anshun-release-audit-20261201.json)、[anshun-remote-import-qa-20261201.json](output/research/anshun/anshun-remote-import-qa-20261201.json) 与 [安顺交付与验收记录](output/research/anshun/anshun-city-handoff.md)。
+4. **14 城零污染构建与端到端强断言**：
+   - 保持 `activeCity: "chongqing"`、公共源码 `map-base/src/*` 与既往 13 城 `video-library-assets.json` 0 改动；
+   - `review-anshun-data.mjs` **10/10 PASS**、`review-anshun-browser.py` **18/18 PASS**（4 视口 `1440×960` / `390×844` / `320×680` / `736×414` 媒体占比均 ≥ 2/3、双采样实播推进、切店/四博主同店切换/`Escape` 旧 `<video>` 严格停音去源、3 站直线 2.0 公里 ↔ 沿路 2.2 公里切换、离线单页包与重庆 81 卡 / 广州 60 卡 / 安顺 27 卡零串台，0 错误，见 [anshun-browser-qa-20261201.json](output/research/anshun/anshun-browser-qa-20261201.json)）；无 `.local` 媒体的全新 detached worktree 复测 `npm.cmd ci && npm.cmd run build` 通过（1,405 张封面 0 丢失、0 脏文件、Chrome 烟测正常提示「视频待同步」）。
+
 ## 2026-11-30 广州 PR #19 已通过独立复核并合入主线（13 城基线就绪）
 
 广州 `650734d` 已通过接收端独立全项复核（0 阻塞、0 冲突一次通过），并以 `7b68042`（[PR #19](https://github.com/mzsjlx/shitu/pull/19)）合入 `origin/main`。主线现包含 **13 城**：重庆、长沙、柳州（51 点版）、南京、潮汕、武汉、郑州、哈尔滨、成都、杭州、泉州、扬州、广州。
