@@ -1,0 +1,236 @@
+{
+  "baseUrl": "http://127.0.0.1:8792",
+  "passed": 18,
+  "total": 18,
+  "checks": [
+    {
+      "name": "1. Map readiness signal and Kunming title",
+      "passed": true,
+      "details": {
+        "title": "食途 · 昆明地图",
+        "statusText": "昆明地图已展开"
+      }
+    },
+    {
+      "name": "2. Exact 84 on-map food cards rendered for Kunming",
+      "passed": true,
+      "details": {
+        "cardCount": 84
+      }
+    },
+    {
+      "name": "3. Authentic Kunming shop & street names present across districts (Batch 1 + Batch 2)",
+      "passed": true,
+      "details": {
+        "sampleNames": [
+          "国玉小锅（永昌32年老店）",
+          "董家湾小吃街",
+          "临沧佤菜（北京路颐高店）",
+          "证券大厦停车场门口洋芋丝鸡蛋饼",
+          "小板桥旧货市场巷子豆花米线",
+          "春燕小锅米线（官渡古镇）",
+          "苏记粑粑（官渡古镇）",
+          "麒麟大口茶（官渡古镇店）",
+          "丁记面馆（凤凰巷）",
+          "味千多烘焙（双龙商场店）"
+        ]
+      }
+    },
+    {
+      "name": "4. Video popover opens on card click",
+      "passed": true
+    },
+    {
+      "name": "5. Desktop 1440x960 popover media area >= 2/3 and inside viewport",
+      "passed": true,
+      "details": {
+        "popoverWidth": 310,
+        "popoverHeight": 382,
+        "mediaWidth": 296,
+        "mediaHeight": 267,
+        "ratio": 0.6682619540861624,
+        "inViewport": true
+      }
+    },
+    {
+      "name": "6. Desktop 1440x960 screenshot saved",
+      "passed": true,
+      "details": {
+        "bytes": 1587886
+      }
+    },
+    {
+      "name": "7. Video mounts and advances across two samples (dt >= 0.3s && !paused)",
+      "passed": true,
+      "details": {
+        "t1": {
+          "t": 0.08918,
+          "paused": false
+        },
+        "t2": {
+          "t": 1.089202,
+          "paused": false
+        },
+        "advance": 1.0
+      }
+    },
+    {
+      "name": "8. Strict retained old video stops and removes src on shop switch AND Escape close",
+      "passed": true,
+      "details": {
+        "afterShopSwitch": {
+          "hasRef": true,
+          "paused": true,
+          "hasSrc": false
+        },
+        "afterEscape": {
+          "popoverHidden": true,
+          "hasRef": true,
+          "paused": true,
+          "hasSrc": false
+        }
+      }
+    },
+    {
+      "name": "9. Multi-creator switcher (双桥夜市): creator1 plays & stops on switch, creator2 plays & stops on close",
+      "passed": true,
+      "details": {
+        "clipCount": 2,
+        "c1Adv": 0.896,
+        "c1After": {
+          "hasRef": true,
+          "paused": true,
+          "hasSrc": false
+        },
+        "c2Adv": 0.896,
+        "c2After": {
+          "hasRef": true,
+          "paused": true,
+          "hasSrc": false
+        }
+      }
+    },
+    {
+      "name": "10. Trip route straight-line <-> on-road toggle computes real Kunming road legs without disconnection",
+      "passed": true,
+      "details": {
+        "added": [
+          "花满楼鲜花饼甄选工坊",
+          "云平风味园",
+          "篆新农贸市场"
+        ],
+        "directCaption": "直线约 14.7 公里",
+        "caption": "沿路约 18.1 公里",
+        "badges": [
+          "沿路约 4.5 公里",
+          "沿路约 4.4 公里",
+          "沿路约 5.4 公里",
+          "沿路约 920 米",
+          "沿路约 2.9 公里"
+        ],
+        "roadReady": true,
+        "hasErrorText": false
+      }
+    },
+    {
+      "name": "11. Video library shows all 22 sources, searches \"米线\", and switches creator tabs",
+      "passed": true,
+      "details": {
+        "tabCount": 22,
+        "tab1Results": [
+          "老昆明小锅米线与卤面（未露店名）",
+          "稀豆粉米线与黑花生米干（未露店名）",
+          "云南火烧肉米线（未露店名）",
+          "普洱风味小锅米线（未露店名）",
+          "个旧大铜锅过桥米线（未露完整店名）"
+        ],
+        "tab2Results": [
+          "临沧佤菜（北京路颐高店）",
+          "象子茶铺·黄油红糖普洱（未露分店）",
+          "邱记老坛酸菜牛肉火锅（马金铺总店）",
+          "证券大厦停车场门口洋芋丝鸡蛋饼",
+          "小板桥旧货市场巷子豆花米线",
+          "春燕小锅米线（官渡古镇）"
+        ]
+      }
+    },
+    {
+      "name": "12. Multi-city switching preserves Chongqing, Yangzhou, Guangzhou & Kunming isolation",
+      "passed": true,
+      "details": {
+        "cq": "重庆",
+        "yz": "扬州",
+        "gz": "广州",
+        "km": "昆明"
+      }
+    },
+    {
+      "name": "13. Street mode road search returns genuine Kunming roads matching \"北京\"",
+      "passed": true,
+      "details": {
+        "results": [
+          "北京路",
+          "北京路辅路"
+        ]
+      }
+    },
+    {
+      "name": "14. Standalone preview-kunming.html, videos-kunming.html & places-kunming.html render Kunming content",
+      "passed": true,
+      "details": {
+        "city": "昆明",
+        "cardCount": 84,
+        "videosLen": 13769,
+        "placesLen": 12458
+      }
+    },
+    {
+      "name": "15. Mobile 390x844 popover media area >= 2/3, inside viewport & screenshot saved",
+      "passed": true,
+      "details": {
+        "popoverWidth": 260,
+        "popoverHeight": 380,
+        "mediaWidth": 246,
+        "mediaHeight": 268,
+        "ratio": 0.6672874493927126,
+        "inViewport": true,
+        "bytes": 1535505
+      }
+    },
+    {
+      "name": "16. Small 320x680 popover media area >= 2/3, inside viewport & screenshot saved",
+      "passed": true,
+      "details": {
+        "popoverWidth": 260,
+        "popoverHeight": 380,
+        "mediaWidth": 246,
+        "mediaHeight": 268,
+        "ratio": 0.6672874493927126,
+        "inViewport": true,
+        "bytes": 298333
+      }
+    },
+    {
+      "name": "17. Landscape 736x414 popover media area >= 2/3, inside viewport & screenshot saved",
+      "passed": true,
+      "details": {
+        "popoverWidth": 310,
+        "popoverHeight": 330,
+        "mediaWidth": 296,
+        "mediaHeight": 231,
+        "ratio": 0.6683870967741935,
+        "inViewport": true,
+        "bytes": 374742
+      }
+    },
+    {
+      "name": "18. Zero uncaught page errors, zero console errors, and zero HTTP 4xx/5xx asset errors",
+      "passed": true,
+      "details": {
+        "pageErrors": [],
+        "consoleErrors": [],
+        "httpErrors": []
+      }
+    }
+  ]
+}

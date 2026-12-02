@@ -1,0 +1,50 @@
+{
+  "testedAtUTC": "2026-11-30T09:11:21.048366+00:00",
+  "releaseTag": "media-2026-11-30-kunming-batch2",
+  "samples": [
+    {
+      "sourceId": "km-yuncheng-7628094774880596806",
+      "releaseTag": "media-2026-11-30-kunming-batch2",
+      "name": "shitu-media-km-yuncheng-7628094774880596806-445e334882cce853.zip",
+      "url": "https://github.com/mzsjlx/shitu/releases/download/media-2026-11-30-kunming-batch2/shitu-media-km-yuncheng-7628094774880596806-445e334882cce853.zip",
+      "downloadedBytes": 12920254,
+      "sha256": "b098b452f668882fb89671cb34fef56863a4c74830ef3b43ab591e62728b923e",
+      "sha256MatchesIndex": true,
+      "first": {
+        "city": "kunming",
+        "sourceId": "km-yuncheng-7628094774880596806",
+        "clips": 1,
+        "newFiles": 3
+      },
+      "repeat": {
+        "city": "kunming",
+        "sourceId": "km-yuncheng-7628094774880596806",
+        "clips": 1,
+        "newFiles": 0
+      },
+      "wrongCityRejected": true
+    },
+    {
+      "sourceId": "km-laotaochangjianghu-7686804743506839978",
+      "releaseTag": "media-2026-11-30-kunming-batch2",
+      "name": "shitu-media-km-laotaochangjianghu-7686804743506839978-a87f7763e23df337.zip",
+      "url": "https://github.com/mzsjlx/shitu/releases/download/media-2026-11-30-kunming-batch2/shitu-media-km-laotaochangjianghu-7686804743506839978-a87f7763e23df337.zip",
+      "downloadedBytes": 62888153,
+      "sha256": "7bc6f3b4487be06c260dfb9228cfa18e0d5bdee9f8fdc3ebd860d2ec5fe43e55",
+      "sha256MatchesIndex": true,
+      "first": {
+        "city": "kunming",
+        "sourceId": "km-laotaochangjianghu-7686804743506839978",
+        "clips": 10,
+        "newFiles": 21
+      },
+      "repeat": {
+        "city": "kunming",
+        "sourceId": "km-laotaochangjianghu-7686804743506839978",
+        "clips": 10,
+        "newFiles": 0
+      },
+      "wrongCityRejected": true
+    }
+  ]
+}

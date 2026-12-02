@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "city": "kunming",
+  "source": "Protomaps / OpenStreetMap",
+  "scope": "昆明主城核心区（涵盖翠湖/文化巷、昆明老街、南屏街、南强街巷、篆新农贸市场、大观、双桥夜市、官渡古镇及滇池海埂片区）",
+  "bounds": [
+    102.61,
+    24.94,
+    102.8,
+    25.1
+  ],
+  "sourceZoom": 15,
+  "archiveBytes": 5437600,
+  "archiveHeader": {
+    "minZoom": 0,
+    "maxZoom": 15,
+    "bounds": [
+      102.61,
+      24.94,
+      102.8,
+      25.1
+    ]
+  },
+  "osmReplicationTime": "2026-11-29T04:00:00Z",
+  "counters": {
+    "requestedTiles": 323,
+    "presentTiles": 323,
+    "roadLineFragments": 6987,
+    "namedRoadLineFragments": 3050,
+    "unnamedRoadLineFragments": 3937,
+    "nonRoadTransportFragmentsExcluded": 519,
+    "buildingPolygonFragments": 10351,
+    "buildingFragmentsWithPositiveHeight": 1456,
+    "buildingFragmentsWithoutPositiveHeight": 8895,
+    "namedRoadGroups": 988
+  },
+  "roadClassCounts": {
+    "highway": 214,
+    "major_road": 2384,
+    "path": 1650,
+    "minor_road": 2739
+  },
+  "checks": {
+    "finiteAndClippedSearchBoundsAndAnchors": true,
+    "everyRequestedTilePresent": true,
+    "roadFragmentsHaveNamedOrUnnamedCounts": true,
+    "buildingHeightCountsBalance": true
+  },
+  "samples": {
+    "北京路": {
+      "exact": {
+        "id": "road:北京路",
+        "class": "major_road",
+        "detail": "primary",
+        "name": "北京路",
+        "bounds": [
+          102.7179113,
+          25.0204034,
+          102.7391279,
+          25.1
+        ],
+        "center": [
+          102.717918,
+          25.0522024
+        ],
+        "bridge": true,
+        "tunnel": true,
+        "bridgeFragments": 1,
+        "tunnelFragments": 1,
+        "segments": 15
+      },
+      "related": [
+        "北京路",
+        "北京路辅路"
+      ]
+    },
+    "人民中路": {
+      "exact": {
+        "id": "road:人民中路",
+        "class": "major_road",
+        "detail": "primary",
+        "name": "人民中路",
+        "bounds": [
+          102.6974192,
+          25.0447911,
+          102.71804,
+          25.04665
+        ],
+        "center": [
+          102.7094918,
+          25.0448883
+        ],
+        "bridge": true,
+        "tunnel": false,
+        "bridgeFragments": 2,
+        "tunnelFragments": 0,
+        "segments": 6
+      },
+      "related": [
+        "人民中路"
+      ]
+    },
+    "东风西路": {
+      "exact": {
+        "id": "road:东风西路",
+        "class": "major_road",
+        "detail": "secondary",
+        "name": "东风西路",
+        "bounds": [
+          102.6957214,
+          25.0393793,
+          102.7077001,
+          25.0535
+        ],
+        "center": [
+          102.6959842,
+          25.0522935
+        ],
+        "bridge": true,
+        "tunnel": false,
+        "bridgeFragments": 2,
+        "tunnelFragments": 0,
+        "segments": 7
+      },
+      "related": [
+        "东风西路"
+      ]
+    }
+  },
+  "limitations": [
+    "All counts are z15 vector-tile fragments except namedRoadGroups; clipped duplicates are not deduplicated physical assets.",
+    "A positive source height is a supplied basemap height, not a claim of survey accuracy or explicit OSM height provenance.",
+    "Road intersection coordinates, bridge/tunnel/floor connectivity, access and turn restrictions are not validated by this index."
+  ]
+}

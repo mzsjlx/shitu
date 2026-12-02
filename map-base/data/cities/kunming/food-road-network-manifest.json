@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "city": "kunming",
+  "bounds": [
+    102.61,
+    24.94,
+    102.8,
+    25.1
+  ],
+  "source": {
+    "date": "2026-11-28",
+    "sha256": "2187384799b8da9029d1e0a0081e2dfb5d23e410d2b9a24c40d433068d8ea661",
+    "url": "https://download.geofabrik.de/asia/china/yunnan.html",
+    "fileName": "yunnan-261128.osm.pbf",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0"
+  },
+  "networkSHA256": "4d052bb1dea8af47172f0cb44093a5a30cfc3c7791e4c94934d17028ce4ed3cc",
+  "bytes": 8947110,
+  "nodes": 134886,
+  "ways": 22544,
+  "footRestrictionWays": 5,
+  "topology": "Only consecutive original OSM node IDs connect; missing nodes break ways. No links are invented at geometric crossings.",
+  "profile": "Approximate walking reference: no motorways or known foot/access restrictions; source bridges and tunnels may connect only at their original nodes."
+}
