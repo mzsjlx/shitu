@@ -1,3 +1,11 @@
+## 2026-12-02 安顺（anshun）第 2 批扩容完成：累计 14 作品 / 14 作者 / 128 片段 / 53 在图点（PR #20 待合入）
+
+在同分支 `codex/city-anshun-prep`（开放 [PR #20](https://github.com/mzsjlx/shitu/pull/20)，保持第 1 批 59 段 `mediaKey` 与 `media-2026-12-01-anshun` 100% 兼容不重打）上完成用户提供的第 2 批 7 条安顺抖音探店作品接入（旅行为了吃、一米五🍖、新之助的甜椒🌶️、大伟很忙（走全国）、娄主 16 家安顺糯米饭合集、🥑牛油果的日常 `2025-10-12`、白白一只咩🌈）：
+
+- **累计规模与跨博主重店归并**：安顺累计 **14 来源 / 14 独立作者 / 128 段 `H.264+AAC` 切片 / 128 张实拍封面 / 92 处去重地点**（全站封面库增至 **1,474 张**），其中 **53 处在图点位**（89 段归并，100% 绑定主连通分量真实整型 OSM `way`/`nodeId`，最大节点偏距 `150.4m`，双向 A* **`1,378/1,378` 对 100% 全通**）、**1 处范围外**（平坝红艳清真餐馆）、**38 段未定位诚实留库**；3 条 2025 年旧片（共 26 段）均已补齐 `footageNote`；在图跨博主同店归并增至 **17 处**（含 **何记裹卷** 6 博主、**杜记红祥破酥包** 与 **宫鼎茶** 5 博主、**龙老太味全夺夺粉** 与 **黔府豆米火锅** 4 博主，并据实拍门头将 `莫姨妈卷粉` 升级落点县府路口）。
+- **增量公开 Release 与隔离导入核验**：新增独立公开 Release [media-2026-12-02-anshun-batch2](https://github.com/mzsjlx/shitu/releases/tag/media-2026-12-02-anshun-batch2)（ID `465651627`，14/14 附件、`1,797,916,051` 字节 ≈ `1.67 GiB`，全部 `uploaded`、0 `starter`、服务端 SHA256 0 偏差；两批合计 **28/28 附件 / `4.09 GiB`**，`media-bundles.json` 增至 **17 套 Release / 501 来源**）；远端抽样下载第 2 批 2 个代表包（`as-yimiwu` + `as-louzhu` 共 15 段）完成本地 SHA256、FFprobe `h264+aac`（`0.000s` 偏差）及无 `.local` 隔离导入首次（`newFiles: 3 / 29`）、重复幂等（`newFiles: 0`）、错城与断包拒绝（详见 [anshun-release-audit-batch2-20261202.json](output/research/anshun/anshun-release-audit-batch2-20261202.json) 与 [anshun-remote-import-qa-batch2-20261202.json](output/research/anshun/anshun-remote-import-qa-batch2-20261202.json)）。
+- **全项回归与干净构建**：`review-anshun-data.mjs` **10/10 PASS**、`review-anshun-browser.py` **18/18 PASS**（53 卡、4 视口媒体占比 ≥ 2/3、何记裹卷 6 博主切换强停音、14 作者视频库检索、三站沿路 2.2 公里、重庆 81 / 广州 60 / 安顺 53 零串台，0 错误，见 [anshun-browser-qa-20261202.json](output/research/anshun/anshun-browser-qa-20261202.json)）；无 `.local` 临时 detached worktree 复测冻结路网 0 CRLF、`npm.cmd ci && npm.cmd run build`（1,474 封面 0 丢失、0 脏文件）与 Chrome 烟测（「视频待同步」）全部通过；公共源码 `map-base/src/*` 与既往 13 城 0 改动。详见 [安顺交付与验收记录](output/research/anshun/anshun-city-handoff.md)。
+
 ## 2026-12-01 安顺（anshun）第一批闭环交付与公开 Release 发布（7 作品、7 作者、59 片段、27 在图点，待 PR 合入主线）
 
 在独立隔离工作树分支 `codex/city-anshun-prep`（基于最新 13 城 `origin/main` `1f4f255`，含广州 PR #19）下，按 `PR-CHECKLIST.md` 两阶段策略与 10 条红线完成安顺第一批全链路交付，并向 `mzsjlx/shitu` 提交正式 PR：
