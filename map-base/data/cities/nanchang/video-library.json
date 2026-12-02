@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "city": "nanchang",
-  "updatedAt": "2026-11-30",
+  "updatedAt": "2026-12-02",
   "rights": {
     "status": "user-confirmed",
-    "note": "一期4条（2026-11-27）、二期4条（2026-11-28）、三期新增3条（2026-11-29）、四期4条及五期5条（2026-11-30）共20条南昌探店视频均由用户提供抖音分享链接，仅整理所给作品，保留原作者、原页及发布日期，原片与切分MP4留.local，封面及公开索引随库提交。"
+    "note": "一至五期20条与六期新增3条（2026-12-02）共23条南昌探店视频均由用户提供抖音分享链接，仅整理所给作品，保留原作者、原页及发布日期（另1条同批次链接因实拍于景德镇已核实剔除，不混入南昌图面）；原片与切分MP4留.local，封面及公开索引随库提交。"
   },
   "sources": [
     {
@@ -3233,6 +3233,884 @@
             }
           },
           "footageNote": "原片发布于 2025-05-03，为 2025 年春季探访建德观堂瓦里影像。"
+        }
+      ]
+    },
+    {
+      "id": "nc-nanchanglizhien-7602561817177443249",
+      "author": "南昌李知恩",
+      "title": "第一视角带你们体验南昌宫宴是什么样子的！！！ #全抖音的绝活商家都在烟火榜#青年创作者成长计划 #各地文旅派省菜出战百大厨神 #舌尖上的抖音 #宫宴",
+      "url": "https://www.douyin.com/video/7602561817177443249",
+      "shareURL": "https://v.douyin.com/qhLXmlU3buU/",
+      "publishedOn": "2026-02-03",
+      "durationSeconds": 117.166667,
+      "sourceSHA256": "054f8cac6c270ea03e7751c9f25a3e407bd382ae54dd54c9ff6ede2b56e4ef5a",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片36s顶部灯箱实拍“豫章宴”，58-62s菜单印“豫章宴·膳单 / 豫章食禮”，核对公开地址为新建区长堎镇文化大道红谷峰尚东侧约240米云境·豫章宴。",
+      "segments": [
+        {
+          "id": "nc-nanchanglizhien-yuzhangyan",
+          "name": "云境·豫章宴（豫章食礼）",
+          "category": "赣菜 / 沉浸式宫宴",
+          "addressText": "江西省南昌市新建区长堎镇文化大道红谷峰尚东侧约240米",
+          "start": 0,
+          "end": 117,
+          "posterSecond": 64,
+          "summary": "沉浸式古风妆造入席“豫章食礼”宫宴位餐：边赏乐舞边品三文鱼拼鹅肝、新会陈皮煨水鸭、辣味驴肉饭与瑶柱鸡汁白菜。",
+          "coordinates": [
+            115.8249,
+            28.7002
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "新建区文化大道（云境·豫章宴）",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片36s灯箱“豫章宴”与60s膳单“豫章食禮”相互印证，锚定新建区文化大道东段（红谷峰尚东侧约240米）。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 217268786,
+              "name": "文化大道",
+              "url": "https://www.openstreetmap.org/way/217268786",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2265495849
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "nc-aichixigua-7634847051235487411",
+      "author": "爱吃西瓜的欢乐",
+      "title": "【南昌美食攻略】那些本地人才知道的苍蝇馆子 #南昌美食 #南昌旅游攻略 #南昌吃喝玩乐 #跟着本地人吃美食",
+      "url": "https://www.douyin.com/video/7634847051235487411",
+      "shareURL": "https://v.douyin.com/iWp_8X0Jrrk/",
+      "publishedOn": "2026-05-01",
+      "durationSeconds": 146.533333,
+      "sourceSHA256": "3b22c0674568acc482c0fbad4d278992fb074c7056e7a3ed7b60d596e5d28cef",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片全程打卡4家店，其中16s、85s、116s画面直接给出大众点评/高德门店定位卡片（品之味餐厅、味徕地道南昌味、湖边人家），52s字幕明确指出飞哥烧烤系马桩店。",
+      "segments": [
+        {
+          "id": "nc-aichixigua-pinzhiwei",
+          "name": "品之味餐厅（南京东路店）",
+          "category": "赣菜 / 江西小炒",
+          "addressText": "江西省南昌市青山湖区南京东路天健苑住宅小区门面",
+          "start": 14,
+          "end": 48,
+          "posterSecond": 24,
+          "summary": "青山湖天健苑旁苍蝇馆子，必点米酒辣鸡、牛蛙与牛筋烧牛腩。",
+          "coordinates": [
+            115.9357,
+            28.6851
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "青山湖区南京东路天健苑门面",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片16s画面展示红底店招与点评地址卡片“江西省南昌市青山湖区南京东路天健苑住宅小区门面”。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 172272005,
+              "name": "南京东路",
+              "url": "https://www.openstreetmap.org/way/172272005",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2317927246
+            }
+          }
+        },
+        {
+          "id": "nc-aichixigua-feigeshaokao",
+          "name": "飞哥烧烤店（系马桩店）",
+          "category": "烧烤 / 夜宵",
+          "addressText": "江西省南昌市西湖区系马桩街",
+          "start": 48,
+          "end": 84,
+          "posterSecond": 72,
+          "summary": "系马桩夜市口碑烧烤，推荐小香肠、烤鸡脚、烤茄子、烤带子与花甲泡饭隐藏吃法。",
+          "coordinates": [
+            115.8944,
+            28.6736
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西湖区系马桩街",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片52s字幕明示“一定要去系马桩店”，实拍街景即系马桩街夜宵区。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 173880880,
+              "name": "系马桩街",
+              "url": "https://www.openstreetmap.org/way/173880880",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 11917920356
+            }
+          }
+        },
+        {
+          "id": "nc-aichixigua-weilai",
+          "name": "味徕地道南昌味（墅溪路店）",
+          "category": "赣菜 / 烧菜馆",
+          "addressText": "江西省南昌市青云谱区墅溪路与洪都南大道交叉口东南60米",
+          "start": 84,
+          "end": 115,
+          "posterSecond": 102,
+          "summary": "看图现点的低辣友好的地道烧菜馆，强推扇子骨、牛筋、藕条烧肉与蛋白烧肉丸。",
+          "coordinates": [
+            115.9175,
+            28.6502
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "青云谱区墅溪路 × 洪都南大道东南侧",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片85s画面实拍门头“味徕地道南昌味”与点评地址卡“墅溪路与洪都南大道交叉口东南60米”。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 834934366,
+              "name": "墅溪路",
+              "url": "https://www.openstreetmap.org/way/834934366",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2519802810
+            }
+          }
+        },
+        {
+          "id": "nc-aichixigua-hubianrenjia",
+          "name": "湖边人家（南湖路店）",
+          "category": "赣菜 / 传统老店",
+          "addressText": "江西省南昌市东湖区南湖路23号（状元桥旁边）",
+          "start": 115,
+          "end": 146,
+          "posterSecond": 120,
+          "summary": "百花洲状元桥旁赣菜名店，特色螺丝炖鸭脚、文蛤包肉与爆炒猪耳配木耳肉饼汤。",
+          "coordinates": [
+            115.8888,
+            28.6845
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东湖区南湖路 23 号（状元桥旁）",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片116s展示点评定位“东湖区南湖路23号（状元桥旁边）”，142s片尾背景可见“南湖停车场”路牌。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 172656410,
+              "name": "南湖路",
+              "url": "https://www.openstreetmap.org/way/172656410",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 14309519036
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "nc-maikoulaile-7659253474655535336",
+      "author": "迈扣来了",
+      "title": "南昌美食攻略 南昌有什么好吃的，看这条就够啦！#南昌美食 #南昌 #江西美食 #人间烟火 #迈扣来了",
+      "url": "https://www.douyin.com/video/7659253474655535336",
+      "shareURL": "https://v.douyin.com/DeNCS_mpXiA/",
+      "publishedOn": "2026-07-06",
+      "durationSeconds": 1009.625011,
+      "sourceSHA256": "821635cc7309acfecd83f2b754644dc89e040b1ad6cbfbac20eeb51b1f90c8c2",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "全片16分49秒，每段左下角均带实拍店名角标：其中桃苑、羊子巷、新溪桥东一路、中山路、保赤仓、船山路及大士院（江鹰包子/白糖糕/梅梅小吃跨博主归并）有明确路牌或门店佐证；其余6处无固定路牌或多店分支点位诚实标为待核实。",
+      "segments": [
+        {
+          "id": "nc-maikoulaile-pangzizaodian",
+          "name": "老字号胖子早点",
+          "category": "拌粉 / 肉丸汤",
+          "addressText": "视频未标注固定街区或具体门牌（街巷居民区过早档）",
+          "start": 28,
+          "end": 81,
+          "posterSecond": 34,
+          "summary": "4元南昌拌粉配4元大肉丸水蒸蛋，打一瓶南昌水酒开启老城居民巷过早。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84"
+        },
+        {
+          "id": "nc-maikoulaile-nanchaiyouzha",
+          "name": "南柴油炸小吃",
+          "category": "油炸 / 老糊羹",
+          "addressText": "视频未标注固定街区或具体门牌（原南柴厂片区口碑油炸）",
+          "start": 82,
+          "end": 207,
+          "posterSecond": 126,
+          "summary": "5元糊羹配冰绿豆汤与25元炸货拼盘（大脚板、藕盒、炸皮蛋、炸香蕉），酱甜辣香。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84"
+        },
+        {
+          "id": "nc-maikoulaile-chaoyue",
+          "name": "超越猪血粉（桃苑西路店）",
+          "category": "猪血粉 / 小吃",
+          "addressText": "江西省南昌市西湖区桃苑西路666号",
+          "start": 208,
+          "end": 241,
+          "posterSecond": 218,
+          "summary": "8元一碗的嫩滑猪血粉配胡椒粉与鲜汤，博主盛赞猪血嫩如豆腐。",
+          "coordinates": [
+            115.8832,
+            28.665
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西湖区桃苑西路 666 号",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片角落标识“超越猪血粉”，门店实拍牌匾“超越猪血粉店”，公开地址为西湖区桃苑西路 666 号。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 222299500,
+              "name": "桃苑西路",
+              "url": "https://www.openstreetmap.org/way/222299500",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2312811317
+            }
+          }
+        },
+        {
+          "id": "nc-maikoulaile-dongpangzi",
+          "name": "董胖子煎包店（桃苑/邓家巷）",
+          "category": "生煎包 / 早点",
+          "addressText": "江西省南昌市西湖区桃苑西路（视频称紧邻超越猪血粉旁；另有邓家巷老店记录）",
+          "start": 242,
+          "end": 257,
+          "posterSecond": 244,
+          "summary": "7元4个的甜咸微脆底生煎包，现端至超越猪血粉院外同享。",
+          "coordinates": [
+            115.8835,
+            28.6644
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西湖区桃苑西路（紧邻超越猪血粉旁）",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片242s字幕明示“猪血粉旁边的煎包店”并在同院拍摄；另有公开记录指向西湖区邓家巷老店，本点随当期实拍序列锚于桃苑西路。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 222299500,
+              "name": "桃苑西路",
+              "url": "https://www.openstreetmap.org/way/222299500",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 4004990990
+            }
+          }
+        },
+        {
+          "id": "nc-maikoulaile-xunyangyucun",
+          "name": "鲟阳渔村（青山湖店）",
+          "category": "赣菜 / 鄱阳湖鱼鲜",
+          "addressText": "江西省南昌市东湖区贤士湖管理处中大路",
+          "start": 258,
+          "end": 373,
+          "posterSecond": 260,
+          "summary": "临水园景品鄱阳湖清蒸大白鱼、辣椒炒肉油渣、特色芥菜饼与“鱼戏荷塘”冰粉。",
+          "coordinates": [
+            115.9218,
+            28.708
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东湖区贤士湖中大路",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片角标“鲟阳渔村”，实拍江南园林水榭景观，对应东湖区贤士湖管理处中大路店。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1422408954,
+              "name": "中大路",
+              "url": "https://www.openstreetmap.org/way/1422408954",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 13993324930
+            }
+          }
+        },
+        {
+          "id": "nc-maikoulaile-xiangxiangyuan",
+          "name": "香香园炸鸡·洪都大拇指烤肠（鸿鹏福邸店）",
+          "category": "炸鸡 / 烤肠",
+          "addressText": "江西省南昌市青云谱区洪都街道新溪桥东一路鸿鹏福邸（近202号/216号）",
+          "start": 374,
+          "end": 391,
+          "posterSecond": 384,
+          "summary": "中式甜口老式炸鸡搭洪都大拇指鲜肉烤肠，洪都街区经典街头二件套。",
+          "coordinates": [
+            115.919,
+            28.641
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "青云谱区新溪桥东一路（鸿鹏福邸）",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片386s背景可见“新溪...”蓝色路牌与“袁记云饺”，与新溪桥东一路鸿鹏福邸香香园炸鸡、洪都大拇指洪都店位置一致。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 217290316,
+              "name": "新溪桥东一路",
+              "url": "https://www.openstreetmap.org/way/217290316",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 14029874873
+            }
+          }
+        },
+        {
+          "id": "nc-maikoulaile-niumowang",
+          "name": "牛魔王牛肉粉面饭（洪都店）",
+          "category": "炒粉 / 粉面",
+          "addressText": "江西省南昌市青云谱区新溪桥东一路鸿鹏福邸3栋（洪都菜场旁）",
+          "start": 392,
+          "end": 423,
+          "posterSecond": 392,
+          "summary": "排队半小时的15元牛肉炒粉，猛火锅气十足、湿润有嚼劲。",
+          "coordinates": [
+            115.9189,
+            28.6422
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "青云谱区新溪桥东一路鸿鹏福邸 3 栋",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "紧接新溪桥东一路同街区路段，公开地址位于洪都新溪桥东一路鸿鹏福邸3栋。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 217290316,
+              "name": "新溪桥东一路",
+              "url": "https://www.openstreetmap.org/way/217290316",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2265673566
+            }
+          }
+        },
+        {
+          "id": "nc-maikoulaile-tanshisan",
+          "name": "谭十三",
+          "category": "夜宵 / 小龙虾烧烤",
+          "addressText": "视频未明示具体分店（谭十三在船山路、青山湖、红谷滩等多处有店）",
+          "start": 424,
+          "end": 537,
+          "posterSecond": 492,
+          "summary": "51元烧烤小串、蒜蓉生蚝、惊艳爽脆爆炒西瓜皮与78元鲜辣爆炒罗氏虾配年糕。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84"
+        },
+        {
+          "id": "nc-maikoulaile-xingfuxiaochi",
+          "name": "幸福小吃（羊子巷店）",
+          "category": "麻辣烫泡饭 / 小吃",
+          "addressText": "江西省南昌市西湖区羊子街（羊子巷）",
+          "start": 538,
+          "end": 581,
+          "posterSecond": 540,
+          "summary": "16元三鲜烫饭（麻辣烫底汤泡米饭），墨鱼丸鱼豆腐鲜香挂汁、越吃越上头。",
+          "coordinates": [
+            115.8926,
+            28.6779
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西湖区羊子街（羊子巷）",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片角标“幸福小吃”随后紧接夜间步行逛吃羊子巷美康饮品/沈字坊/蜀韵冰社，对应羊子巷老店。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 217395776,
+              "name": "羊子街",
+              "url": "https://www.openstreetmap.org/way/217395776",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2266679636
+            }
+          }
+        },
+        {
+          "id": "nc-maikoulaile-meikang",
+          "name": "美康饮品（羊子巷店）",
+          "category": "鸡蛋汉堡 / 饮品",
+          "addressText": "江西省南昌市西湖区羊子巷205号",
+          "start": 582,
+          "end": 599,
+          "posterSecond": 596,
+          "summary": "6元现烙肉蛋馅饼（手提“美味健康”纸袋），刷上特色辣椒酱夜市边走边吃。",
+          "coordinates": [
+            115.895,
+            28.6773
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西湖区羊子巷 205 号",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片包装印“美味健康”，对应西湖区羊子巷205号美康饮品老店。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 217396038,
+              "name": "羊子街",
+              "url": "https://www.openstreetmap.org/way/217396038",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2266678185
+            }
+          }
+        },
+        {
+          "id": "nc-maikoulaile-shenzifang",
+          "name": "沈字坊臭豆腐（羊子巷总店）",
+          "category": "臭豆腐 / 街头小吃",
+          "addressText": "江西省南昌市西湖区羊子巷102号",
+          "start": 600,
+          "end": 631,
+          "posterSecond": 600,
+          "summary": "7元一盒脆壳嫩芯白臭豆腐（浇红油辣汁），外酥内绵且不过分冲鼻。",
+          "coordinates": [
+            115.8956,
+            28.6772
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西湖区羊子巷 102 号",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "羊子巷夜间同路串联打卡点，核对沈字坊臭豆腐总店位于西湖区羊子巷102号。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 217396038,
+              "name": "羊子街",
+              "url": "https://www.openstreetmap.org/way/217396038",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2266678192
+            }
+          }
+        },
+        {
+          "id": "nc-maikoulaile-shuyunbingshe",
+          "name": "蜀韵冰社（羊子街店）",
+          "category": "手搓冰粉 / 甜品",
+          "addressText": "江西省南昌市西湖区羊子街（羊子巷）",
+          "start": 632,
+          "end": 665,
+          "posterSecond": 638,
+          "summary": "冰糖浆手搓冰粉配糯米丸子、银耳与酒酿酒糟，清甜解辣。",
+          "coordinates": [
+            115.8962,
+            28.677
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西湖区羊子街",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片632s称“刚吃臭豆腐路人推荐”，实拍杯贴印小店手搓冰粉，位于羊子街美食巷内。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 217396038,
+              "name": "羊子街",
+              "url": "https://www.openstreetmap.org/way/217396038",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2343060713
+            }
+          }
+        },
+        {
+          "id": "nc-maikoulaile-chaoyuezhajiangmian",
+          "placeId": "nc-maikoulaile-chaoyue",
+          "name": "超越猪血粉（桃苑西路店）",
+          "category": "猪血粉 / 小吃",
+          "addressText": "江西省南昌市西湖区桃苑西路666号",
+          "start": 666,
+          "end": 693,
+          "posterSecond": 668,
+          "summary": "二次回访点15元浓油赤酱肥肠炸酱面，洋葱豆腐碎酱香浓郁且辣劲十足。",
+          "coordinates": [
+            115.8832,
+            28.665
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西湖区桃苑西路 666 号",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "同作品二次回到“超越猪血粉”品尝肥肠炸酱面，归并至同店坐标。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 222299500,
+              "name": "桃苑西路",
+              "url": "https://www.openstreetmap.org/way/222299500",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2312811317
+            }
+          }
+        },
+        {
+          "id": "nc-maikoulaile-zhouweizaocan",
+          "name": "周魏早餐",
+          "category": "拌粉 / 瓦罐汤",
+          "addressText": "视频未标注固定街区或具体门牌（待核实居民区早点店）",
+          "start": 694,
+          "end": 759,
+          "posterSecond": 734,
+          "summary": "3元猪油热拌粉配4元灰汤皮蛋肉饼汤（整颗蛋黄揉化入汤），博主盛赞“南昌第一汤”。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84"
+        },
+        {
+          "id": "nc-maikoulaile-hongge",
+          "name": "红歌烧饼（分店待核）",
+          "category": "烧饼 / 街头小吃",
+          "addressText": "视频可见“橘子公馆”旁“红歌烧饼”门头，具体分店待核",
+          "start": 760,
+          "end": 779,
+          "posterSecond": 764,
+          "summary": "梅干菜烧饼烤得干香微甜，咬开饼皮薄实。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84"
+        },
+        {
+          "id": "nc-maikoulaile-zhoujishengjian",
+          "name": "周记生煎（筷子巷 / 船山路店）",
+          "category": "生煎包 / 早点",
+          "addressText": "江西省南昌市西湖区船山路（筷子巷路口）",
+          "start": 780,
+          "end": 803,
+          "posterSecond": 790,
+          "summary": "10元6个开窗爆汁大生煎，汤汁充沛、肉馅扎实。",
+          "coordinates": [
+            115.8848,
+            28.6736
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西湖区船山路 × 筷子巷路口",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片802s背景电线杆实拍路牌“筷子巷”与“英子水果店”，对应西湖区船山路筷子巷口老店。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 172477576,
+              "name": "船山路",
+              "url": "https://www.openstreetmap.org/way/172477576",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 1833839926
+            }
+          }
+        },
+        {
+          "id": "nc-maikoulaile-liuchaomen",
+          "name": "六朝门（保赤仓店）",
+          "category": "大春卷 / 街头小吃",
+          "addressText": "江西省南昌市东湖区百花洲街道中山路保赤仓1号",
+          "start": 804,
+          "end": 823,
+          "posterSecond": 804,
+          "summary": "3元一根香脆咸口蔬菜大春卷，现炸金黄酥脆。",
+          "coordinates": [
+            115.8871,
+            28.6803
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东湖区中山路保赤仓 1 号",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片角标“六朝门”，核对门店位于东湖区百花洲街道中山路保赤仓1号。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 223110685,
+              "name": "保赤仓巷",
+              "url": "https://www.openstreetmap.org/way/223110685",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 12014578450
+            }
+          }
+        },
+        {
+          "id": "nc-maikoulaile-xiaoyuan",
+          "name": "小袁臭豆腐（中山路店）",
+          "category": "臭豆腐 / 街头小吃",
+          "addressText": "江西省南昌市东湖区中山路（近纪念日百货99号）",
+          "start": 824,
+          "end": 853,
+          "posterSecond": 824,
+          "summary": "脆中带甜且灌足浓汤的黑色臭豆腐（兼提对面铁板鱿鱼王）。",
+          "coordinates": [
+            115.8908,
+            28.6788
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东湖区中山路（近纪念日百货 99 号）",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片824s口播“中山路这家臭豆腐”，846s镜头实拍“DAY纪念日百货”及隔壁铁板鱿鱼王街景。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 116599963,
+              "name": "中山路",
+              "url": "https://www.openstreetmap.org/way/116599963",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2266680677
+            }
+          }
+        },
+        {
+          "id": "nc-maikoulaile-jiangying",
+          "placeId": "nc-fanqiejiangjiang-jiangying",
+          "name": "江鹰包行（大士院店）",
+          "category": "包子 / 早点",
+          "addressText": "江西省南昌市东湖区叠山路大士院四区",
+          "start": 854,
+          "end": 875,
+          "posterSecond": 856,
+          "summary": "招牌皮蛋肉包掰开可见揉碎皮蛋与酱香肉汁，堪称大士院必买大包子。",
+          "coordinates": [
+            115.8815,
+            28.6885
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东湖区叠山路大士院四区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片862s背景实拍红柱“江鹰包...”门头，与番茄酱酱、嘴馋小迟、TC在中国同店归并至大士院江鹰包行。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 170998926,
+              "name": "大士院街",
+              "url": "https://www.openstreetmap.org/way/170998926",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 13049705843
+            }
+          }
+        },
+        {
+          "id": "nc-maikoulaile-baitanggao",
+          "placeId": "nc-fanqiejiangjiang-baitanggao",
+          "name": "老南昌白糖糕（大士院）",
+          "category": "街头小吃 / 白糖糕",
+          "addressText": "江西省南昌市东湖区大士院街",
+          "start": 876,
+          "end": 893,
+          "posterSecond": 876,
+          "summary": "滚满糖霜的黏糯老南昌白糖糕，“虽然在网红街里但老味道很能打”。",
+          "coordinates": [
+            115.8798,
+            28.6884
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东湖区大士院街",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片紧接大士院江鹰包子与梅梅小吃之间，与番茄酱酱、小魔鱼、日食记、嘴馋小迟等归并至大士院老南昌白糖糕。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 170998926,
+              "name": "大士院街",
+              "url": "https://www.openstreetmap.org/way/170998926",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 13036773170
+            }
+          }
+        },
+        {
+          "id": "nc-maikoulaile-meimei",
+          "placeId": "nc-zuichanxiaochi-meimei",
+          "name": "梅梅小吃店（大士院）",
+          "category": "街头小吃 / 南昌三宝",
+          "addressText": "东湖区大士院街安山里货旁",
+          "start": 894,
+          "end": 931,
+          "posterSecond": 894,
+          "summary": "5元买齐桂花糖糕、炸韭菜盒子与糯米麻糍三宝，口感绵韧清香。",
+          "coordinates": [
+            115.8804,
+            28.6881
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东湖区大士院街安山里口",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片角标“梅梅小吃”，实拍绿遮阳伞大士院街景与5元三件套，归并至现有梅梅小吃店（大士院）。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 170998926,
+              "name": "大士院街",
+              "url": "https://www.openstreetmap.org/way/170998926",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 12778098222
+            }
+          }
+        },
+        {
+          "id": "nc-maikoulaile-luji",
+          "name": "卢记向塘板鸭",
+          "category": "卤味 / 酱板鸭",
+          "addressText": "视频未明示具体分销门店（向塘/市区多点经营）",
+          "start": 932,
+          "end": 963,
+          "posterSecond": 932,
+          "summary": "干香有嚼劲的本地辣味酱板鸭，越嚼越香、下酒绝配。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84"
+        },
+        {
+          "id": "nc-maikoulaile-qinqin",
+          "name": "芹芹水煮（船山路店）",
+          "category": "水煮 / 小吃",
+          "addressText": "江西省南昌市西湖区船山路（近六眼井）",
+          "start": 964,
+          "end": 1009,
+          "posterSecond": 964,
+          "summary": "25元水煮凉菜饮料组合，含“双花”皮蛋、海带吸汁豆腐泡与香油拌凉菜收官。",
+          "coordinates": [
+            115.8895,
+            28.6682
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西湖区船山路（近六眼井）",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片角标“芹芹水煮”，核对南昌老牌芹芹水煮位于西湖区船山路美食街（近六眼井）。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 172477576,
+              "name": "船山路",
+              "url": "https://www.openstreetmap.org/way/172477576",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2266683563
+            }
+          }
         }
       ]
     }
