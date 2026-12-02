@@ -1,0 +1,238 @@
+{
+  "verifiedOn": "2026-11-27",
+  "passed": true,
+  "checks": [
+    {
+      "name": "1. Map readiness signal and Xuzhou title",
+      "passed": true,
+      "details": {
+        "statusText": "徐州地图已展开",
+        "title": "食途 · 徐州地图"
+      }
+    },
+    {
+      "name": "2. Exact 10 on-map Xuzhou breakfast cards rendered",
+      "passed": true,
+      "details": {
+        "cardCount": 10
+      }
+    },
+    {
+      "name": "3. All 10 verified Xuzhou breakfast shop names present on map",
+      "passed": true,
+      "details": {
+        "cardNames": [
+          "恒香包子铺（黄河市场老店）",
+          "徐立鸡蛋小饼·老味豆脑（九里店）",
+          "堤北早餐街合集（阿兰馄饨·魏记火烧·丸子汤）",
+          "饼哥鸡蛋小饼（西区幸福家园）",
+          "彭城老味丸子汤（西余窑店）",
+          "马市街饣它汤（解放南路总店）",
+          "两来风（文亭街8号旗舰店）",
+          "陈开武老味饣它汤（云东路店）",
+          "建国早点（建国小区锅贴）",
+          "张大发徐州米线（铜山万达上海路店）"
+        ]
+      }
+    },
+    {
+      "name": "4. Desktop 1440x960 popover in viewport and media area >= 2/3",
+      "passed": true,
+      "details": {
+        "shop": "马市街饣它汤（解放南路总店）",
+        "popoverWidth": 310,
+        "popoverHeight": 382,
+        "mediaWidth": 296,
+        "mediaHeight": 267,
+        "ratio": 0.6682619540861624,
+        "inViewport": true,
+        "bounds": {
+          "left": 664,
+          "top": 439,
+          "right": 974,
+          "bottom": 821,
+          "vw": 1440,
+          "vh": 960
+        }
+      }
+    },
+    {
+      "name": "5. Real playback advances across two samples (dt >= 0.3s, playing)",
+      "passed": true,
+      "details": {
+        "shop": "马市街饣它汤（解放南路总店）",
+        "s1": {
+          "t": 0.005604,
+          "paused": false,
+          "readyState": 4
+        },
+        "s2": {
+          "t": 0.981606,
+          "paused": false,
+          "readyState": 4
+        },
+        "dt": 0.976
+      }
+    },
+    {
+      "name": "6. Shop switch stops & clears old video (&& assertion), plays new video, and Escape cleans up",
+      "passed": true,
+      "details": {
+        "shop2": "张大发徐州米线（铜山万达上海路店）",
+        "v1AfterSwitch": {
+          "exists": true,
+          "paused": true,
+          "srcAttr": null
+        },
+        "dt2": 1.0,
+        "v2AfterEsc": {
+          "popoverHidden": true,
+          "exists": true,
+          "paused": true,
+          "srcAttr": null
+        }
+      }
+    },
+    {
+      "name": "7. Direct and real-road 3-stop routing compute & isolate localStorage to xuzhou",
+      "passed": true,
+      "details": {
+        "directSummary": "我的想去 4 站想去 直线约 16.3 公里 直线 沿路 1 老字号早餐 / 饣它汤 2 铜山早餐 / 徐州米线 3 徐州早餐 / 蒸包辣汤 4 老字号早餐 / 辣汤 一起看 ↗ 安排顺序",
+        "roadSummary": "我的想去 4 站想去 沿路约 20.8 公里 直线 沿路 1 老字号早餐 / 饣它汤 2 铜山早餐 / 徐州米线 3 徐州早餐 / 蒸包辣汤 4 老字号早餐 / 辣汤 一起看 ↗ 安排顺序",
+        "storage": {
+          "wants": "[\"video-xz-xunweixuzhou-mashijie-shatang\",\"video-xz-guangchina-zhangdafa-mixian\",\"video-xz-jiezailaile-hengxiang-baozi\",\"video-xz-xunweixuzhou-lianglaifeng-wenting\"]",
+          "mode": "road",
+          "cqWants": null,
+          "qzWants": null
+        }
+      }
+    },
+    {
+      "name": "8. Desktop 1440x960 screenshot saved",
+      "passed": true,
+      "details": {
+        "file": "D:\\美食地图\\map-base\\.local\\worktrees\\xuzhou-prep\\map-base\\..\\output\\research\\xuzhou\\screenshots\\xuzhou-desktop-1440.png"
+      }
+    },
+    {
+      "name": "9. Cross-city regression clean (Chongqing 81 & Quanzhou 66, zero Xuzhou contamination)",
+      "passed": true,
+      "details": {
+        "cqCardCount": 81,
+        "qzCardCount": 66
+      }
+    },
+    {
+      "name": "10. Mobile 390x844 popover in viewport and media area >= 2/3",
+      "passed": true,
+      "details": {
+        "popoverWidth": 260,
+        "popoverHeight": 451,
+        "mediaWidth": 246,
+        "mediaHeight": 318,
+        "ratio": 0.6671328671328671,
+        "inViewport": true,
+        "bounds": {
+          "left": 12,
+          "top": 222,
+          "right": 272,
+          "bottom": 673,
+          "vw": 390,
+          "vh": 844
+        }
+      }
+    },
+    {
+      "name": "11. Mobile 390x844 screenshot saved",
+      "passed": true,
+      "details": {
+        "file": "D:\\美食地图\\map-base\\.local\\worktrees\\xuzhou-prep\\map-base\\..\\output\\research\\xuzhou\\screenshots\\xuzhou-mobile-390.png"
+      }
+    },
+    {
+      "name": "12. Small 320x680 popover in viewport and media area >= 2/3",
+      "passed": true,
+      "details": {
+        "popoverWidth": 260,
+        "popoverHeight": 380,
+        "mediaWidth": 246,
+        "mediaHeight": 268,
+        "ratio": 0.6672874493927126,
+        "inViewport": true,
+        "bounds": {
+          "left": 12,
+          "top": 76,
+          "right": 272,
+          "bottom": 456,
+          "vw": 320,
+          "vh": 680
+        }
+      }
+    },
+    {
+      "name": "13. Small 320x680 screenshot saved",
+      "passed": true,
+      "details": {
+        "file": "D:\\美食地图\\map-base\\.local\\worktrees\\xuzhou-prep\\map-base\\..\\output\\research\\xuzhou\\screenshots\\xuzhou-small-320.png"
+      }
+    },
+    {
+      "name": "14. Short landscape 736x414 popover in viewport and media area >= 2/3",
+      "passed": true,
+      "details": {
+        "popoverWidth": 310,
+        "popoverHeight": 330,
+        "mediaWidth": 296,
+        "mediaHeight": 231,
+        "ratio": 0.6683870967741935,
+        "inViewport": true,
+        "bounds": {
+          "left": 414,
+          "top": 72,
+          "right": 724,
+          "bottom": 402,
+          "vw": 736,
+          "vh": 414
+        }
+      }
+    },
+    {
+      "name": "15. Short landscape 736x414 screenshot saved",
+      "passed": true,
+      "details": {
+        "file": "D:\\美食地图\\map-base\\.local\\worktrees\\xuzhou-prep\\map-base\\..\\output\\research\\xuzhou\\screenshots\\xuzhou-landscape-736.png"
+      }
+    },
+    {
+      "name": "16. No-media fallback decodes real Git poster and displays 视频待同步",
+      "passed": true,
+      "details": {
+        "posterLoaded": true,
+        "missingText": "视频待同步"
+      }
+    },
+    {
+      "name": "17. Standalone preview-xuzhou.html renders all 10 Xuzhou stops and base view searches Xuzhou roads",
+      "passed": true,
+      "details": {
+        "cardCount": 10,
+        "roadHitsForJiefangNanlu": 2
+      }
+    },
+    {
+      "name": "18. HTTP directory pages places-xuzhou.html and videos-xuzhou.html render all Xuzhou stops & 7 creators",
+      "passed": true,
+      "details": {
+        "placesOK": true,
+        "videosOK": true
+      }
+    },
+    {
+      "name": "19. Zero unhandled page errors across all checks",
+      "passed": true,
+      "details": {
+        "errors": []
+      }
+    }
+  ]
+}

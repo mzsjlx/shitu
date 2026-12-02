@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "city": "xuzhou",
+  "name": "徐州",
+  "province": "江苏省",
+  "amapCityCode": "320300",
+  "regionLabel": "楚汉彭城 · 云龙铜山",
+  "coverageLabel": "徐州主城区及铜山新区、大学城片区（涵盖云龙湖/云龙山、彭城广场、户部山/回龙窝、富国街/丰储街、民富园、徐州站/徐州东站及铜山万达/矿大南湖片区）",
+  "bounds": [
+    117.08,
+    34.12,
+    117.36,
+    34.34
+  ],
+  "center": [
+    117.185,
+    34.261
+  ],
+  "zoom": 15.5,
+  "pitch": 52,
+  "bearing": -15,
+  "minZoom": 11.5,
+  "maxZoom": 19,
+  "tiles": "data/cities/xuzhou/xuzhou.pmtiles",
+  "demTiles": "data/cities/xuzhou/terrain/{z}/{x}/{y}.png",
+  "demMinZoom": 11,
+  "demMaxZoom": 13,
+  "landmarks": [],
+  "status": "local-validation-only",
+  "workflow": {
+    "rightsStatus": "user-confirmed",
+    "videoIntake": "strict-user-provided-only",
+    "locationAccuracy": "approximate-planning-first",
+    "multiCreatorSupport": true,
+    "roadNetworkTopology": "osm-node-consecutive"
+  },
+  "foodContent": {
+    "city": "xuzhou",
+    "records": "data/cities/xuzhou/food-records.json",
+    "videoLibrary": "data/cities/xuzhou/video-library.json",
+    "videoAssets": "data/cities/xuzhou/video-library-assets.json",
+    "videoPosters": "data/cities/xuzhou/video-posters.json",
+    "sprite": "assets/food-concepts.jpg",
+    "roadNetwork": "data/cities/xuzhou/food-road-network.json"
+  },
+  "dataFiles": {
+    "profile": "data/cities/xuzhou/city-profile.json",
+    "tiles": "data/cities/xuzhou/xuzhou.pmtiles",
+    "videoLibrary": "data/cities/xuzhou/video-library.json",
+    "videoPosters": "data/cities/xuzhou/video-posters.json",
+    "videoAssets": "data/cities/xuzhou/video-library-assets.json",
+    "foodRecords": "data/cities/xuzhou/food-records.json",
+    "roadNetwork": "data/cities/xuzhou/food-road-network.json",
+    "index": "data/cities/xuzhou/roads-index.json",
+    "audit": "data/cities/xuzhou/data-audit.json",
+    "manifest": "data/cities/xuzhou/source-manifest.json",
+    "tileMetadata": "data/cities/xuzhou/tile-metadata.json",
+    "terrainManifest": "data/cities/xuzhou/terrain-manifest.json"
+  },
+  "notes": [
+    "严格遵守只处理用户实际指定或确认的探店来源，未获确认不擅自扩充无关来源。",
+    "门店位置采用有充分街区依据的大致规划点（approximate-planning，WGS84），无充分依据的片段保留视频库不强行造点。",
+    "同一分店多博主探店共用一个地图点（相同的 placeId），浮窗保留各自博主片段供用户切换。",
+    "大文件隔离：原片与剪辑 MP4 保留在 .local/ 隔离目录，仅小封面海报与 JSON 元数据进 Git。",
+    "沿路距离使用保留原始 OSM 节点拓扑的网络，冻结路网与清单已在 .gitattributes 固定 LF，不采用几何交叉连线或直线乘系数。"
+  ]
+}

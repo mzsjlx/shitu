@@ -734,6 +734,49 @@
         "terrainManifest": "data/cities/anshun/terrain-manifest.json"
       },
       "status": "local-validation-only"
+    },
+    "xuzhou": {
+      "name": "徐州",
+      "regionLabel": "楚汉彭城 · 云龙铜山",
+      "coverageLabel": "徐州主城区及铜山新区、大学城片区（涵盖云龙湖/云龙山、彭城广场、户部山/回龙窝、富国街/丰储街、民富园、徐州站/徐州东站及铜山万达/矿大南湖片区）",
+      "bounds": [
+        117.08,
+        34.12,
+        117.36,
+        34.34
+      ],
+      "center": [
+        117.185,
+        34.261
+      ],
+      "zoom": 15.5,
+      "pitch": 52,
+      "bearing": -15,
+      "minZoom": 11.5,
+      "maxZoom": 19,
+      "tiles": "data/cities/xuzhou/xuzhou.pmtiles",
+      "demTiles": "data/cities/xuzhou/terrain/{z}/{x}/{y}.png",
+      "demMinZoom": 11,
+      "demMaxZoom": 13,
+      "amapCityCode": "320300",
+      "landmarks": [],
+      "foodContent": {
+        "city": "xuzhou",
+        "records": "data/cities/xuzhou/food-records.json",
+        "videoLibrary": "data/cities/xuzhou/video-library.json",
+        "videoAssets": "data/cities/xuzhou/video-library-assets.json",
+        "videoPosters": "data/cities/xuzhou/video-posters.json",
+        "sprite": "assets/food-concepts.jpg",
+        "roadNetwork": "data/cities/xuzhou/food-road-network.json"
+      },
+      "dataFiles": {
+        "index": "data/cities/xuzhou/roads-index.json",
+        "audit": "data/cities/xuzhou/data-audit.json",
+        "manifest": "data/cities/xuzhou/source-manifest.json",
+        "tileMetadata": "data/cities/xuzhou/tile-metadata.json",
+        "terrainManifest": "data/cities/xuzhou/terrain-manifest.json"
+      },
+      "status": "local-validation-only"
     }
   }
 }
