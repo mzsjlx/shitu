@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 1,
+  "city": "anshun",
+  "source": "Protomaps / OpenStreetMap",
+  "scope": "安顺西秀主城区及经开区（涵盖安顺古城、儒林路、顾府街好吃街、安顺文庙、虹山湖、民主路、中华东西南北路、南水路、南马广场、塔山广场、黄果树大街、安顺站与安顺西站）",
+  "bounds": [
+    105.86,
+    26.19,
+    106,
+    26.29
+  ],
+  "sourceZoom": 15,
+  "archiveBytes": 1366471,
+  "archiveHeader": {
+    "minZoom": 0,
+    "maxZoom": 15,
+    "bounds": [
+      105.86,
+      26.19,
+      106,
+      26.29
+    ]
+  },
+  "osmReplicationTime": "2026-11-30T04:00:00Z",
+  "counters": {
+    "requestedTiles": 154,
+    "presentTiles": 154,
+    "roadLineFragments": 757,
+    "namedRoadLineFragments": 293,
+    "unnamedRoadLineFragments": 464,
+    "nonRoadTransportFragmentsExcluded": 122,
+    "buildingPolygonFragments": 157,
+    "buildingFragmentsWithPositiveHeight": 3,
+    "buildingFragmentsWithoutPositiveHeight": 154,
+    "namedRoadGroups": 72
+  },
+  "roadClassCounts": {
+    "major_road": 394,
+    "minor_road": 227,
+    "path": 78,
+    "highway": 58
+  },
+  "checks": {
+    "finiteAndClippedSearchBoundsAndAnchors": true,
+    "everyRequestedTilePresent": true,
+    "roadFragmentsHaveNamedOrUnnamedCounts": true,
+    "buildingHeightCountsBalance": true
+  },
+  "samples": {
+    "儒林路": {
+      "exact": {
+        "id": "road:儒林路",
+        "class": "path",
+        "detail": "pedestrian",
+        "name": "儒林路",
+        "bounds": [
+          105.9307578,
+          26.2496893,
+          105.9318817,
+          26.2510437
+        ],
+        "center": [
+          105.9317234,
+          26.2499419
+        ],
+        "bridge": true,
+        "tunnel": false,
+        "bridgeFragments": 1,
+        "tunnelFragments": 0,
+        "segments": 2
+      },
+      "related": [
+        "儒林路"
+      ]
+    },
+    "顾府街": {
+      "exact": {
+        "id": "road:顾府街",
+        "class": "major_road",
+        "detail": "tertiary",
+        "name": "顾府街",
+        "bounds": [
+          105.9318817,
+          26.2456815,
+          105.9348428,
+          26.2496893
+        ],
+        "center": [
+          105.9326474,
+          26.2482495
+        ],
+        "bridge": false,
+        "tunnel": false,
+        "bridgeFragments": 0,
+        "tunnelFragments": 0,
+        "segments": 1
+      },
+      "related": [
+        "顾府街"
+      ]
+    },
+    "中华东路": {
+      "exact": {
+        "id": "road:中华东路",
+        "class": "major_road",
+        "detail": "secondary",
+        "name": "中华东路",
+        "bounds": [
+          105.9296635,
+          26.2488858,
+          105.9500107,
+          26.2545702
+        ],
+        "center": [
+          105.9338772,
+          26.2504495
+        ],
+        "bridge": false,
+        "tunnel": false,
+        "bridgeFragments": 0,
+        "tunnelFragments": 0,
+        "segments": 4
+      },
+      "related": [
+        "中华东路"
+      ]
+    },
+    "黄果树大街": {
+      "exact": {
+        "id": "road:黄果树大街",
+        "class": "major_road",
+        "detail": "trunk",
+        "name": "黄果树大街",
+        "bounds": [
+          105.930444,
+          26.2352355,
+          105.9463736,
+          26.2403624
+        ],
+        "center": [
+          105.9438108,
+          26.239945
+        ],
+        "bridge": false,
+        "tunnel": false,
+        "bridgeFragments": 0,
+        "tunnelFragments": 0,
+        "segments": 2
+      },
+      "related": [
+        "黄果树大街"
+      ]
+    }
+  },
+  "limitations": [
+    "All counts are z15 vector-tile fragments except namedRoadGroups; clipped duplicates are not deduplicated physical assets.",
+    "A positive source height is a supplied basemap height, not a claim of survey accuracy or explicit OSM height provenance.",
+    "Road intersection coordinates, bridge/tunnel/floor connectivity, access and turn restrictions are not validated by this index."
+  ]
+}

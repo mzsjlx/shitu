@@ -1,0 +1,210 @@
+{
+  "city": "anshun",
+  "verifiedAt": "2026-12-02T05:20:12Z",
+  "verifiedCommit": "4d9c5a6a428512aee0e5cb3f6c516c31f2a6fb50",
+  "scopeNote": "Full 14/14 Batch 2 Release assets verified via GitHub API paginated SHA256 digest & byte size (combined with Batch 1: 28/28 Release assets across 2 Releases); remote public download, local SHA256 re-hash, FFprobe H.264+AAC stream check, and isolated empty-dir media:import tested on 2 representative Batch 2 bundles (as-yimiwu 1 clip + as-louzhu 14 clips = 15 clips) — not claiming full 1.67 GiB Batch 2 or 4.09 GiB total re-download.",
+  "cleanMedialessBuild": {
+    "passed": true,
+    "anshunLocalClips": 0,
+    "anshunPosters": 128,
+    "globalPosters": 1474,
+    "mutatedTrackedFiles": 0,
+    "dataReviewPassed": "10/10",
+    "chromeSmokeCards": 53,
+    "chromeSmokePostersLoaded": true,
+    "chromeSmokeShowsPendingMediaHint": true,
+    "chromeSmokeErrors": 0,
+    "roadNetworkBytes": 545419,
+    "roadNetworkSHA256": "596b2ff0b19d09793087342827f8412dd89a956eb2c544de4888214ef563fbbd",
+    "roadNetworkCRLF": 0,
+    "roadManifestBytes": 891,
+    "roadManifestSHA256": "7289cd9fa9f1e424ac05b36e027d1c20b8b5d59349281eac56e3757a830e2afc",
+    "roadManifestCRLF": 0
+  },
+  "remoteDownloadedBundles": [
+    {
+      "sourceId": "as-yimiwu-7642360590023779810",
+      "name": "shitu-media-as-yimiwu-7642360590023779810-225ce1033f6f589e.zip",
+      "url": "https://github.com/mzsjlx/shitu/releases/download/media-2026-12-02-anshun-batch2/shitu-media-as-yimiwu-7642360590023779810-225ce1033f6f589e.zip",
+      "bytes": 74001575,
+      "sha256": "9fd404f20129a24af20182a0a1e55a272c2ff83cd48e20b87524b5e70293f447",
+      "clips": 1
+    },
+    {
+      "sourceId": "as-louzhu-7710452655571639718",
+      "name": "shitu-media-as-louzhu-7710452655571639718-ee5a4999153f7888.zip",
+      "url": "https://github.com/mzsjlx/shitu/releases/download/media-2026-12-02-anshun-batch2/shitu-media-as-louzhu-7710452655571639718-ee5a4999153f7888.zip",
+      "bytes": 149965326,
+      "sha256": "81ab1936af5299aecf37d3b1fdaeacffb55ecc0234bb061f2cd7b05e424490ba",
+      "clips": 14
+    }
+  ],
+  "firstIsolatedImport": [
+    {
+      "city": "anshun",
+      "sourceId": "as-yimiwu-7642360590023779810",
+      "clips": 1,
+      "newFiles": 3
+    },
+    {
+      "city": "anshun",
+      "sourceId": "as-louzhu-7710452655571639718",
+      "clips": 14,
+      "newFiles": 29
+    }
+  ],
+  "repeatIdempotentImport": [
+    {
+      "city": "anshun",
+      "sourceId": "as-yimiwu-7642360590023779810",
+      "clips": 1,
+      "newFiles": 0
+    },
+    {
+      "city": "anshun",
+      "sourceId": "as-louzhu-7710452655571639718",
+      "clips": 14,
+      "newFiles": 0
+    }
+  ],
+  "wrongCityRejected": true,
+  "corruptedArchiveRejected": true,
+  "ffprobeVerifiedClipsCount": 15,
+  "ffprobeClips": [
+    {
+      "segmentId": "as-yimiwu-taotaojiujiu",
+      "file": "as-yimiwu-taotaojiujiu-f190bab1818e2bab.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 91.32,
+      "expectedDuration": 91.32,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "as-louzhu-ansu",
+      "file": "as-louzhu-ansu-621cd26d2b0e70f6.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 6.8,
+      "expectedDuration": 6.8,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "as-louzhu-bailing",
+      "file": "as-louzhu-bailing-24a81e38a67908b1.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 9.2,
+      "expectedDuration": 9.2,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "as-louzhu-checheng",
+      "file": "as-louzhu-checheng-7d1f4d15020d2980.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 9.1,
+      "expectedDuration": 9.1,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "as-louzhu-hongqichang",
+      "file": "as-louzhu-hongqichang-f2309d4bc24e0b41.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 7.1,
+      "expectedDuration": 7.1,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "as-louzhu-jiayuntiancheng",
+      "file": "as-louzhu-jiayuntiancheng-d31d778e6c6ba5ca.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 15.0,
+      "expectedDuration": 15.0,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "as-louzhu-lazijiliuguan",
+      "file": "as-louzhu-lazijiliuguan-e5c24ef931f1694d.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 16.1,
+      "expectedDuration": 16.1,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "as-louzhu-nanshuilu",
+      "file": "as-louzhu-nanshuilu-ced3605c8c6deed8.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 6.4,
+      "expectedDuration": 6.4,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "as-louzhu-qingshuiwan",
+      "file": "as-louzhu-qingshuiwan-0fe194e2326546ed.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 7.7,
+      "expectedDuration": 7.7,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "as-louzhu-shixilu",
+      "file": "as-louzhu-shixilu-ed26b0c22a578fba.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 6.3,
+      "expectedDuration": 6.3,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "as-louzhu-tongmingchang",
+      "file": "as-louzhu-tongmingchang-09693bb1685b2a2c.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 7.7,
+      "expectedDuration": 7.7,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "as-louzhu-xinerzhong",
+      "file": "as-louzhu-xinerzhong-61ee5c13e42b0ce2.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 6.8,
+      "expectedDuration": 6.8,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "as-louzhu-xishuiguan",
+      "file": "as-louzhu-xishuiguan-6a5d53a470652944.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 6.7,
+      "expectedDuration": 6.7,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "as-louzhu-yizhongmenkou",
+      "file": "as-louzhu-yizhongmenkou-04c87d0f14fa899c.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 10.2,
+      "expectedDuration": 10.2,
+      "diffSeconds": 0.0
+    },
+    {
+      "segmentId": "as-louzhu-zhuzijie",
+      "file": "as-louzhu-zhuzijie-b2759dbe959d1e64.mp4",
+      "video": "h264",
+      "audio": "aac",
+      "duration": 5.2,
+      "expectedDuration": 5.2,
+      "diffSeconds": 0.0
+    }
+  ]
+}
