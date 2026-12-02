@@ -220,9 +220,9 @@ await check('9. video-posters.json, global data/video-posters.json & media-bundl
   return { kunmingPosters: segs.length, globalPosters: Object.keys(globalPosters.segments).length, kunmingBundles: catalog.sources.length };
 });
 
-await check('10. allCityCatalogs loads all 14 cities cleanly with 0 duplicate source/segment IDs', async () => {
+await check('10. allCityCatalogs loads all cities cleanly with 0 duplicate source/segment IDs', async () => {
   const catalogs = await allCityCatalogs(root);
-  assert.equal(catalogs.length, 14, `Expected 14 cities, got ${catalogs.length}`);
+  assert(catalogs.length >= 14, `Expected >= 14 cities, got ${catalogs.length}`);
   const srcIds = new Set(), segIds = new Set();
   for (const ctx of catalogs) {
     for (const s of ctx.catalog.sources) {

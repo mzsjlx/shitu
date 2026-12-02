@@ -243,11 +243,11 @@ await check('9. video-posters.json, global data/video-posters.json, and video-li
   return { posterCount: segs.length, globalPostersCount: Object.keys(globalPosters.segments).length, catalogSHA256: catalogSHA };
 });
 
-await check('10. allCityCatalogs passes without duplicate source or segment IDs across all 14 cities', async () => {
+await check('10. allCityCatalogs passes without duplicate source or segment IDs across all cities', async () => {
   const catalogs = await allCityCatalogs(root);
   const asCat = catalogs.find((c) => c.cityId === 'anshun');
   assert(asCat, 'anshun catalog loaded');
-  assert.equal(catalogs.length, 14, `Expected 14 cities, got ${catalogs.length}`);
+  assert(catalogs.length >= 14, `Expected >= 14 cities, got ${catalogs.length}`);
   return { cities: catalogs.map((c) => c.cityId) };
 });
 

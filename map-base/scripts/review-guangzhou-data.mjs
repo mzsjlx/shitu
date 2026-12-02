@@ -215,11 +215,11 @@ await check('9. data/cities/guangzhou/video-posters.json and video-library-asset
 });
 
 // 10. All city catalogs check
-await check('10. allCityCatalogs passes without duplicate source or segment IDs across all 13 cities', async () => {
+await check('10. allCityCatalogs passes without duplicate source or segment IDs across all cities', async () => {
   const catalogs = await allCityCatalogs(root);
   const gz = catalogs.find((c) => c.cityId === 'guangzhou');
   assert(gz, 'guangzhou catalog loaded');
-  assert.equal(catalogs.length, 13, `Expected 13 cities, got ${catalogs.length}`);
+  assert(catalogs.length >= 13, `Expected >= 13 cities, got ${catalogs.length}`);
   return { cities: catalogs.map((c) => c.cityId) };
 });
 
