@@ -1,5 +1,5 @@
-"""Verify Anshun 3D map, 27 on-map food cards, video popover ratio >= 2/3 across 4 viewports,
-real playback + strict retained-video audio-stop, 4-creator co-point switcher, on-road distance routing,
+"""Verify Anshun 3D map, 53 on-map food cards, video popover ratio >= 2/3 across 4 viewports,
+real playback + strict retained-video audio-stop, 6-creator co-point switcher, on-road distance routing,
 road search, video library search, standalone preview-anshun.html, and cross-city isolation."""
 import json
 import os
@@ -14,7 +14,7 @@ from playwright.sync_api import sync_playwright
 root = Path(__file__).resolve().parents[1]
 output_dir = Path(os.environ.get('SCREENSHOT_DIR', str(root / '../output/research/anshun/screenshots')))
 output_dir.mkdir(parents=True, exist_ok=True)
-report_path = Path(os.environ.get('REPORT_PATH', str(root / '../output/research/anshun/anshun-browser-qa-20261201.json')))
+report_path = Path(os.environ.get('REPORT_PATH', str(root / '../output/research/anshun/anshun-browser-qa-20261202.json')))
 report_path.parent.mkdir(parents=True, exist_ok=True)
 
 def find_free_preview_port():
@@ -136,17 +136,20 @@ try:
 
         page.wait_for_selector('.food-card', timeout=10000)
         card_count = page.locator('.food-card').count()
-        check('2. Exact 27 on-map food cards rendered for Anshun',
-              card_count == 27, {'cardCount': card_count})
+        check('2. Exact 53 on-map food cards rendered for Anshun',
+              card_count == 53, {'cardCount': card_count})
 
         card_names = page.evaluate("() => Array.from(document.querySelectorAll('.food-card strong')).map(el => el.textContent)")
-        check('3. Authentic Anshun shop names present across districts',
+        check('3. Authentic Anshun Batch 1 & Batch 2 shop names present across districts',
               any('何记裹卷' in n for n in card_names) and
               any('龙老太味全夺夺粉' in n for n in card_names) and
-              any('杨记牛杂' in n for n in card_names) and
-              any('黔府豆米火锅' in n for n in card_names) and
-              any('顺顺食堂' in n for n in card_names),
-              {'sampleNames': card_names[:10]})
+              any('杜记红祥破酥包' in n for n in card_names) and
+              any('林记甜品' in n for n in card_names) and
+              any('王敏小锅凉粉' in n for n in card_names) and
+              any('段记破酥包' in n for n in card_names) and
+              any('支记牛肉粉馆' in n for n in card_names) and
+              any('程汤圆' in n for n in card_names),
+              {'sampleNames': card_names[:10], 'totalCards': len(card_names)})
 
         open_first_visible_popover(page)
         check('4. Video popover opens on card click', page.locator('.food-inline-popover').is_visible())
@@ -222,7 +225,7 @@ try:
             check('7. Video play button visible', False)
             check('8. Retained video stop on Escape', False)
 
-        # 9. Four-creator co-point switcher (何记裹卷（小十字分店）)
+        # 9. Six-creator co-point switcher (何记裹卷（小十字分店）)
         multi = page.evaluate('''() => {
             const cards = Array.from(document.querySelectorAll('.food-card'));
             const target = cards.find(c => (c.textContent || '').includes('何记裹卷'));
@@ -231,7 +234,7 @@ try:
             const clips = Array.from(document.querySelectorAll('.food-popover-clip'));
             return { found: true, clipCount: clips.length, labels: clips.map(b => b.textContent.trim()) };
         }''')
-        if multi['found'] and multi['clipCount'] >= 4:
+        if multi['found'] and multi['clipCount'] >= 6:
             page.wait_for_selector('.food-inline-popover:not([hidden])', timeout=5000)
             if page.locator('.food-popover-play').is_visible():
                 page.locator('.food-popover-play').click()
@@ -265,12 +268,12 @@ try:
             }''')
             c1_adv = c1_t2['t'] - c1_t1['t']
             c2_adv = c2_t2['t'] - c2_t1['t']
-            check('9. Four-creator shop switcher (何记裹卷): creator1 plays & stops on switch, creator2 plays & stops on close',
+            check('9. Six-creator shop switcher (何记裹卷): creator1 plays & stops on switch, creator2 plays & stops on close',
                   bool(c1_adv >= 0.3 and not c1_t2['paused'] and c1_after['hasRef'] and c1_after['paused'] and not c1_after['hasSrc']
                        and c2_adv >= 0.3 and not c2_t2['paused'] and c2_after['hasRef'] and c2_after['paused'] and not c2_after['hasSrc']),
                   {'clipCount': multi['clipCount'], 'c1Adv': round(c1_adv, 3), 'c1After': c1_after, 'c2Adv': round(c2_adv, 3), 'c2After': c2_after})
         else:
-            check('9. Four-creator shop switcher (何记裹卷)', False, multi)
+            check('9. Six-creator shop switcher (何记裹卷)', False, multi)
 
         # 10. Trip planner straight-line <-> on-road distance toggle (3 real Anshun stops)
         added = page.evaluate('''() => {
@@ -322,8 +325,8 @@ try:
         page.fill('#video-library-search', '平坝')
         time.sleep(0.4)
         pingba = page.evaluate("() => Array.from(document.querySelectorAll('#video-library-grid .video-clip-card strong')).map(e => e.textContent.trim())")
-        check('11. Video library shows all 7 creators and search filters "平坝" (out-of-bounds retained honestly)',
-              bool(tab_count >= 7 and any('平坝红艳' in x for x in pingba)),
+        check('11. Video library shows all 14 creators and search filters "平坝" (out-of-bounds retained honestly)',
+              bool(tab_count >= 14 and any('平坝红艳' in x for x in pingba)),
               {'tabCount': tab_count, 'results': pingba})
         page.click('#video-library-close')
         page.evaluate("() => { const d = document.getElementById('food-pick-dialog'); if (d && d.open) d.close(); }")
@@ -345,7 +348,7 @@ try:
         check('12. Multi-city switching preserves Chongqing, Guangzhou & Anshun isolation with 0 wants leak',
               cq_state['name'] == '重庆' and cq_state['cards'] >= 70 and cq_state['wants'] == '0'
               and gz_state['name'] == '广州' and gz_state['cards'] == 60 and gz_state['wants'] == '0'
-              and as_state['name'] == '安顺' and as_state['cards'] == 27,
+              and as_state['name'] == '安顺' and as_state['cards'] == 53,
               {'cq': cq_state, 'gz': gz_state, 'as': as_state})
         ctx.close()
 
@@ -381,9 +384,9 @@ try:
         p_sa.goto(f"{base_url}/places-anshun.html", wait_until='networkidle', timeout=20000)
         places_text = p_sa.evaluate("() => document.body.innerText || ''")
         check('14. Standalone preview-anshun.html, videos-anshun.html & places-anshun.html render Anshun content',
-              sa_city == '安顺' and sa_cards == 27 and shot_sa.exists()
-              and '安顺' in videos_text and '盗月社食遇记' in videos_text and '重庆' not in videos_text[:200]
-              and '安顺' in places_text and '何记裹卷' in places_text,
+              sa_city == '安顺' and sa_cards == 53 and shot_sa.exists()
+              and '安顺' in videos_text and '盗月社食遇记' in videos_text and '大伟很忙' in videos_text and '重庆' not in videos_text[:200]
+              and '安顺' in places_text and '何记裹卷' in places_text and '林记甜品' in places_text,
               {'city': sa_city, 'cardCount': sa_cards, 'videosLen': len(videos_text), 'placesLen': len(places_text)})
         ctx_sa.close()
 

@@ -125,18 +125,18 @@ await check('7. food-road-router computes real Anshun A* routes and rejects out-
   return { hejiToLonglaotai: Math.round(r1.distanceMetres), qianfuToWumao: Math.round(r2.distanceMetres) };
 });
 
-await check('8. video-library.json, OSM integer anchors, 351/351 A* pairs, video-map-contexts, and media-bundles parity', async () => {
+await check('8. video-library.json, OSM integer anchors, 1378/1378 A* pairs, video-map-contexts, and media-bundles parity', async () => {
   const catalog = JSON.parse(await readFile(path.join(root, 'data/cities/anshun/video-library.json'), 'utf8'));
   const validated = validateVideoLibrary(catalog, 'anshun');
-  assert.equal(validated.sources.length, 7);
+  assert.equal(validated.sources.length, 14);
   const authors = new Set(validated.sources.map((s) => s.author));
-  assert.equal(authors.size, 7);
+  assert.equal(authors.size, 14);
 
   const ctx = JSON.parse(await readFile(path.join(root, 'data/cities/anshun/video-map-contexts.json'), 'utf8'));
   validateVideoMapContexts(ctx, validated, BOUNDS, 'anshun');
 
   const allSegments = validated.sources.flatMap((s) => s.segments);
-  assert.equal(allSegments.length, 59);
+  assert.equal(allSegments.length, 128);
 
   // Verify 2025 footageNote rule
   for (const src of validated.sources) {
@@ -151,20 +151,20 @@ await check('8. video-library.json, OSM integer anchors, 351/351 A* pairs, video
   }
 
   const groups = groupVideoPlaces(validated);
-  assert.equal(groups.length, 46, `Expected 46 deduped places, got ${groups.length}`);
+  assert.equal(groups.length, 92, `Expected 92 deduped places, got ${groups.length}`);
   const inBoundsGroups = groups.filter((g) => withinMapBounds(g.primary.segment, BOUNDS));
-  assert.equal(inBoundsGroups.length, 27, `Expected 27 on-map stops, got ${inBoundsGroups.length}`);
+  assert.equal(inBoundsGroups.length, 53, `Expected 53 on-map stops, got ${inBoundsGroups.length}`);
   const oobSegments = allSegments.filter((s) => s.coordinates !== null && !withinMapBounds(s, BOUNDS));
   assert.equal(oobSegments.length, 1, `Expected 1 out-of-bounds segment, got ${oobSegments.length}`);
   const unmappedSegments = allSegments.filter((s) => s.coordinates === null);
-  assert.equal(unmappedSegments.length, 18, `Expected 18 unlocated segments, got ${unmappedSegments.length}`);
+  assert.equal(unmappedSegments.length, 38, `Expected 38 unlocated segments, got ${unmappedSegments.length}`);
 
   const multiGroups = groups.filter((g) => g.clips.length >= 2);
   const threePlusGroups = groups.filter((g) => g.clips.length >= 3);
-  const fourGroups = groups.filter((g) => g.clips.length >= 4);
-  assert.equal(multiGroups.length, 8, `Expected 8 multi-creator places, got ${multiGroups.length}`);
-  assert.equal(threePlusGroups.length, 4, `Expected 4 three+-creator places, got ${threePlusGroups.length}`);
-  assert.equal(fourGroups.length, 1, `Expected 1 four-creator place, got ${fourGroups.length}`);
+  const sixGroups = groups.filter((g) => g.clips.length >= 6);
+  assert.equal(multiGroups.length, 17, `Expected 17 multi-creator places, got ${multiGroups.length}`);
+  assert.equal(threePlusGroups.length, 10, `Expected 10 three+-creator places, got ${threePlusGroups.length}`);
+  assert.equal(sixGroups.length, 1, `Expected 1 six-creator place, got ${sixGroups.length}`);
 
   const net = JSON.parse(await readFile(path.join(root, 'data/cities/anshun/food-road-network.json'), 'utf8'));
   const router = buildFoodRoadRouter(net);
@@ -193,11 +193,13 @@ await check('8. video-library.json, OSM integer anchors, 351/351 A* pairs, video
       pairCount++;
     }
   }
-  assert.equal(pairCount, 351);
+  assert.equal(pairCount, 1378);
 
   const bundles = JSON.parse(await readFile(path.join(root, 'data/media-bundles.json'), 'utf8'));
-  const rel = bundles.releases.find((r) => r.tag === 'media-2026-12-01-anshun');
-  assert(rel && rel.url.includes('/releases/tag/media-2026-12-01-anshun'), 'Anshun release entry present in media-bundles.json');
+  const rel1 = bundles.releases.find((r) => r.tag === 'media-2026-12-01-anshun');
+  const rel2 = bundles.releases.find((r) => r.tag === 'media-2026-12-02-anshun-batch2');
+  assert(rel1 && rel1.url.includes('/releases/tag/media-2026-12-01-anshun'), 'Anshun batch 1 release entry present in media-bundles.json');
+  assert(rel2 && rel2.url.includes('/releases/tag/media-2026-12-02-anshun-batch2'), 'Anshun batch 2 release entry present in media-bundles.json');
   for (const src of validated.sources) {
     const b = bundles.sources.find((item) => item.city === 'anshun' && item.sourceId === src.id);
     assert(b && b.clips === src.segments.length, `Bundle clips parity for ${src.id}`);
@@ -217,7 +219,7 @@ await check('8. video-library.json, OSM integer anchors, 351/351 A* pairs, video
   };
 });
 
-await check('9. video-posters.json, global data/video-posters.json, and video-library-assets.json match all 59 posters & catalogSHA256', async () => {
+await check('9. video-posters.json, global data/video-posters.json, and video-library-assets.json match all 128 posters & catalogSHA256', async () => {
   const catalogText = (await readFile(path.join(root, 'data/cities/anshun/video-library.json'), 'utf8')).replace(/\r\n/g, '\n');
   const catalogSHA = crypto.createHash('sha256').update(catalogText, 'utf8').digest('hex');
   const catalog = JSON.parse(catalogText);

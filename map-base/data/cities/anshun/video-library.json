@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "city": "anshun",
-  "updatedAt": "2026-12-01",
+  "updatedAt": "2026-12-02",
   "rights": {
     "status": "user-confirmed",
-    "note": "安顺第一批 7 条探店视频全部来自用户在 2026-12-01 会话中明确提供的抖音分享链接，严格按原片真实门头、字幕与音频切分，实拍原片封面并绑定原始 OSM 路网整型锚点；西秀主城范围外点位（平坝）保留真实坐标标 out-of-bounds，无街巷线索小店诚实设 coordinates: null 留视频库不造点。"
+    "note": "安顺第1批与第2批共14条探店视频全部来自用户在2026-12-01至2026-12-02会话中明确提供的抖音分享链接，严格按原片真实门头、字幕与音频精准切分，实拍原片封面并绑定原始OSM路网整型锚点；西秀主城范围外点位（平坝）保留真实坐标标 out-of-bounds，无街巷线索小店诚实设 coordinates: null 留视频库不造点。"
   },
   "sources": [
     {
@@ -389,17 +389,43 @@
         },
         {
           "id": "as-nidedachanzhu-moyimajuanfen",
-          "name": "莫姨妈卷粉",
-          "category": "安顺卷粉 / 夜市小吃",
-          "addressText": "贵州省安顺市西秀区老城片区（门头电话：18985707215，具体巷口待核实）",
+          "name": "莫姨妈卷粉（县府路口）",
+          "category": "安顺卷粉 / 剪粉夜市小吃",
+          "addressText": "贵州省安顺市西秀区县府路口（利美篷业旁，电话：18985707215）",
           "start": 148.3,
           "end": 173.1,
           "posterSecond": 157,
           "summary": "晚上六七点开门的隐藏巷口卷粉摊，现蒸卷粉过热水捞出拌入肉末、咸菜、花生与喷香辣椒油，爽滑入味两分钟光盘；巷口门牌被遮挡，留视频库。",
-          "coordinates": null,
-          "locationStatus": "unlocated",
+          "coordinates": [
+            105.9289,
+            26.2468
+          ],
+          "locationStatus": "approximate-planning",
           "routeEligible": false,
-          "amapCityCode": "520400"
+          "amapCityCode": "520400",
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区县府路口片区",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「莫姨妈卷粉 县府路口」红底门头（紧邻县府路口利美篷业）；采用开放地图道路【县府路】（OSM way 1186893165，节点 11023009482）作为街区近似参照，距参考道路节点约 61.5 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1186893165,
+              "name": "县府路",
+              "url": "https://www.openstreetmap.org/way/1186893165",
+              "nodeId": 11023009482,
+              "coordinates": [
+                105.9283991,
+                26.2464774
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 61.5
+            }
+          }
         },
         {
           "id": "as-nidedachanzhu-liujitese",
@@ -1363,16 +1389,16 @@
         },
         {
           "id": "as-jideanchifanluo-posubao",
-          "name": "安顺老字号破酥包（宏宇小区巷）",
-          "category": "三鲜破酥包 / 洗沙花卷",
-          "addressText": "贵州省安顺市西秀区中华南路宏宇小区小芳砂锅凉粉隔壁巷（电话：85354162，仅此一家无分店）",
+          "name": "杜记红祥破酥包（图书路口老店）",
+          "category": "三鲜破酥包 / 红糖洗沙花卷",
+          "addressText": "贵州省安顺市西秀区图书路与顾府街交叉口东北侧（韦记卤粉店旁，电话：13885354162 / 18385387825）",
           "start": 183.4,
           "end": 209.5,
           "posterSecond": 193,
           "summary": "小芳砂锅凉粉隔壁巷子排队三四十分钟的现包现蒸老字号破酥包，2.5元三鲜豆沙肉馅层次丰富，1.5元洗沙花卷老少皆宜。",
           "coordinates": [
-            105.93365,
-            26.24155
+            105.93245,
+            26.24715
           ],
           "locationStatus": "approximate-planning",
           "routeEligible": false,
@@ -1380,24 +1406,24 @@
           "amapCityCode": "520400",
           "planningLocation": {
             "accuracy": "approximate",
-            "label": "西秀区中华南路 / 宏宇小区巷口",
+            "label": "西秀区图书路口 / 顾府街交口",
             "basis": "video-signboard",
             "branchMatch": "exact",
-            "note": "原片实拍小芳砂锅凉粉隔壁巷「安顺老字号 仅此一家无分店」蒸笼与 85354162 价目牌；采用开放地图道路【中华南路】（OSM way 65253917，节点 663666939）作为街区近似参照，距参考道路节点约 29 米，出发前请核对营业时间。",
-            "reviewedOn": "2026-12-01",
+            "note": "原片实拍「杜记红祥破酥包」（电话 13885354162，紧邻图书路口老字号韦记卤粉店/冰粉冰浆店）；采用开放地图道路【顾府街】（OSM way 289490112，节点 11020803720）作为街区近似参照，距参考道路节点约 71.7 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
             "anchor": {
               "kind": "osm-way",
-              "id": 65253917,
-              "name": "中华南路",
-              "url": "https://www.openstreetmap.org/way/65253917",
-              "nodeId": 663666939,
+              "id": 289490112,
+              "name": "顾府街",
+              "url": "https://www.openstreetmap.org/way/289490112",
+              "nodeId": 11020803720,
               "coordinates": [
-                105.9334112,
-                26.241699
+                105.9331455,
+                26.247312
               ],
               "sourceDate": "2026-11-29",
               "method": "original-way-node",
-              "offsetMetres": 29
+              "offsetMetres": 71.7
             }
           }
         },
@@ -2007,6 +2033,2353 @@
             }
           },
           "footageNote": "原片发布于 2025-11-28（非今年拍摄），营业状态、价目与出摊点位请以到店最新为准（待确认）。"
+        }
+      ]
+    },
+    {
+      "id": "as-lvxingweilechi-7672707618523278769",
+      "author": "旅行为了吃",
+      "title": "贵州安顺狂吃2天！ 去兴义玩浆板的路上，路过安顺、都说有很多小吃，那我得去试试#美食判官已上线 #贵州 #安顺 #安顺美食 #烤小肠",
+      "url": "https://www.douyin.com/video/7672707618523278769",
+      "shareURL": "https://v.douyin.com/ehxxmiRaP1k/",
+      "publishedOn": "2026-08-11",
+      "durationSeconds": 206.87,
+      "sourceSHA256": "d21cb0c8f35cb53c8659528a1e6aea54ad6327a1f5ced74dffc3dc835ffd0286",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片实测安顺两天夜市与经典小吃真实感受：顾府街与儒林路古城夜市烤小肠、无名早市油炸粑稀饭与4元现炸葱油饼、林记甜品冲冲糕、糯米冰浆、多味裹卷与热门干拌面共 6 段（未露店名摊位诚实留视频库不造点）。",
+      "segments": [
+        {
+          "id": "as-lvxingweilechi-yeshi-kaoxiaochang",
+          "name": "顾府街与儒林路古城夜市（爆汁烤小肠）",
+          "category": "安顺夜市 / 爆汁烤小肠",
+          "addressText": "贵州省安顺市西秀区顾府街与儒林路古城夜市核心段（晚19:00后陆续出摊）",
+          "start": 16.7,
+          "end": 72.7,
+          "posterSecond": 69,
+          "summary": "实测顾府街与儒林路古城夜市（晚七点后摊位最全）：10元一份炭火/铁板爆汁烤小肠焦脆软糯，被博主列为夜市必尝红榜。",
+          "coordinates": [
+            105.93195,
+            26.24985
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区顾府街 / 儒林路古城夜市",
+            "basis": "video-address",
+            "branchMatch": "street-cluster",
+            "note": "原片口播明确指出夜市集中在顾府街与儒林路古城一带，标记核心夜市街区近似点；采用开放地图道路【中华东路】（OSM way 460418630，节点 11020579297）作为街区近似参照，距参考道路节点约 15.6 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 460418630,
+              "name": "中华东路",
+              "url": "https://www.openstreetmap.org/way/460418630",
+              "nodeId": 11020579297,
+              "coordinates": [
+                105.9320704,
+                26.2497605
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 15.6
+            }
+          }
+        },
+        {
+          "id": "as-lvxingweilechi-youzhaba-congyoubing",
+          "name": "安顺早市油炸粑稀饭与4元现炸葱油饼摊",
+          "category": "油炸粑稀饭 / 现炸葱油饼",
+          "addressText": null,
+          "start": 72.7,
+          "end": 102.9,
+          "posterSecond": 92,
+          "summary": "咸米糊配热油酥麻与糯米油炸粑，反倒是同摊位4元一个的现炸薄脆肉馅葱油饼大受好评登上红榜；原片未拍全店名门牌，留视频库。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "amapCityCode": "520400"
+        },
+        {
+          "id": "as-lvxingweilechi-linjitianpin",
+          "name": "林记甜品（儒林路百年老店）",
+          "category": "非遗冲冲糕 / 牛打滚 / 甜酒粑",
+          "addressText": "贵州省安顺市西秀区儒林路57号（始于1914年安顺百年甜品老字号）",
+          "start": 102.9,
+          "end": 130.1,
+          "posterSecond": 117,
+          "summary": "打卡安顺高热度甜品老店林记甜品10元冲冲糕（马蹄粉配玫瑰糖红糖芝麻与米糕），博主真实反馈对偏甜党仍稍甜腻。",
+          "coordinates": [
+            105.9311,
+            26.2506
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区儒林路 / 安顺古城历史街区",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「林记甜品 始于1914年」门头与百年简介牌，位于安顺古城儒林路57号；采用开放地图道路【儒林路】（OSM way 289490137，节点 9505151203）作为街区近似参照，距参考道路节点约 17.8 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 289490137,
+              "name": "儒林路",
+              "url": "https://www.openstreetmap.org/way/289490137",
+              "nodeId": 9505151203,
+              "coordinates": [
+                105.9312258,
+                26.2504867
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 17.8
+            }
+          },
+          "placeId": "as-daweihenmang-linjitianpin"
+        },
+        {
+          "id": "as-lvxingweilechi-bingjiang",
+          "name": "安顺糯米水果冰浆（芒果/黄瓜/草莓）",
+          "category": "糯米冰浆 / 街头甜品",
+          "addressText": null,
+          "start": 130.1,
+          "end": 160.9,
+          "posterSecond": 132,
+          "summary": "鲜果配冰块加糯米现打，推荐芒果与黄瓜口味并建议挑选出品绵密的路边现打冰浆摊；原片遮挡店名，留视频库。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "amapCityCode": "520400"
+        },
+        {
+          "id": "as-lvxingweilechi-guojuan",
+          "name": "安顺薄皮多味裹卷（番茄/红油/青椒）",
+          "category": "安顺裹卷 / 街头小吃",
+          "addressText": null,
+          "start": 160.9,
+          "end": 179.5,
+          "posterSecond": 171,
+          "summary": "15元一盒薄到透光的糯米皮裹萝卜丝、豆芽与海带，搭配番茄、红油、青椒多种酱料，清爽有嚼劲；未露招牌，留视频库。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "amapCityCode": "520400"
+        },
+        {
+          "id": "as-lvxingweilechi-mianguan",
+          "name": "安顺热门干拌面馆",
+          "category": "干拌面 / 安顺粉面",
+          "addressText": null,
+          "start": 179.5,
+          "end": 191.5,
+          "posterSecond": 185,
+          "summary": "重庆食客实测安顺高热度面馆干拌面，反馈辣椒偏向干辣风味、香味略轻；原片未露店招，留视频库。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "amapCityCode": "520400"
+        }
+      ]
+    },
+    {
+      "id": "as-yimiwu-7642360590023779810",
+      "author": "一米五🍖",
+      "title": "在贵州安顺吃一顿烧烤，两个人就花了54块钱?！#安顺 #烟火榜 #跟着烟火榜吃就对了 #安顺美食",
+      "url": "https://www.douyin.com/video/7642360590023779810",
+      "shareURL": "https://v.douyin.com/MNtiim2IWQ8/",
+      "publishedOn": "2026-05-21",
+      "durationSeconds": 101.36,
+      "sourceSHA256": "a84071b2d32126b7ff2c09a2d01cba039bd9a2402d1bfd02b68cde5c70e3b347",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片实拍安顺居民楼下炭火烧烤店「涛涛纠纠小肉串」红底价目牌（牛肉/牛筋/排骨/鸡皮/黄喉/甜肠等1元/串）及两人消费54元实付凭证；属无公开街道门牌居民楼小店，诚实留视频库并与第1批卷毛尼莫同店归并。",
+      "segments": [
+        {
+          "id": "as-yimiwu-taotaojiujiu",
+          "name": "涛涛纠纠烧烤店（一米五实探）",
+          "category": "安顺一元小肉串 / 夜市烧烤",
+          "addressText": "贵州省安顺市西秀区老城区居民楼下（与卷毛尼莫/新之助同店，原片未露具体街道门牌）",
+          "start": 10,
+          "end": 101.3,
+          "posterSecond": 35,
+          "summary": "居民楼下炭火旺、上菜快的1元小肉串烧烤店（牛肉、黄喉、小肠、板筋均1元/串），重麻辣鲜肉现烤，两人狂炫一大把仅花54元；与第1批卷毛尼莫同店，因无公开街道门牌均诚实留视频库。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "amapCityCode": "520400"
+        }
+      ]
+    },
+    {
+      "id": "as-xinzhizhudetianjiao-7697538120979320090",
+      "author": "新之助的甜椒🌶️",
+      "title": "去到别人吃腻的地方吃一天————安顺 #安顺美食 #安顺裹卷 #安顺破酥包 #抖音精选app美食录",
+      "url": "https://www.douyin.com/video/7697538120979320090",
+      "shareURL": "https://v.douyin.com/AzP6W2n5SAA/",
+      "publishedOn": "2026-10-17",
+      "durationSeconds": 361.12,
+      "sourceSHA256": "3d6b4cd9656c92c8087301c7058eb554362812fc3f774e5880df501384db5862",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片实拍安顺一日连吃11处美食，含杜记红祥破酥包（图书路口）、卢家超薄剪粉、宫鼎茶、熙春路老三中酱洋芋4处明确定位点位，涛涛纠纠小肉串（跨3博主归并）及6处未露门牌街头小店。",
+      "segments": [
+        {
+          "id": "as-xinzhizhudetianjiao-dujihongxiang",
+          "name": "杜记红祥破酥包（图书路口老店）",
+          "category": "三鲜破酥包 / 红糖洗沙花卷",
+          "addressText": "贵州省安顺市西秀区图书路与顾府街交叉口东北侧（韦记卤粉店旁，电话：13885354162 / 18385387825）",
+          "start": 5.5,
+          "end": 42.6,
+          "posterSecond": 20,
+          "summary": "图书路口大排长队的杜记红祥破酥包，外皮极薄暄软，打卡咸甜三鲜包、鲜肉包与层次分明的红糖花卷。",
+          "coordinates": [
+            105.93245,
+            26.24715
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区图书路口 / 顾府街交口",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「杜记红祥破酥包」（电话 13885354162，紧邻图书路口老字号韦记卤粉店/冰粉冰浆店）；采用开放地图道路【顾府街】（OSM way 289490112，节点 11020803720）作为街区近似参照，距参考道路节点约 71.7 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 289490112,
+              "name": "顾府街",
+              "url": "https://www.openstreetmap.org/way/289490112",
+              "nodeId": 11020803720,
+              "coordinates": [
+                105.9331455,
+                26.247312
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 71.7
+            }
+          },
+          "placeId": "as-jideanchifanluo-posubao"
+        },
+        {
+          "id": "as-xinzhizhudetianjiao-lujiajianfen",
+          "name": "卢家超薄剪粉小吃（顾府街总店）",
+          "category": "安顺超薄剪粉 / 街头小吃",
+          "addressText": "贵州省安顺市西秀区顾府街（三十年老店剪粉鼻祖总店）",
+          "start": 42.6,
+          "end": 65,
+          "posterSecond": 52,
+          "summary": "三十年老字号卢家超薄剪粉，现切晶莹薄粉皮配浓郁豆花肉末与喷香红油辣椒，酸辣爽滑。",
+          "coordinates": [
+            105.9328,
+            26.24825
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区顾府街中北段",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「卢家超薄剪粉小吃 三十年老店」门头，位于顾府街；采用开放地图道路【顾府街】（OSM way 289490112，节点 11081663210）作为街区近似参照，距参考道路节点约 21 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 289490112,
+              "name": "顾府街",
+              "url": "https://www.openstreetmap.org/way/289490112",
+              "nodeId": 11081663210,
+              "coordinates": [
+                105.9326067,
+                26.248325
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 21
+            }
+          },
+          "placeId": "as-jideanchifanluo-lujiajianfen"
+        },
+        {
+          "id": "as-xinzhizhudetianjiao-gongdingcha",
+          "name": "宫鼎茶（小十字顾府街店）",
+          "category": "安顺本土茶饮 / 牛油果冰沙",
+          "addressText": "贵州省安顺市西秀区小十字顾府街商圈（安顺本土现制茶饮）",
+          "start": 65,
+          "end": 86.5,
+          "posterSecond": 73,
+          "summary": "安顺本土必喝宫鼎茶，清凉果香解腻爽口，逛吃小十字随手来一杯。",
+          "coordinates": [
+            105.93215,
+            26.24945
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区小十字 / 顾府街入口",
+            "basis": "video-signboard",
+            "branchMatch": "district",
+            "note": "原片实拍小十字顾府街口「宫鼎茶」门头与果茶/牛油果系列；采用开放地图道路【中华西路】（OSM way 460418605，节点 11020579296）作为街区近似参照，距参考道路节点约 27.2 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 460418605,
+              "name": "中华西路",
+              "url": "https://www.openstreetmap.org/way/460418605",
+              "nodeId": 11020579296,
+              "coordinates": [
+                105.9321079,
+                26.2496921
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 27.2
+            }
+          },
+          "placeId": "as-juanmaonimo-gongdingcha"
+        },
+        {
+          "id": "as-xinzhizhudetianjiao-guojuan",
+          "name": "安顺二十年老字号大号豆皮裹卷",
+          "category": "安顺裹卷 / 豆皮裹卷",
+          "addressText": null,
+          "start": 86.5,
+          "end": 106.5,
+          "posterSecond": 90,
+          "summary": "二十年老店现包超大豆皮裹卷与经典米皮番茄裹卷，蔬菜裹满浓郁酸甜番茄酱汁；原片未拍全店名门牌，留视频库。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "amapCityCode": "520400"
+        },
+        {
+          "id": "as-xinzhizhudetianjiao-yanjichuanchuan",
+          "name": "安顺老街油炸串串与手工炸粑粑",
+          "category": "街头油炸串串 / 折耳根蘸水",
+          "addressText": null,
+          "start": 106.5,
+          "end": 148.5,
+          "posterSecond": 125,
+          "summary": "开了十余年的老巷油炸串串摊，现选现炸配灵魂秘制甜咸辣蘸水，越吃越停不下；原片门头字样不全，留视频库。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "amapCityCode": "520400"
+        },
+        {
+          "id": "as-xinzhizhudetianjiao-suanlayupian",
+          "name": "安顺清汤酸辣蘸水鱼片",
+          "category": "酸辣蘸水鱼 / 安顺江湖菜",
+          "addressText": null,
+          "start": 148.5,
+          "end": 186,
+          "posterSecond": 166,
+          "summary": "清汤现煮带皮脆爽鱼片，灵魂全在酸辣回甜的贵州秘制辣椒蘸水里；原片未露店招街道，留视频库。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "amapCityCode": "520400"
+        },
+        {
+          "id": "as-xinzhizhudetianjiao-bingjiang",
+          "name": "安顺街头黄瓜牛奶冰浆",
+          "category": "黄瓜牛奶冰浆 / 夜市甜品",
+          "addressText": null,
+          "start": 186,
+          "end": 215,
+          "posterSecond": 188,
+          "summary": "清新黄瓜香混着淡淡奶香的冰爽糯米冰浆，解辣解腻；夜景路边摊未露固定门牌，留视频库。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "amapCityCode": "520400"
+        },
+        {
+          "id": "as-xinzhizhudetianjiao-taotaojiujiu",
+          "name": "涛涛纠纠烧烤店（新之助实探）",
+          "category": "安顺一元小肉串 / 夜市烧烤",
+          "addressText": "贵州省安顺市西秀区老城区（原片实拍蓝底「纠纠小肉串」店招，与卷毛尼莫/一米五同店，未露街道门牌）",
+          "start": 215,
+          "end": 277,
+          "posterSecond": 224,
+          "summary": "1元一串肥瘦相间炭火小肉串，猛火不停翻烤不糊边，撒干辣椒面浇红油，小院坝烟火气十足；与第1批卷毛尼莫及一米五同店，无公开门牌诚实留视频库。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "amapCityCode": "520400"
+        },
+        {
+          "id": "as-xinzhizhudetianjiao-jikuaimian",
+          "name": "安顺干鸡块面（卤鸡面馆）",
+          "category": "干鸡块面 / 安顺粉面",
+          "addressText": null,
+          "start": 277,
+          "end": 308.4,
+          "posterSecond": 286,
+          "summary": "流水线般现煮的劲道干鸡块面，浓郁卤酱裹满面条配紧实大块辣子鸡，还可单买90元/只卤鸡与2元卤蛋；未露店名，留视频库。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "amapCityCode": "520400"
+        },
+        {
+          "id": "as-xinzhizhudetianjiao-xiaoguoliangfen",
+          "name": "安顺老巷砂锅小锅凉粉",
+          "category": "小锅凉粉 / 砂锅小吃",
+          "addressText": null,
+          "start": 308.4,
+          "end": 328.5,
+          "posterSecond": 314,
+          "summary": "滚烫浓稠汤底配宽粉条、粉糯洋芋块与肉末，微辣鲜香；原片未露店招，留视频库。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "amapCityCode": "520400"
+        },
+        {
+          "id": "as-xinzhizhudetianjiao-laosanzhongyangyu",
+          "name": "熙春路老三中酱洋芋摊",
+          "category": "酱洋芋 / 校园门口小吃",
+          "addressText": "贵州省安顺市西秀区熙春路老三中旁（程老六砂锅饭总店隔壁）",
+          "start": 328.5,
+          "end": 350,
+          "posterSecond": 339,
+          "summary": "熙春路老三中旁阿姨现炸酱洋芋，滚烫炸土豆块浸满糊辣椒与特调酸辣酱汁，外微脆内粉糯。",
+          "coordinates": [
+            105.9231,
+            26.2493
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区熙春路 / 老三中片区",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍红底招牌「...路老三中 酱洋芋」与相邻「程老六砂锅饭总店」，对应 OSM 安顺市第三高级中学与熙春路；采用开放地图道路【熙春路】（OSM way 289490151，节点 11020948324）作为街区近似参照，距参考道路节点约 103.9 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 289490151,
+              "name": "熙春路",
+              "url": "https://www.openstreetmap.org/way/289490151",
+              "nodeId": 11020948324,
+              "coordinates": [
+                105.9240135,
+                26.2497492
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 103.9
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "as-daweihenmang-7692047297638599962",
+      "author": "大伟很忙（走全国）",
+      "title": "打卡安顺九家必吃小吃，每家都很有特色。 #贵州美食#安顺美食#顾府街#小吃#大伟很忙",
+      "url": "https://www.douyin.com/video/7692047297638599962",
+      "shareURL": "https://v.douyin.com/iuNV60cBfKI/",
+      "publishedOn": "2026-10-03",
+      "durationSeconds": 557.5,
+      "sourceSHA256": "f446acf7256985eb0b57423d8a968a05227cddd3a2b5987c0fe65eabeb775925",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片系统打卡安顺十处小吃体验（西门口田记油炸粑稀饭、老城干鸡面、何记裹卷小十字分店、新桥罗记肉饼、原小十字烤脑花烤米皮、顾府街现榨刺梨汁、杜记红祥破酥包、安顺小舒冰粉冰浆、始于1914年林记甜品、古城夜市铁板烤小肠），9处明确在图、1处无店招留库。",
+      "segments": [
+        {
+          "id": "as-daweihenmang-tianjiyouzhaba",
+          "name": "西门口田记油炸粑稀饭（油炸鸡蛋糕）",
+          "category": "油炸粑稀饭 / 油炸鸡蛋糕",
+          "addressText": "贵州省安顺市西秀区西门口中华西路片区",
+          "start": 15.3,
+          "end": 78,
+          "posterSecond": 54,
+          "summary": "西门口田记早餐摊现炸糯米豆沙油炸粑配咸米糊稀饭与咸口油炸鸡蛋糕，配油辣椒与折耳根香气扑鼻。",
+          "coordinates": [
+            105.9267,
+            26.2473
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区西门口 / 中华西路",
+            "basis": "video-signboard",
+            "branchMatch": "district",
+            "note": "原片实拍红底黄字「西门口田记油炸粑」门头，位于老城西门口中华西路片区；采用开放地图道路【中华西路】（OSM way 460418635，节点 4560889969）作为街区近似参照，距参考道路节点约 13.8 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 460418635,
+              "name": "中华西路",
+              "url": "https://www.openstreetmap.org/way/460418635",
+              "nodeId": 4560889969,
+              "coordinates": [
+                105.9267098,
+                26.2474241
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 13.8
+            }
+          }
+        },
+        {
+          "id": "as-daweihenmang-ganjikuaimian",
+          "name": "安顺老城干鸡块面馆",
+          "category": "干鸡块面 / 安顺早餐",
+          "addressText": null,
+          "start": 78,
+          "end": 110.5,
+          "posterSecond": 92,
+          "summary": "本地人从小吃到大的正宗安顺干鸡面，面条筋道、鸡肉紧实卤酱香浓，越嚼越香；原片仅拍内景未露门头，留视频库。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "amapCityCode": "520400"
+        },
+        {
+          "id": "as-daweihenmang-hejiguojuan",
+          "name": "何记裹卷（小十字分店）",
+          "category": "安顺裹卷 / 街头小吃",
+          "addressText": "贵州省安顺市西秀区顾府街小十字（原七眼桥店分店，电话：13618533686 / 18892506523）",
+          "start": 110.5,
+          "end": 136.5,
+          "posterSecond": 128,
+          "summary": "15元一盒多口味现包薄米皮裹卷，冰凉爽口、每层馅料与酱汁层次丰富。",
+          "coordinates": [
+            105.93245,
+            26.24915
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区顾府街 / 小十字商圈",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「何记裹卷（小十字分店）」门头与电话 13618533686，位于顾府街小十字核心段；采用开放地图道路【中华西路】（OSM way 460418605，节点 11043104408）作为街区近似参照，距参考道路节点约 68.8 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 460418605,
+              "name": "中华西路",
+              "url": "https://www.openstreetmap.org/way/460418605",
+              "nodeId": 11043104408,
+              "coordinates": [
+                105.9321914,
+                26.2497239
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 68.8
+            }
+          },
+          "placeId": "as-aaaashenzaiganfan-hejiguojuan"
+        },
+        {
+          "id": "as-daweihenmang-luojiroubing",
+          "name": "老字号新桥罗记肉饼店",
+          "category": "现炸酥脆肉饼 / 顾府街小吃",
+          "addressText": "贵州省安顺市西秀区蒋衙街16号附1号（顾府街/小十字旁，四十年老店）",
+          "start": 136.5,
+          "end": 182,
+          "posterSecond": 161,
+          "summary": "四十余年老字号4元现炸肉饼，饼皮酥脆掉渣，加折耳根与香辣鲜肉馅让外地食客瞬间真香。",
+          "coordinates": [
+            105.93163,
+            26.24758
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区蒋衙街 / 顾府街旁",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「新桥罗记肉饼店 老字号」门头，对应蒋衙街16号附1号；采用开放地图道路【蒋衙街】（OSM way 1186574835，节点 11020803722）作为街区近似参照，距参考道路节点约 19.9 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1186574835,
+              "name": "蒋衙街",
+              "url": "https://www.openstreetmap.org/way/1186574835",
+              "nodeId": 11020803722,
+              "coordinates": [
+                105.9317611,
+                26.2474455
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 19.9
+            }
+          },
+          "placeId": "as-jideanchifanluo-luojiroubing"
+        },
+        {
+          "id": "as-daweihenmang-kaonaohua",
+          "name": "原小十字烤脑花烤米皮（十年老店）",
+          "category": "烤脑花 / 烤小肠 / 烤米皮",
+          "addressText": "贵州省安顺市西秀区中华东路原小十字商圈（电话：15117762870 / 15185436388）",
+          "start": 182,
+          "end": 236,
+          "posterSecond": 199,
+          "summary": "原小十字烤脑花与重油醋香小铁盘烤米皮双绝，蒜蓉折耳根脑花绵密鲜香、米皮软糯入味。",
+          "coordinates": [
+            105.9338,
+            26.24985
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区中华东路 / 原小十字商圈",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「原小十字 烤脑花烤米皮」门头与烤脑花/烤米皮；采用开放地图道路【footway】（OSM way 1189200454，节点 11042656338）作为街区近似参照，距参考道路节点约 9.9 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1189200454,
+              "name": "footway",
+              "url": "https://www.openstreetmap.org/way/1189200454",
+              "nodeId": 11042656338,
+              "coordinates": [
+                105.933896,
+                26.2498263
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 9.9
+            }
+          },
+          "placeId": "as-juanmaonimo-kaonaohua"
+        },
+        {
+          "id": "as-daweihenmang-cilizhi",
+          "name": "顾府街鲜榨刺梨汁摊",
+          "category": "鲜榨刺梨汁 / 顾府街饮品",
+          "addressText": "贵州省安顺市西秀区顾府街老街中段",
+          "start": 236,
+          "end": 255,
+          "posterSecond": 248,
+          "summary": "顾府街沿街10元现榨贵州特色维C之王鲜榨刺梨汁，酸甜清香瞬间解腻。",
+          "coordinates": [
+            105.93295,
+            26.24755
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区顾府街中段",
+            "basis": "video-address",
+            "branchMatch": "street-cluster",
+            "note": "原片行进于顾府街沿街打卡「维C之王鲜榨刺梨汁」摊位，标记顾府街街区近似点；采用开放地图道路【顾府街】（OSM way 289490112，节点 11020803723）作为街区近似参照，距参考道路节点约 27.2 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 289490112,
+              "name": "顾府街",
+              "url": "https://www.openstreetmap.org/way/289490112",
+              "nodeId": 11020803723,
+              "coordinates": [
+                105.9328916,
+                26.2477894
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 27.2
+            }
+          }
+        },
+        {
+          "id": "as-daweihenmang-dujihongxiang",
+          "name": "杜记红祥破酥包（图书路口老店）",
+          "category": "三鲜破酥包 / 红糖洗沙花卷",
+          "addressText": "贵州省安顺市西秀区图书路与顾府街交叉口东北侧（韦记卤粉店旁，电话：13885354162 / 18385387825）",
+          "start": 255,
+          "end": 297,
+          "posterSecond": 272,
+          "summary": "图书路口人气限购破酥包老店，热乎现蒸三鲜包咸甜肉馅混豆沙层次奇妙，豆沙包绵密不齁甜。",
+          "coordinates": [
+            105.93245,
+            26.24715
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区图书路口 / 顾府街交口",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「杜记红祥破酥包」（电话 13885354162，紧邻图书路口老字号韦记卤粉店/冰粉冰浆店）；采用开放地图道路【顾府街】（OSM way 289490112，节点 11020803720）作为街区近似参照，距参考道路节点约 71.7 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 289490112,
+              "name": "顾府街",
+              "url": "https://www.openstreetmap.org/way/289490112",
+              "nodeId": 11020803720,
+              "coordinates": [
+                105.9331455,
+                26.247312
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 71.7
+            }
+          },
+          "placeId": "as-jideanchifanluo-posubao"
+        },
+        {
+          "id": "as-daweihenmang-xiaoshubingfen",
+          "name": "安顺小舒冰粉冰浆（古城店）",
+          "category": "鲜果糯米冰浆 / 手工冰粉",
+          "addressText": "贵州省安顺市西秀区安顺古城历史文化街区北侧（近顾府街口）",
+          "start": 297,
+          "end": 347.5,
+          "posterSecond": 324,
+          "summary": "安顺古城旁人气爆棚的小舒冰粉冰浆，现打纯芒果鲜果冰浆绵密清凉，逛街解暑神器。",
+          "coordinates": [
+            105.9324,
+            26.2509
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区安顺古城北侧",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「小舒冰粉冰浆」门头及博主安顺一日游路线图第10站标注位置；采用开放地图道路【footway】（OSM way 418992885，节点 4191896925）作为街区近似参照，距参考道路节点约 53 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 418992885,
+              "name": "footway",
+              "url": "https://www.openstreetmap.org/way/418992885",
+              "nodeId": 4191896925,
+              "coordinates": [
+                105.9320984,
+                26.2512925
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 53
+            }
+          }
+        },
+        {
+          "id": "as-daweihenmang-linjitianpin",
+          "name": "林记甜品（儒林路百年老店）",
+          "category": "非遗冲冲糕 / 牛打滚 / 甜酒粑",
+          "addressText": "贵州省安顺市西秀区儒林路57号（始于1914年安顺百年甜品老字号）",
+          "start": 347.5,
+          "end": 506.5,
+          "posterSecond": 455,
+          "summary": "始于1914年清末民初的四代传承百年老字号林记甜品，一站打卡现冲非遗冲冲糕、红糖引子牛打滚、手工冰粉与醇香甜酒粑。",
+          "coordinates": [
+            105.9311,
+            26.2506
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区儒林路 / 安顺古城历史街区",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「林记甜品 始于1914年」门头与百年简介牌，位于安顺古城儒林路57号；采用开放地图道路【儒林路】（OSM way 289490137，节点 9505151203）作为街区近似参照，距参考道路节点约 17.8 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 289490137,
+              "name": "儒林路",
+              "url": "https://www.openstreetmap.org/way/289490137",
+              "nodeId": 9505151203,
+              "coordinates": [
+                105.9312258,
+                26.2504867
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 17.8
+            }
+          }
+        },
+        {
+          "id": "as-daweihenmang-kaoxiaochang",
+          "name": "安顺古城夜市铁板烤小肠摊",
+          "category": "铁板烤小肠 / 安顺古城夜市",
+          "addressText": "贵州省安顺市西秀区安顺古城历史文化街区夜市",
+          "start": 506.5,
+          "end": 548.5,
+          "posterSecond": 528,
+          "summary": "夜游安顺古城打卡铁板现烤爆汁小肠（20元中份配青椒圆葱炒制），外焦里嫩满口油香。",
+          "coordinates": [
+            105.93235,
+            26.25015
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区安顺古城夜市片区",
+            "basis": "video-address",
+            "branchMatch": "street-cluster",
+            "note": "原片离开林记甜品紧接打卡安顺古城夜市铁板烤小肠摊，标记古城夜市街区近似点；采用开放地图道路【中华东路】（OSM way 460418630，节点 11043104407）作为街区近似参照，距参考道路节点约 44 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 460418630,
+              "name": "中华东路",
+              "url": "https://www.openstreetmap.org/way/460418630",
+              "nodeId": 11043104407,
+              "coordinates": [
+                105.9321575,
+                26.2497935
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 44
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "as-louzhu-7710452655571639718",
+      "author": "娄主",
+      "title": "历时4个月整理4款16家糯米饭 历时四个月，全城搜罗各种口味的糯米饭，整理出16家，大致分为四类：酱油型、贞丰型、饼包型、白米型。酱油型是糯米饭用酱油和猪油拌过，自带老品种猪油拌饭的味道；贞丰型是一种特殊的存在，佐料与其他各种类型的糯米饭都不一样，只有：腌肉、莲花白、糊辣椒、榨菜颗、干萝卜丝，糯米的处理方法也不一样，糯米饭用大骨汤和猪油浸泡，肉香浓郁；饼包型是在基础款白米糯米饭上，外加了一个饼子包裹起来，非常抗饿，佐料上重点突出酸豇豆和飞酱，口感层次丰富；白米型是保留了糯米本身的味道，所以非常考验厨师的水平，佐料做的不好整体就会不好吃。#贵州美食 #安顺 #地方特色美食 #糯米饭",
+      "url": "https://www.douyin.com/video/7710452655571639718",
+      "shareURL": "https://v.douyin.com/s-afeeJjHaM/",
+      "publishedOn": "2026-11-22",
+      "durationSeconds": 123.64,
+      "sourceSHA256": "a50741e9849d1b323213d634c0cf6dab952e42d3c3b8ed9c5550881b22c91ba8",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片系统盘点安顺全城4大流派（酱油型、贞丰型、饼包型、白米/辣子鸡/卤味型）共16家糯米饭早点摊，按街区与流派切分14段：8处对应开放地图明确路名/地标（南水路、清水湾、竹子街、市西路、家运天城、西水关、车城、安顺一中门口）落为街区近似点，6处老厂区/乡镇/多义片区诚实留视频库不造点。",
+      "segments": [
+        {
+          "id": "as-louzhu-hongqichang",
+          "name": "红旗厂酱油糯米饭摊",
+          "category": "酱油型安顺糯米饭",
+          "addressText": null,
+          "start": 3.3,
+          "end": 10.4,
+          "posterSecond": 8,
+          "summary": "酱油猪油拌饭风味，搭配软糯爆浆洋芋，整体酱香浓郁；老厂区无公开精确门牌，留视频库。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "amapCityCode": "520400"
+        },
+        {
+          "id": "as-louzhu-xinerzhong",
+          "name": "新二中酱油糯米饭摊",
+          "category": "酱油型安顺糯米饭",
+          "addressText": null,
+          "start": 10.4,
+          "end": 17.2,
+          "posterSecond": 15,
+          "summary": "油辣椒香浓、配油蛋皮并可选加甜酱，整体属浓香型；新二中碧水路位于主城开放地图外沿暂未建节点，留视频库。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "amapCityCode": "520400"
+        },
+        {
+          "id": "as-louzhu-nanshuilu",
+          "name": "南水路酱油糯米饭摊",
+          "category": "酱油型安顺糯米饭",
+          "addressText": "贵州省安顺市西秀区南水路（早市糯米饭摊）",
+          "start": 17.2,
+          "end": 23.6,
+          "posterSecond": 22,
+          "summary": "南水路浓香酱油糯米饭，配酸萝卜、榨菜与喷香糟辣椒肉末，顺路必买。",
+          "coordinates": [
+            105.9355,
+            26.2421
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区南水路片区",
+            "basis": "video-address",
+            "branchMatch": "street-cluster",
+            "note": "原片字幕与口播明确标注「南水路」酱油型糯米饭，对应 OSM 南水路街区；采用开放地图道路【南水路】（OSM way 289888533，节点 2930471122）作为街区近似参照，距参考道路节点约 64.2 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 289888533,
+              "name": "南水路",
+              "url": "https://www.openstreetmap.org/way/289888533",
+              "nodeId": 2930471122,
+              "coordinates": [
+                105.9361255,
+                26.2419619
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 64.2
+            }
+          }
+        },
+        {
+          "id": "as-louzhu-qingshuiwan",
+          "name": "清水湾贞丰款糯米饭摊",
+          "category": "贞丰型安顺糯米饭",
+          "addressText": "贵州省安顺市西秀区清水湾片区（市府路附近）",
+          "start": 23.6,
+          "end": 31.3,
+          "posterSecond": 29,
+          "summary": "清水湾贞丰款糯米饭，大骨汤猪油浸糯米，佐料额外加入花生米与火腿肠，腌肉温和香润。",
+          "coordinates": [
+            105.9482,
+            26.2461
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区清水湾片区",
+            "basis": "video-address",
+            "branchMatch": "street-cluster",
+            "note": "原片口播明确位于「清水湾」，对应 OSM 清水湾小区街区；采用开放地图道路【residential】（OSM way 1187635720，节点 11028013747）作为街区近似参照，距参考道路节点约 102.5 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1187635720,
+              "name": "residential",
+              "url": "https://www.openstreetmap.org/way/1187635720",
+              "nodeId": 11028013747,
+              "coordinates": [
+                105.9478193,
+                26.2469564
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 102.5
+            }
+          }
+        },
+        {
+          "id": "as-louzhu-zhuzijie",
+          "name": "竹子街贞丰款糯米饭摊",
+          "category": "贞丰型安顺糯米饭",
+          "addressText": "贵州省安顺市西秀区竹子街",
+          "start": 31.3,
+          "end": 36.5,
+          "posterSecond": 34,
+          "summary": "竹子街贞丰款糯米饭，腌肉香嫩配清爽莲花白解腻，油香浓郁获博主推荐。",
+          "coordinates": [
+            105.9204,
+            26.2464
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区竹子街片区",
+            "basis": "video-address",
+            "branchMatch": "street-cluster",
+            "note": "原片字幕与口播明确标注「竹子街」，对应 OSM 竹子街；采用开放地图道路【竹子街】（OSM way 460418626，节点 4560888567）作为街区近似参照，距参考道路节点约 55.6 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 460418626,
+              "name": "竹子街",
+              "url": "https://www.openstreetmap.org/way/460418626",
+              "nodeId": 4560888567,
+              "coordinates": [
+                105.9198438,
+                26.2463718
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 55.6
+            }
+          }
+        },
+        {
+          "id": "as-louzhu-shixilu",
+          "name": "市西路贞丰款糯米饭摊",
+          "category": "贞丰型安顺糯米饭",
+          "addressText": "贵州省安顺市西秀区市西路",
+          "start": 36.5,
+          "end": 42.8,
+          "posterSecond": 40,
+          "summary": "市西路贞丰款糯米饭，腌肉品质极佳、糊辣椒喷香、油香味十足，获博主强推。",
+          "coordinates": [
+            105.9255,
+            26.2458
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区市西路片区",
+            "basis": "video-address",
+            "branchMatch": "street-cluster",
+            "note": "原片字幕与口播明确标注「市西路」，对应 OSM 市西路；采用开放地图道路【footway】（OSM way 1186596631，节点 11020992824）作为街区近似参照，距参考道路节点约 29.9 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1186596631,
+              "name": "footway",
+              "url": "https://www.openstreetmap.org/way/1186596631",
+              "nodeId": 11020992824,
+              "coordinates": [
+                105.92565,
+                26.2460331
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 29.9
+            }
+          }
+        },
+        {
+          "id": "as-louzhu-jiayuntiancheng",
+          "name": "家运天城饼包糯米饭（左右双摊）",
+          "category": "饼包型安顺糯米饭",
+          "addressText": "贵州省安顺市西秀区家运天城片区（伍家关路附近）",
+          "start": 42.8,
+          "end": 57.8,
+          "posterSecond": 49,
+          "summary": "家运天城左右相邻两家饼包糯米饭：右边饼子脆、辣椒酱浓量大管饱；左边饼子绵软、微酸飞酱层次细腻。",
+          "coordinates": [
+            105.9653,
+            26.2568
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区家运天城片区",
+            "basis": "video-address",
+            "branchMatch": "street-cluster",
+            "note": "原片字幕明确标注「前两家都在家运天城」，对应 OSM 家运天城片区；采用开放地图道路【service】（OSM way 814507260，节点 7608328042）作为街区近似参照，距参考道路节点约 7.6 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 814507260,
+              "name": "service",
+              "url": "https://www.openstreetmap.org/way/814507260",
+              "nodeId": 7608328042,
+              "coordinates": [
+                105.9653022,
+                26.2567321
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 7.6
+            }
+          }
+        },
+        {
+          "id": "as-louzhu-ansu",
+          "name": "安塑饼包糯米饭摊",
+          "category": "饼包型安顺糯米饭",
+          "addressText": null,
+          "start": 57.8,
+          "end": 64.6,
+          "posterSecond": 61,
+          "summary": "饼包糯米饭混搭贞丰款腌肉、糊辣椒与糍粑常用豆腐干，风味独特；老厂区片区未在开放地图落点，留视频库。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "amapCityCode": "520400"
+        },
+        {
+          "id": "as-louzhu-tongmingchang",
+          "name": "通明厂饼包糯米饭摊",
+          "category": "饼包型安顺糯米饭",
+          "addressText": null,
+          "start": 64.6,
+          "end": 72.3,
+          "posterSecond": 70,
+          "summary": "饼子软绵、糯米优质、包裹感极强，博主评价「除了远没毛病」；老厂区位置偏远未确核边界，留视频库。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "amapCityCode": "520400"
+        },
+        {
+          "id": "as-louzhu-xishuiguan",
+          "name": "西水关饼包糯米饭摊",
+          "category": "饼包型安顺糯米饭",
+          "addressText": "贵州省安顺市西秀区西水路西水关片区",
+          "start": 72.3,
+          "end": 79,
+          "posterSecond": 76,
+          "summary": "西水关饼包糯米饭，酸豇豆味道浓郁、饼子软绵包裹感强、饭量适中。",
+          "coordinates": [
+            105.922,
+            26.2509
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区西水关 / 西水路",
+            "basis": "video-address",
+            "branchMatch": "street-cluster",
+            "note": "原片大字标题明确标注「西水关」，对应 OSM 西水路西水关片区；采用开放地图道路【西水路】（OSM way 289490120，节点 2930471230）作为街区近似参照，距参考道路节点约 11.6 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 289490120,
+              "name": "西水路",
+              "url": "https://www.openstreetmap.org/way/289490120",
+              "nodeId": 2930471230,
+              "coordinates": [
+                105.9219916,
+                26.2507959
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 11.6
+            }
+          }
+        },
+        {
+          "id": "as-louzhu-checheng",
+          "name": "车城白米款糯米饭摊",
+          "category": "白米型安顺糯米饭",
+          "addressText": "贵州省安顺市西秀区车城片区（竹子街西侧车城北站附近）",
+          "start": 79,
+          "end": 88.1,
+          "posterSecond": 84,
+          "summary": "车城白米款糯米饭，半生熟脆洋芋配灵魂红油锁住所有配料，层次极其丰富。",
+          "coordinates": [
+            105.9188,
+            26.2466
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区车城片区",
+            "basis": "video-address",
+            "branchMatch": "street-cluster",
+            "note": "原片口播明确标注「车城」，对应 OSM 车城（北）公交站片区；采用开放地图道路【西航路】（OSM way 143090204，节点 1565864215）作为街区近似参照，距参考道路节点约 26 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 143090204,
+              "name": "西航路",
+              "url": "https://www.openstreetmap.org/way/143090204",
+              "nodeId": 1565864215,
+              "coordinates": [
+                105.9188294,
+                26.246368
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 26
+            }
+          }
+        },
+        {
+          "id": "as-louzhu-bailing",
+          "name": "百灵白米款糯米饭摊",
+          "category": "白米型安顺糯米饭",
+          "addressText": null,
+          "start": 88.1,
+          "end": 97.3,
+          "posterSecond": 94,
+          "summary": "原本以糍粑甜饼闻名、但白米糯米饭同样惊艳，酸辣与油香肉香结合淋漓尽致；安顺「百灵」含虹湖湾与西区药厂多处地标暂不臆测，留视频库。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "amapCityCode": "520400"
+        },
+        {
+          "id": "as-louzhu-lazijiliuguan",
+          "name": "盒装辣子鸡糯米饭（两家对比）",
+          "category": "辣子鸡型安顺糯米饭",
+          "addressText": null,
+          "start": 97.3,
+          "end": 113.4,
+          "posterSecond": 110,
+          "summary": "两家招牌辣子鸡配丸子、香肠与豆腐干的盒装糯米饭（可选酱油或白米），带花椒调味款更香获强推；具体片区口播较短未确核，留视频库。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "amapCityCode": "520400"
+        },
+        {
+          "id": "as-louzhu-yizhongmenkou",
+          "name": "安顺一中门口卤味糯米饭摊",
+          "category": "卤味型安顺糯米饭",
+          "addressText": "贵州省安顺市西秀区金匮街49号安顺市第一高级中学门口",
+          "start": 113.4,
+          "end": 123.6,
+          "posterSecond": 120,
+          "summary": "安顺一中门口卤味型糯米饭，配料极丰含豆腐干、榨菜与灵魂卤蛋卤水，获博主「确实推」高度评价。",
+          "coordinates": [
+            105.9275,
+            26.2545
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区金匮街 / 安顺一中门口",
+            "basis": "video-address",
+            "branchMatch": "street-cluster",
+            "note": "原片口播明确「一中门口」，对应 OSM 安顺市第一高级中学（金匮街49号）；采用开放地图道路【unclassified】（OSM way 1209849425，节点 11208626162）作为街区近似参照，距参考道路节点约 103.2 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1209849425,
+              "name": "unclassified",
+              "url": "https://www.openstreetmap.org/way/1209849425",
+              "nodeId": 11208626162,
+              "coordinates": [
+                105.9284109,
+                26.2549406
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 103.2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "as-niuyouguoderichang-7559993246340893952",
+      "author": "🥑牛油果的日常",
+      "title": "🌟挑战一天吃遍安顺1️⃣2️⃣家宝藏美食‼️ #安顺 #贵阳 #安顺美食 #安顺旅游 #在拍一种很新的vlog",
+      "url": "https://www.douyin.com/video/7559993246340893952",
+      "shareURL": "https://v.douyin.com/g1w6NRYAfY0/",
+      "publishedOn": "2025-10-12",
+      "durationSeconds": 166.03,
+      "sourceSHA256": "4d90dbacddfca762b5906b02f127e5b1474431068c28e994c70e0d64cfb76d07",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片自费实测安顺12家门店并附完整一日游路线图（159s），12家均有实拍门头与地图对应位置：程汤圆、王敏小锅凉粉、杜记红祥破酥包、宫鼎茶、新桥罗记肉饼店、卢家超薄剪粉、陈玲荞凉粉店、王记安顺裹卷、原小十字烤脑花烤米皮、小舒冰粉冰浆、龙老太味全夺夺粉、一杯莫停烤鸡；因原片发布于2025-10-12，全部12段均已补齐非今年拍摄提示。",
+      "segments": [
+        {
+          "id": "as-niuyouguoderichang-chengtangyuan",
+          "name": "程汤圆（小十字40年老字号）",
+          "category": "安顺手工汤圆 / 鸡肉汤圆",
+          "addressText": "贵州省安顺市西秀区小十字商业区（安顺第一家40年老字号）",
+          "start": 15.8,
+          "end": 27.1,
+          "posterSecond": 20,
+          "summary": "四十年老字号手工现包汤圆，11元三合一可一次尝遍引子、花生芝麻与鲜肉三种口味，糯叽叽满口香。",
+          "coordinates": [
+            105.93205,
+            26.24965
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区小十字商业区",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「程汤圆 小十字总店 / 安顺老字号」门头与牌匾；采用开放地图道路【中华西路】（OSM way 460418605，节点 11020579296）作为街区近似参照，距参考道路节点约 7.4 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 460418605,
+              "name": "中华西路",
+              "url": "https://www.openstreetmap.org/way/460418605",
+              "nodeId": 11020579296,
+              "coordinates": [
+                105.9321079,
+                26.2496921
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 7.4
+            }
+          },
+          "footageNote": "原片发布于 2025-10-12（非今年拍摄），营业状态、价目与出摊点位请以到店最新为准（待确认）。"
+        },
+        {
+          "id": "as-niuyouguoderichang-wangminliangfen",
+          "name": "王敏小锅凉粉（太和街店）",
+          "category": "砂锅小锅凉粉 / 街头小吃",
+          "addressText": "贵州省安顺市西秀区太和街45号正对面（原老六小，电话：14785838356 / 13595374108）",
+          "start": 27.1,
+          "end": 38.5,
+          "posterSecond": 32,
+          "summary": "太和街45号正对面人气砂锅小锅凉粉，12元一碗料满溢出，汤底浓郁带腐乳香、粉条顺滑Q弹又辣又香。",
+          "coordinates": [
+            105.93422,
+            26.24779
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区太和街 / 原老六小片区",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「王敏小锅凉粉 地址太和街45号正对面（原老六小）」门头及路线图第2站标注，对应 OSM 太和街；采用开放地图道路【太和街】（OSM way 1186574837，节点 11020803732）作为街区近似参照，距参考道路节点约 12.1 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1186574837,
+              "name": "太和街",
+              "url": "https://www.openstreetmap.org/way/1186574837",
+              "nodeId": 11020803732,
+              "coordinates": [
+                105.9343393,
+                26.2477688
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 12.1
+            }
+          },
+          "footageNote": "原片发布于 2025-10-12（非今年拍摄），营业状态、价目与出摊点位请以到店最新为准（待确认）。"
+        },
+        {
+          "id": "as-niuyouguoderichang-dujihongxiang",
+          "name": "杜记红祥破酥包（图书路口老店）",
+          "category": "三鲜破酥包 / 红糖洗沙花卷",
+          "addressText": "贵州省安顺市西秀区图书路与顾府街交叉口东北侧（韦记卤粉店旁，电话：13885354162 / 18385387825）",
+          "start": 38.5,
+          "end": 47.7,
+          "posterSecond": 44,
+          "summary": "排队一小时才买到的安顺排队王破酥包，2元一个红糖洗沙花卷层层酥软、甜香不腻。",
+          "coordinates": [
+            105.93245,
+            26.24715
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区图书路口 / 顾府街交口",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「杜记红祥破酥包」（电话 13885354162，紧邻图书路口老字号韦记卤粉店/冰粉冰浆店）；采用开放地图道路【顾府街】（OSM way 289490112，节点 11020803720）作为街区近似参照，距参考道路节点约 71.7 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 289490112,
+              "name": "顾府街",
+              "url": "https://www.openstreetmap.org/way/289490112",
+              "nodeId": 11020803720,
+              "coordinates": [
+                105.9331455,
+                26.247312
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 71.7
+            }
+          },
+          "placeId": "as-jideanchifanluo-posubao",
+          "footageNote": "原片发布于 2025-10-12（非今年拍摄），营业状态、价目与出摊点位请以到店最新为准（待确认）。"
+        },
+        {
+          "id": "as-niuyouguoderichang-gongdingcha",
+          "name": "宫鼎茶（小十字顾府街店）",
+          "category": "安顺本土茶饮 / 牛油果冰沙",
+          "addressText": "贵州省安顺市西秀区小十字顾府街商圈（安顺本土现制茶饮）",
+          "start": 47.7,
+          "end": 56.9,
+          "posterSecond": 50,
+          "summary": "被称作「安顺茶颜悦色」的拐角宫鼎茶，博主一天狂喝五杯，力推抹茶芭乐与猕猴桃果茶清爽解腻。",
+          "coordinates": [
+            105.93215,
+            26.24945
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区小十字 / 顾府街入口",
+            "basis": "video-signboard",
+            "branchMatch": "district",
+            "note": "原片实拍小十字顾府街口「宫鼎茶」门头与果茶/牛油果系列；采用开放地图道路【中华西路】（OSM way 460418605，节点 11020579296）作为街区近似参照，距参考道路节点约 27.2 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 460418605,
+              "name": "中华西路",
+              "url": "https://www.openstreetmap.org/way/460418605",
+              "nodeId": 11020579296,
+              "coordinates": [
+                105.9321079,
+                26.2496921
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 27.2
+            }
+          },
+          "placeId": "as-juanmaonimo-gongdingcha",
+          "footageNote": "原片发布于 2025-10-12（非今年拍摄），营业状态、价目与出摊点位请以到店最新为准（待确认）。"
+        },
+        {
+          "id": "as-niuyouguoderichang-luojiroubing",
+          "name": "老字号新桥罗记肉饼店",
+          "category": "现炸酥脆肉饼 / 顾府街小吃",
+          "addressText": "贵州省安顺市西秀区蒋衙街16号附1号（顾府街/小十字旁，四十年老店）",
+          "start": 56.9,
+          "end": 65.6,
+          "posterSecond": 60,
+          "summary": "四十多年老店只卖4元一个现炸肉饼，外皮酥脆掉渣，肉馅混胡椒花椒与折耳根咸香微麻。",
+          "coordinates": [
+            105.93163,
+            26.24758
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区蒋衙街 / 顾府街旁",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「新桥罗记肉饼店 老字号」门头，对应蒋衙街16号附1号；采用开放地图道路【蒋衙街】（OSM way 1186574835，节点 11020803722）作为街区近似参照，距参考道路节点约 19.9 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1186574835,
+              "name": "蒋衙街",
+              "url": "https://www.openstreetmap.org/way/1186574835",
+              "nodeId": 11020803722,
+              "coordinates": [
+                105.9317611,
+                26.2474455
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 19.9
+            }
+          },
+          "placeId": "as-jideanchifanluo-luojiroubing",
+          "footageNote": "原片发布于 2025-10-12（非今年拍摄），营业状态、价目与出摊点位请以到店最新为准（待确认）。"
+        },
+        {
+          "id": "as-niuyouguoderichang-lujiajianfen",
+          "name": "卢家超薄剪粉小吃（顾府街总店）",
+          "category": "安顺超薄剪粉 / 街头小吃",
+          "addressText": "贵州省安顺市西秀区顾府街（三十年老店剪粉鼻祖总店）",
+          "start": 65.6,
+          "end": 74.6,
+          "posterSecond": 70,
+          "summary": "肉饼店对面的卢家超薄剪粉，8元一碗超薄滑溜粉皮裹满肉末调料，麻辣鲜香极挂味。",
+          "coordinates": [
+            105.9328,
+            26.24825
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区顾府街中北段",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「卢家超薄剪粉小吃 三十年老店」门头，位于顾府街；采用开放地图道路【顾府街】（OSM way 289490112，节点 11081663210）作为街区近似参照，距参考道路节点约 21 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 289490112,
+              "name": "顾府街",
+              "url": "https://www.openstreetmap.org/way/289490112",
+              "nodeId": 11081663210,
+              "coordinates": [
+                105.9326067,
+                26.248325
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 21
+            }
+          },
+          "placeId": "as-jideanchifanluo-lujiajianfen",
+          "footageNote": "原片发布于 2025-10-12（非今年拍摄），营业状态、价目与出摊点位请以到店最新为准（待确认）。"
+        },
+        {
+          "id": "as-niuyouguoderichang-chenlingqiaoliangfen",
+          "name": "陈玲荞凉粉店（顾府街/古城店）",
+          "category": "手工荞凉粉 / 街头小吃",
+          "addressText": "贵州省安顺市西秀区安顺古城 / 顾府街蒋衙街片区",
+          "start": 74.6,
+          "end": 82.4,
+          "posterSecond": 78,
+          "summary": "顾府街旁陈玲特色荞凉粉店，7元一碗手工荞凉粉比普通凉粉更加筋道弹牙，偏咸香建议配果茶。",
+          "coordinates": [
+            105.9312,
+            26.2485
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区顾府街 / 蒋衙街旁",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「陈玲荞凉粉店」门头及159s路线图第5站标注位置；采用开放地图道路【中华北路】（OSM way 52068918，节点 1565864386）作为街区近似参照，距参考道路节点约 115.6 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 52068918,
+              "name": "中华北路",
+              "url": "https://www.openstreetmap.org/way/52068918",
+              "nodeId": 1565864386,
+              "coordinates": [
+                105.9300549,
+                26.2483382
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 115.6
+            }
+          },
+          "footageNote": "原片发布于 2025-10-12（非今年拍摄），营业状态、价目与出摊点位请以到店最新为准（待确认）。"
+        },
+        {
+          "id": "as-niuyouguoderichang-wangjiguojuan",
+          "name": "王记安顺裹卷（顾府街/古城店）",
+          "category": "安顺裹卷 / 多味香辣裹卷",
+          "addressText": "贵州省安顺市西秀区顾府街 / 安顺古城片区",
+          "start": 82.4,
+          "end": 92.7,
+          "posterSecond": 86,
+          "summary": "顾府街王记首家多味裹卷，15元一盒大米薄皮裹满脆爽小菜，酸甜咸香层层叠加满口夏日清爽。",
+          "coordinates": [
+            105.9315,
+            26.2508
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区安顺古城 / 顾府街北口",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「王记首家多味裹卷」红底门头及159s路线图第8站标注位置；采用开放地图道路【footway】（OSM way 418992885，节点 4191896916）作为街区近似参照，距参考道路节点约 28.3 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 418992885,
+              "name": "footway",
+              "url": "https://www.openstreetmap.org/way/418992885",
+              "nodeId": 4191896916,
+              "coordinates": [
+                105.9313289,
+                26.2510029
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 28.3
+            }
+          },
+          "footageNote": "原片发布于 2025-10-12（非今年拍摄），营业状态、价目与出摊点位请以到店最新为准（待确认）。"
+        },
+        {
+          "id": "as-niuyouguoderichang-kaonaohua",
+          "name": "原小十字烤脑花烤米皮（十年老店）",
+          "category": "烤脑花 / 烤小肠 / 烤米皮",
+          "addressText": "贵州省安顺市西秀区中华东路原小十字商圈（电话：15117762870 / 15185436388）",
+          "start": 92.7,
+          "end": 105.8,
+          "posterSecond": 97,
+          "summary": "原小十字烤脑花（15元/份入口即化零腥味）与焦香软糯炒米皮配贵州酸萝卜肉末双双惊艳。",
+          "coordinates": [
+            105.9338,
+            26.24985
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区中华东路 / 原小十字商圈",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「原小十字 烤脑花烤米皮」门头与烤脑花/烤米皮；采用开放地图道路【footway】（OSM way 1189200454，节点 11042656338）作为街区近似参照，距参考道路节点约 9.9 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1189200454,
+              "name": "footway",
+              "url": "https://www.openstreetmap.org/way/1189200454",
+              "nodeId": 11042656338,
+              "coordinates": [
+                105.933896,
+                26.2498263
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 9.9
+            }
+          },
+          "placeId": "as-juanmaonimo-kaonaohua",
+          "footageNote": "原片发布于 2025-10-12（非今年拍摄），营业状态、价目与出摊点位请以到店最新为准（待确认）。"
+        },
+        {
+          "id": "as-niuyouguoderichang-xiaoshubingfen",
+          "name": "安顺小舒冰粉冰浆（古城店）",
+          "category": "鲜果糯米冰浆 / 手工冰粉",
+          "addressText": "贵州省安顺市西秀区安顺古城历史文化街区北侧（近顾府街口）",
+          "start": 112.6,
+          "end": 120.6,
+          "posterSecond": 117,
+          "summary": "逛完安顺古城左转即达的老字号小舒冰浆，糯米配水果冰块现打，黄瓜清爽、芒果香甜。",
+          "coordinates": [
+            105.9324,
+            26.2509
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区安顺古城北侧",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「小舒冰粉冰浆」门头及博主安顺一日游路线图第10站标注位置；采用开放地图道路【footway】（OSM way 418992885，节点 4191896925）作为街区近似参照，距参考道路节点约 53 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 418992885,
+              "name": "footway",
+              "url": "https://www.openstreetmap.org/way/418992885",
+              "nodeId": 4191896925,
+              "coordinates": [
+                105.9320984,
+                26.2512925
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 53
+            }
+          },
+          "placeId": "as-daweihenmang-xiaoshubingfen",
+          "footageNote": "原片发布于 2025-10-12（非今年拍摄），营业状态、价目与出摊点位请以到店最新为准（待确认）。"
+        },
+        {
+          "id": "as-niuyouguoderichang-longlaotai",
+          "name": "龙老太味全夺夺粉（国际佳缘总店）",
+          "category": "夺夺粉火锅 / 酸汤小火锅",
+          "addressText": "贵州省安顺市西秀区黄果树大街凤缘路国际佳缘13栋1楼8号铺面（原七小三十年老店）",
+          "start": 120.6,
+          "end": 134.8,
+          "posterSecond": 125,
+          "summary": "龙老太味全夺夺粉总店，肉末蔬菜酸辣锅底配软哨与板筋越煮越香，最后舀汤盖饭幸福感拉满。",
+          "coordinates": [
+            105.94239,
+            26.24083
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区黄果树大街 / 国际佳缘",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「龙老太味全夺夺粉·原七小老店」门头，对应国际佳缘总店；采用开放地图道路【footway】（OSM way 1190636031，节点 11055138391）作为街区近似参照，距参考道路节点约 150.4 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1190636031,
+              "name": "footway",
+              "url": "https://www.openstreetmap.org/way/1190636031",
+              "nodeId": 11055138391,
+              "coordinates": [
+                105.9415586,
+                26.2397015
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 150.4
+            }
+          },
+          "placeId": "as-aaaashenzaiganfan-longlaotai",
+          "footageNote": "原片发布于 2025-10-12（非今年拍摄），营业状态、价目与出摊点位请以到店最新为准（待确认）。"
+        },
+        {
+          "id": "as-niuyouguoderichang-yibeimoting",
+          "name": "一杯莫停烤鸡（市府路店）",
+          "category": "现烤炭火烤鸡 / 宵夜烤肉",
+          "addressText": "贵州省安顺市西秀区市府路东侧（近清水湾）",
+          "start": 134.8,
+          "end": 154,
+          "posterSecond": 146,
+          "summary": "市府路低调宝藏炭火烤鸡店，半只鲜鸡78元现点现烤绝不预制，外皮焦脆滋滋冒油、内里鲜嫩多汁。",
+          "coordinates": [
+            105.9447,
+            26.2465
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区市府路东侧",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍绿底「一杯莫停」门头及159s高德路线图第12站市府路东侧标注，对应 OSM 市府路；采用开放地图道路【市府路】（OSM way 460418604，节点 2350955849）作为街区近似参照，距参考道路节点约 90.2 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 460418604,
+              "name": "市府路",
+              "url": "https://www.openstreetmap.org/way/460418604",
+              "nodeId": 2350955849,
+              "coordinates": [
+                105.9441994,
+                26.2471757
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 90.2
+            }
+          },
+          "footageNote": "原片发布于 2025-10-12（非今年拍摄），营业状态、价目与出摊点位请以到店最新为准（待确认）。"
+        }
+      ]
+    },
+    {
+      "id": "as-baibaiyizhimie-7703076933164762277",
+      "author": "白白一只咩🌈",
+      "title": "安顺48小时美食纯吃攻略！“吃商”极高！ #贵州美食推荐 #接地气的小吃 #安顺 #安顺美食 #美食攻略",
+      "url": "https://www.douyin.com/video/7703076933164762277",
+      "shareURL": "https://v.douyin.com/MWAuTeIPZD0/",
+      "publishedOn": "2026-11-01",
+      "durationSeconds": 205.15,
+      "sourceSHA256": "d769a631e82a2e8c9a868fdfebfdf87b8235e1d44b3a8b0c28cd191bdfd9ba4c",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片实拍安顺48小时纯吃15家小店，涵盖小翔干面、段记破酥包、杜记红祥破酥包、虹山湖早市口久源鹅肉粉面、屯滋味小十字店、黔府豆米火锅、县府路口老字号吴记油炸粑稀饭、支记牛肉粉馆、何记裹卷、宫鼎茶、旺客隆吴先生炸香蕉、县府路口莫姨妈卷粉、程汤圆共13处明确在图点位及2处无地址小摊。",
+      "segments": [
+        {
+          "id": "as-baibaiyizhimie-xiaoxiang",
+          "name": "小翔干拌面（中华南路店）",
+          "category": "干鸡面 / 碱水干拌面",
+          "addressText": "贵州省安顺市西秀区中华南路南段52号（近安顺火车站）",
+          "start": 10.2,
+          "end": 23.4,
+          "posterSecond": 15,
+          "summary": "中华南路路边树下坐满本地人的小翔干面，浓稠鸡汁配腌萝卜与干爽脆皮鸡肉，另配一碗鲜美鸡血汤解腻。",
+          "coordinates": [
+            105.9355,
+            26.2385
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区中华南路南段 / 近安顺站",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「小翔干面 中华南路」门头与路边树下就餐场景，对应中华南路南段52号；采用开放地图道路【中华南路】（OSM way 460418623，节点 10747644132）作为街区近似参照，距参考道路节点约 19.8 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 460418623,
+              "name": "中华南路",
+              "url": "https://www.openstreetmap.org/way/460418623",
+              "nodeId": 10747644132,
+              "coordinates": [
+                105.9353546,
+                26.238621
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 19.8
+            }
+          },
+          "placeId": "as-juanmaonimo-xiaoxiang"
+        },
+        {
+          "id": "as-baibaiyizhimie-duanjiposubao",
+          "name": "段记破酥包（段老太·中华北路店）",
+          "category": "三鲜破酥包 / 付油破酥包",
+          "addressText": "贵州省安顺市西秀区中华北路（近王若飞故居，鲜肉/三鲜2.5元、付油3元）",
+          "start": 23.4,
+          "end": 38.6,
+          "posterSecond": 30,
+          "summary": "中华北路段记段老太破酥包现包现蒸，面皮暄软：咸甜三鲜包（豆沙+鲜肉）与肥肉丁糖馅付油包香而不腻。",
+          "coordinates": [
+            105.9288,
+            26.2512
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区中华北路 / 王若飞故居附近",
+            "basis": "video-signboard",
+            "branchMatch": "district",
+            "note": "原片实拍「段记 段老太 安顺传统美食奖」红底门头与价目牌，对应中华北路王若飞故居附近门店；采用开放地图道路【footway】（OSM way 1451896752，节点 13315827847）作为街区近似参照，距参考道路节点约 35.1 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1451896752,
+              "name": "footway",
+              "url": "https://www.openstreetmap.org/way/1451896752",
+              "nodeId": 13315827847,
+              "coordinates": [
+                105.9289366,
+                26.2514911
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 35.1
+            }
+          }
+        },
+        {
+          "id": "as-baibaiyizhimie-dujihongxiang",
+          "name": "杜记红祥破酥包（图书路口老店）",
+          "category": "三鲜破酥包 / 红糖洗沙花卷",
+          "addressText": "贵州省安顺市西秀区图书路与顾府街交叉口东北侧（韦记卤粉店旁，电话：13885354162 / 18385387825）",
+          "start": 38.6,
+          "end": 45,
+          "posterSecond": 42,
+          "summary": "对比打卡限购的杜记红祥破酥包，馅料扎实浓郁，与段记各有拥趸。",
+          "coordinates": [
+            105.93245,
+            26.24715
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区图书路口 / 顾府街交口",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「杜记红祥破酥包」（电话 13885354162，紧邻图书路口老字号韦记卤粉店/冰粉冰浆店）；采用开放地图道路【顾府街】（OSM way 289490112，节点 11020803720）作为街区近似参照，距参考道路节点约 71.7 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 289490112,
+              "name": "顾府街",
+              "url": "https://www.openstreetmap.org/way/289490112",
+              "nodeId": 11020803720,
+              "coordinates": [
+                105.9331455,
+                26.247312
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 71.7
+            }
+          },
+          "placeId": "as-jideanchifanluo-posubao"
+        },
+        {
+          "id": "as-baibaiyizhimie-jiuyuaneroufen",
+          "name": "久源鹅肉粉面（虹山湖早市口）",
+          "category": "清汤鹅肉粉面 / 安顺早市",
+          "addressText": "贵州省安顺市西秀区虹山湖路早市门口附近",
+          "start": 63,
+          "end": 75,
+          "posterSecond": 67,
+          "summary": "逛完虹山湖早市顺路打卡门口的久源鹅肉粉面，清汤汤头极鲜、鹅肉嫩而不柴，配老板自腌小菜超解腻。",
+          "coordinates": [
+            105.9348,
+            26.2542
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区虹山湖路 / 虹山湖早市口",
+            "basis": "video-address",
+            "branchMatch": "district",
+            "note": "原片逛完虹山湖早市明确口播在早市门口吃「久源鹅肉粉面」，对应 OSM 虹山湖路早市片区；采用开放地图道路【footway】（OSM way 965322459，节点 8930178070）作为街区近似参照，距参考道路节点约 53.5 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 965322459,
+              "name": "footway",
+              "url": "https://www.openstreetmap.org/way/965322459",
+              "nodeId": 8930178070,
+              "coordinates": [
+                105.9346095,
+                26.2546496
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 53.5
+            }
+          }
+        },
+        {
+          "id": "as-baibaiyizhimie-tunziwei",
+          "name": "屯滋味·灌汤猪脚肥肠鸡（小十字店）",
+          "category": "屯堡灌汤猪脚 / 肥肠鸡酸汤锅",
+          "addressText": "贵州省安顺市西秀区小十字 / 顾府街片区（电话：0851-38889517）",
+          "start": 75,
+          "end": 93,
+          "posterSecond": 81,
+          "summary": "非遗美食传承人「屯滋味」红亮酸汤灌汤猪脚锅，炸猪皮吸饱酸汤如空气海绵一口爆汁，双拼肥肠鸡与免费红糖稀饭同样惊艳。",
+          "coordinates": [
+            105.9327,
+            26.2493
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区小十字 / 安顺古城片区",
+            "basis": "video-signboard",
+            "branchMatch": "district",
+            "note": "原片实拍餐具与菜单印字「屯滋味·非遗美食传承人」「（小十字）0851-38889517」，位于小十字片区；采用开放地图道路【中华西路】（OSM way 460418605，节点 11043104408）作为街区近似参照，距参考道路节点约 69.2 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 460418605,
+              "name": "中华西路",
+              "url": "https://www.openstreetmap.org/way/460418605",
+              "nodeId": 11043104408,
+              "coordinates": [
+                105.9321914,
+                26.2497239
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 69.2
+            }
+          }
+        },
+        {
+          "id": "as-baibaiyizhimie-zhachuan",
+          "name": "安顺街边炸串摊（炸豆芽/炸土豆）",
+          "category": "街头炸串 / 辣椒面小吃",
+          "addressText": null,
+          "start": 93,
+          "end": 103.8,
+          "posterSecond": 99,
+          "summary": "路边偶遇的特色油炸串串，少见的油炸豆芽焦香酥脆，搭配外脆里软炸土豆块撒辣椒面越吃越香；无店名地址，留视频库。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "amapCityCode": "520400"
+        },
+        {
+          "id": "as-baibaiyizhimie-qianfudoumi",
+          "name": "黔府豆米火锅野菜馆（南马店）",
+          "category": "豆米火锅 / 贵州野菜",
+          "addressText": "贵州省安顺市西秀区西航街道南马大道（江山路铺面附近，南马商圈）",
+          "start": 103.8,
+          "end": 116.6,
+          "posterSecond": 109,
+          "summary": "冲着满冷柜贵州野生蔬菜打卡黔府豆米火锅，酸汤豆米锅配猪脚腊肉肉丸，最后涮野菜清香解腻。",
+          "coordinates": [
+            105.9138,
+            26.2466
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区西航街道 / 南马大道商圈",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片实拍自助野菜冷柜与豆米火锅汤底，对应南马商圈黔府豆米火锅野菜馆；采用开放地图道路【西航路】（OSM way 374674237，节点 1565864321）作为街区近似参照，距参考道路节点约 56.4 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 374674237,
+              "name": "西航路",
+              "url": "https://www.openstreetmap.org/way/374674237",
+              "nodeId": 1565864321,
+              "coordinates": [
+                105.9132664,
+                26.2467668
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 56.4
+            }
+          },
+          "placeId": "as-juanmaonimo-qianfudoumi"
+        },
+        {
+          "id": "as-baibaiyizhimie-wujiyouzhaba",
+          "name": "老字号吴记油炸粑稀饭（县府路口）",
+          "category": "油炸粑稀饭 / 三十二年老字号",
+          "addressText": "贵州省安顺市西秀区县府路口（利美篷业旁，三十二年老店）",
+          "start": 116.6,
+          "end": 127.2,
+          "posterSecond": 123,
+          "summary": "央视与地方电视台多次上镜的三十二年老字号吴记油炸粑稀饭，现炸现切酥脆油炸粑蘸绵密米糊油而不腻。",
+          "coordinates": [
+            105.9287,
+            26.2466
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区县府路口",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「老字号吴记油炸粑稀饭 三十二年老店」门头及相邻县府路口「利美篷业」，对应 OSM 县府路；采用开放地图道路【县府路】（OSM way 1186893165，节点 11023009482）作为街区近似参照，距参考道路节点约 33 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1186893165,
+              "name": "县府路",
+              "url": "https://www.openstreetmap.org/way/1186893165",
+              "nodeId": 11023009482,
+              "coordinates": [
+                105.9283991,
+                26.2464774
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 33
+            }
+          }
+        },
+        {
+          "id": "as-baibaiyizhimie-zhijiniurofen",
+          "name": "支记牛肉粉馆（中华北路老大十字店）",
+          "category": "红烧牛肉粉 / 牛肉面",
+          "addressText": "贵州省安顺市西秀区中华北路老大十字（中国邮政储蓄银行安顺市分行旁，电话：1350853739...）",
+          "start": 127.2,
+          "end": 142.2,
+          "posterSecond": 132,
+          "summary": "中国邮政储蓄银行安顺市分行旁12元支记红烧牛肉粉/面，红油喷香、牛肉大块厚实，安顺本地粗鲜米粉爽滑筋道。",
+          "coordinates": [
+            105.93014,
+            26.24745
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区中华北路 / 老大十字",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「支记牛肉粉馆」红底门头紧邻「中国邮政储蓄银行安顺市分行」，对应中华北路老大十字；采用开放地图道路【中华北路】（OSM way 52068918，节点 9505098713）作为街区近似参照，距参考道路节点约 10.7 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 52068918,
+              "name": "中华北路",
+              "url": "https://www.openstreetmap.org/way/52068918",
+              "nodeId": 9505098713,
+              "coordinates": [
+                105.9302477,
+                26.2474536
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 10.7
+            }
+          }
+        },
+        {
+          "id": "as-baibaiyizhimie-hejiguojuan",
+          "name": "何记裹卷（小十字分店）",
+          "category": "安顺裹卷 / 街头小吃",
+          "addressText": "贵州省安顺市西秀区顾府街小十字（原七眼桥店分店，电话：13618533686 / 18892506523）",
+          "start": 142.2,
+          "end": 150.8,
+          "posterSecond": 146,
+          "summary": "小十字何记裹卷一盒多味拼装，薄透米皮卷满豆芽、海带丝与酸萝卜，一口一个清爽过瘾。",
+          "coordinates": [
+            105.93245,
+            26.24915
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区顾府街 / 小十字商圈",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「何记裹卷（小十字分店）」门头与电话 13618533686，位于顾府街小十字核心段；采用开放地图道路【中华西路】（OSM way 460418605，节点 11043104408）作为街区近似参照，距参考道路节点约 68.8 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 460418605,
+              "name": "中华西路",
+              "url": "https://www.openstreetmap.org/way/460418605",
+              "nodeId": 11043104408,
+              "coordinates": [
+                105.9321914,
+                26.2497239
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 68.8
+            }
+          },
+          "placeId": "as-aaaashenzaiganfan-hejiguojuan"
+        },
+        {
+          "id": "as-baibaiyizhimie-gongdingcha",
+          "name": "宫鼎茶（小十字顾府街店）",
+          "category": "安顺本土茶饮 / 牛油果冰沙",
+          "addressText": "贵州省安顺市西秀区小十字顾府街商圈（安顺本土现制茶饮）",
+          "start": 150.8,
+          "end": 157.8,
+          "posterSecond": 154,
+          "summary": "何记裹卷隔壁宫鼎茶，打卡苹果牛油果与细腻浓郁的抹茶土芭乐。",
+          "coordinates": [
+            105.93215,
+            26.24945
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区小十字 / 顾府街入口",
+            "basis": "video-signboard",
+            "branchMatch": "district",
+            "note": "原片实拍小十字顾府街口「宫鼎茶」门头与果茶/牛油果系列；采用开放地图道路【中华西路】（OSM way 460418605，节点 11020579296）作为街区近似参照，距参考道路节点约 27.2 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 460418605,
+              "name": "中华西路",
+              "url": "https://www.openstreetmap.org/way/460418605",
+              "nodeId": 11020579296,
+              "coordinates": [
+                105.9321079,
+                26.2496921
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 27.2
+            }
+          },
+          "placeId": "as-juanmaonimo-gongdingcha"
+        },
+        {
+          "id": "as-baibaiyizhimie-wuxiansheng",
+          "name": "旺客隆吴先生油炸小吃（炸香蕉）",
+          "category": "玫瑰糖炸香蕉 / 街边油炸小吃",
+          "addressText": "贵州省安顺市西秀区蒋衙街/图书路新大十字旺客隆旁（三十年老店，电话：18934433661）",
+          "start": 157.8,
+          "end": 170.8,
+          "posterSecond": 164,
+          "summary": "三十年老店招牌玫瑰糖炸香蕉，外脆里糯、清甜玫瑰酱恰到好处不甜腻。",
+          "coordinates": [
+            105.9313,
+            26.24665
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区图书路 / 新大十字旺客隆旁",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「旺客隆吴先生油炸小吃 三十年老店」门头与 18934433661 电话；采用开放地图道路【中华北路】（OSM way 52068918，节点 1565864228）作为街区近似参照，距参考道路节点约 91 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 52068918,
+              "name": "中华北路",
+              "url": "https://www.openstreetmap.org/way/52068918",
+              "nodeId": 1565864228,
+              "coordinates": [
+                105.9304116,
+                26.2464634
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 91
+            }
+          },
+          "placeId": "as-nidedachanzhu-wuxiansheng"
+        },
+        {
+          "id": "as-baibaiyizhimie-moyimajuanfen",
+          "name": "莫姨妈卷粉（县府路口）",
+          "category": "安顺卷粉 / 剪粉夜市小吃",
+          "addressText": "贵州省安顺市西秀区县府路口（利美篷业旁，电话：18985707215）",
+          "start": 170.8,
+          "end": 185.2,
+          "posterSecond": 178,
+          "summary": "县府路口莫姨妈剪粉开水现烫超薄挂汁，拌辣椒肉末顺滑鲜香，再配卤味大鸡爪与豆干子超满足。",
+          "coordinates": [
+            105.9289,
+            26.2468
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区县府路口片区",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「莫姨妈卷粉 县府路口」红底门头（紧邻县府路口利美篷业）；采用开放地图道路【县府路】（OSM way 1186893165，节点 11023009482）作为街区近似参照，距参考道路节点约 61.5 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1186893165,
+              "name": "县府路",
+              "url": "https://www.openstreetmap.org/way/1186893165",
+              "nodeId": 11023009482,
+              "coordinates": [
+                105.9283991,
+                26.2464774
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 61.5
+            }
+          },
+          "placeId": "as-nidedachanzhu-moyimajuanfen"
+        },
+        {
+          "id": "as-baibaiyizhimie-chengtangyuan",
+          "name": "程汤圆（小十字40年老字号）",
+          "category": "安顺手工汤圆 / 鸡肉汤圆",
+          "addressText": "贵州省安顺市西秀区小十字商业区（安顺第一家40年老字号）",
+          "start": 185.2,
+          "end": 195.2,
+          "posterSecond": 189,
+          "summary": "四十年老字号程汤圆直接冲鲜肉、引子糖与付油花生三拼，外皮软度刚好、内馅扎实。",
+          "coordinates": [
+            105.93205,
+            26.24965
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "amapCityCode": "520400",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西秀区小十字商业区",
+            "basis": "video-signboard",
+            "branchMatch": "exact",
+            "note": "原片实拍「程汤圆 小十字总店 / 安顺老字号」门头与牌匾；采用开放地图道路【中华西路】（OSM way 460418605，节点 11020579296）作为街区近似参照，距参考道路节点约 7.4 米，出发前请核对营业时间。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 460418605,
+              "name": "中华西路",
+              "url": "https://www.openstreetmap.org/way/460418605",
+              "nodeId": 11020579296,
+              "coordinates": [
+                105.9321079,
+                26.2496921
+              ],
+              "sourceDate": "2026-11-29",
+              "method": "original-way-node",
+              "offsetMetres": 7.4
+            }
+          },
+          "placeId": "as-niuyouguoderichang-chengtangyuan"
+        },
+        {
+          "id": "as-baibaiyizhimie-changlaichangwang",
+          "name": "肠来肠往烤小肠",
+          "category": "安顺烤小肠 / 夜市烧烤",
+          "addressText": null,
+          "start": 195.2,
+          "end": 203.6,
+          "posterSecond": 200,
+          "summary": "胜在高性价比的安顺烤小肠排档，三十多元烤肉配免费糖水小食；原片未露街道门牌，留视频库。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "amapCityCode": "520400"
         }
       ]
     }
