@@ -1,3 +1,13 @@
+## 2026-12-01 南昌（`nanchang`）四/五期扩充完成（20 来源 / 18 作者 / 96 片段 / 51 在图点 / 16 跨博主归并，更新 PR #16）
+
+在 `codex/city-nanchang-prep` 三期基础上连续响应用户新交的四期 4 条（`老王在中国`、`特别乌啦啦`、`芋泥脑袋不装了`、`达哥在上海`）与五期 5 条（`嘴馋小迟`、`寻味中国`、`TC在中国` 大士院/小柴米篇、`密子君`、`朱孝天`）共 9 条抖音探店链接（其中 2024/2025 年老片 `老王在中国`、`特别乌啦啦`、`达哥在上海`、`密子君`、`朱孝天` 均已补齐 `footageNote`）。全库现含 **20 作品 / 18 独立作者 / 96 段 H.264+AAC 切片 / 69 处去重地点 / 51 处在图美食点（77 段在图切片，16 处跨博主归并，如`小罗子汤店` 5 博主、`老南昌白糖糕` 4 博主、`无矾鸡蛋油条` 4 博主、`堂瓦里`/`杨大娘粽子`/`秦胖子肉陀`/`江鹰包行` 各 3 博主）/ 2 段范围外（`熊庆彬小锅小灶` 2 博主合并）/ 17 段无明确门店街巷线索诚实标 `coordinates: null` / `unlocated`**。
+
+- **公开 Release 与远端导入核验**：
+  - 新增四期 [media-2026-11-30-nanchang-batch4](https://github.com/mzsjlx/shitu/releases/tag/media-2026-11-30-nanchang-batch4)（ID `462986669`，分页核实 **8/8 附件（4 ZIP + 4 `.zip.json`，ZIP 共 `853,248,264` 字节）全部 `uploaded`**、0 `starter`，其中 `达哥`、`老王` 按 `FOODCITY_CRF=28` 压制）。
+  - 新增五期 [media-2026-11-30-nanchang-batch5](https://github.com/mzsjlx/shitu/releases/tag/media-2026-11-30-nanchang-batch5)（ID `463293693`，分页核实 **10/10 附件（5 ZIP + 5 `.zip.json`，ZIP 共 `1,383,352,806` 字节）全部 `uploaded`**、0 `starter`，单包均 `< 1 GiB`）。
+  - 以上四/五期共 18 个附件服务端 `sha256` digest 与 `map-base/data/media-bundles.json`（全库 `367` 条 / 南昌 `20` 条 / `16` 个 Release）100% 一致；并实际从远端 Release 抽样下载四期 `nc-yuninaodai-7661458422240394929`（`39,140,287` B）与五期 `nc-xunweizhongguo-7602642016060722438`（`76,131,042` B），在隔离无 `.local` 临时目录实测首轮 `media:import`（各 `clips: 1, newFiles: 3`）与重复导入（`newFiles: 0`）。
+- **验证与构建范围**：无 `.local` 媒体干净构建通过（10 城 `1,109` 张封面 0 丢失）；`review-nanchang-data.mjs --require-bundles` **8/8 PASS**；`review-nanchang-browser.py` **19/19 PASS**（含 `老南昌白糖糕（大士院）` 4 博主同店切换播放停音、`1440/390/320/736` 四视口与跨城零串台；本机已安装全部 96 段切片实测通过）。详见 [南昌四五期交付记录](output/research/nanchang/nanchang-delivery-20261201.md) 与 [PR #16](https://github.com/mzsjlx/shitu/pull/16)。
+
 ## 2026-11-29 南昌（`nanchang`）三期扩充完成（11 来源 / 10 作者 / 73 片段 / 45 在图点 / 12 跨博主归并，更新 PR #16）
 
 在 `codex/city-nanchang-prep` 二期基础上响应用户新交的 4 条抖音链接：其中 1 条（`番茄酱酱.` `PaORScuD060`）跳转指向首期已录入原片 `7620293280337585536` 已自动去重跳过，新增其余 3 作品（`不爱做攻略的兔老师`、`演员王迅` 下水路篇、`日食记`；2025 年老片全量 12 段均已补 `footageNote`）。全库现含 **11 作品 / 10 独立作者 / 73 段 H.264+AAC 切片 / 59 处去重地点 / 45 处在图美食点（58 段在图切片，12 处跨博主归并）/ 2 段范围外（`熊庆彬小锅小灶` 2 博主合并）/ 13 段无明确门店街巷线索诚实标 `coordinates: null` / `unlocated`**。
