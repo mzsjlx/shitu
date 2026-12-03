@@ -1,10 +1,10 @@
 {
   "schemaVersion": 1,
   "city": "nanchang",
-  "updatedAt": "2026-12-02",
+  "updatedAt": "2026-12-03",
   "rights": {
     "status": "user-confirmed",
-    "note": "一至五期20条与六期新增3条（2026-12-02）共23条南昌探店视频均由用户提供抖音分享链接，仅整理所给作品，保留原作者、原页及发布日期（另1条同批次链接因实拍于景德镇已核实剔除，不混入南昌图面）；原片与切分MP4留.local，封面及公开索引随库提交。"
+    "note": "一至六期23条与七期新增3条（2026-12-03）共26条南昌探店视频均由用户提供抖音分享链接，仅整理所给作品，保留原作者、原页及发布日期（另批六1条景德镇作品已核实剔除）；原片与切分MP4留.local，封面及公开索引随库提交。"
   },
   "sources": [
     {
@@ -4109,6 +4109,384 @@
               "sourceDate": "2026-11-25",
               "method": "original-way-node",
               "nodeId": 2266683563
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "nc-zhangyufei-7536061318390910260",
+      "author": "章余飞不是章鱼飞",
+      "title": "南昌美食合集1！拌粉/烧烤/江西菜... #南昌美食 #美食合集 #美食vlog",
+      "url": "https://www.douyin.com/video/7536061318390910260",
+      "shareURL": "https://v.douyin.com/QwqPY1OdmVo/",
+      "publishedOn": "2025-08-08",
+      "durationSeconds": 366.920998,
+      "sourceSHA256": "eadea340fc09a325597eaaff249f6fbd9e3ad2460ecbbf786f28585488788d11",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2025-08-08旧作（全4段含footageNote），实拍秦胖子肉陀良心店（10s门头）、打平伙·鲜辣小炒红谷滩第一街区店（98s汉昀/洪城商管旁红牌门面）、又一家烧烤红谷店（194s门头及红谷桌垫）与春字号·乡野江西菜万寿宫店（284s招牌与筷架）。",
+      "segments": [
+        {
+          "id": "nc-zhangyufei-qinpangzi",
+          "placeId": "nc-yizhikaizi-qinpangzi",
+          "name": "秦胖子肉陀良心店（石头街店）",
+          "category": "拌粉 / 瓦罐汤",
+          "addressText": "江西省南昌市西湖区石头街108号",
+          "start": 9,
+          "end": 97,
+          "posterSecond": 46,
+          "summary": "3.5元拌粉配5元皮蛋肉饼汤（另加卤猪耳牛肉拼盘），顺滑香辣极具老南昌风味。",
+          "coordinates": [
+            115.8878,
+            28.6701
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西湖区石头街 108 号",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片10s实拍“秦胖子肉陀良心店”门头，与一支凯子、达哥在上海、寻味中国同店归并。",
+            "reviewedOn": "2026-12-03",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 217611078,
+              "name": "石头街",
+              "url": "https://www.openstreetmap.org/way/217611078",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2310682003
+            }
+          },
+          "footageNote": "原片发布于 2025-08-08，为 2025 年盛夏逛吃南昌实拍合集影像。"
+        },
+        {
+          "id": "nc-zhangyufei-dapinghuo",
+          "placeId": "nc-xiaomoyu-dapinghuo",
+          "name": "打平伙·鲜辣小炒（红谷滩店）",
+          "category": "赣菜 / 江西小炒",
+          "addressText": "江西省南昌市红谷滩区江报路499巷第一街区（近秋水广场）",
+          "start": 98,
+          "end": 193,
+          "posterSecond": 122,
+          "summary": "南昌排队王鲜辣小炒：入口即化酱香大鸡脚、特辣绝味牛蛙、蘸汁油浸鱼与蟹脚捞粉，配免费绿豆汤与冰棍。",
+          "coordinates": [
+            115.8601,
+            28.6953
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "红谷滩区江报路 499 巷第一街区",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片98s实拍“打平伙 鲜辣小炒”红牌及邻侧“汉昀 / 洪城商管”大厦，确认归并至红谷滩江报路499巷第一街区店。",
+            "reviewedOn": "2026-12-03",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 230539657,
+              "name": "江报路499巷",
+              "url": "https://www.openstreetmap.org/way/230539657",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2390364018
+            }
+          },
+          "footageNote": "原片发布于 2025-08-08，为 2025 年盛夏逛吃南昌实拍合集影像。"
+        },
+        {
+          "id": "nc-zhangyufei-youyijia",
+          "name": "又一家烧烤（红谷店）",
+          "category": "烧烤 / 夜宵",
+          "addressText": "江西省南昌市红谷滩区怡园路与凤凰中大道交叉口（凤凰中大道899号名门世家西门）",
+          "start": 194,
+          "end": 283,
+          "posterSecond": 204,
+          "summary": "11年老牌烧烤：肥厚胶质卤烤大鸡脚、包井冈山烟笋五花肉、奶香豆豆牛油、双椒皮蛋、梅干菜掌中宝及不辣气锅芋头。",
+          "coordinates": [
+            115.8391,
+            28.686
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "红谷滩区怡园路 × 凤凰中大道（红谷店）",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片194s实拍“又一家烧烤”双层夜景门头、202s桌垫印“红谷…”，核对公开地址为红谷滩区怡园路与凤凰中大道交汇处名门世家西门。",
+            "reviewedOn": "2026-12-03",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 206695803,
+              "name": "怡园路",
+              "url": "https://www.openstreetmap.org/way/206695803",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 3724007130
+            }
+          },
+          "footageNote": "原片发布于 2025-08-08，为 2025 年盛夏逛吃南昌实拍合集影像。"
+        },
+        {
+          "id": "nc-zhangyufei-chunzihao",
+          "placeId": "nc-yizhikaizi-chunzihao",
+          "name": "春字号·乡野江西菜（万寿宫店）",
+          "category": "赣菜 / 老字号",
+          "addressText": "江西省南昌市西湖区万寿宫历史文化街区C5栋",
+          "start": 284,
+          "end": 366,
+          "posterSecond": 320,
+          "summary": "万寿宫30多年微辣友好赣菜：无刺微辣油浸黄鱼、软烂脱骨梅干菜烧鸡脚、猪油外酥内糯白糖糕与荷包蛋烧牛腩。",
+          "coordinates": [
+            115.8834,
+            28.6769
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西湖区万寿宫历史文化街区 C5 栋",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片284s万寿宫街区实拍“春字号·乡野江西菜”竖招，与一支凯子、小魔鱼同店归并。",
+            "reviewedOn": "2026-12-03",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 172659226,
+              "name": "翠花街",
+              "url": "https://www.openstreetmap.org/way/172659226",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 8434248520
+            }
+          },
+          "footageNote": "原片发布于 2025-08-08，为 2025 年盛夏逛吃南昌实拍合集影像。"
+        }
+      ]
+    },
+    {
+      "id": "nc-huangqiguai-7675001763715741044",
+      "author": "黄奇怪",
+      "title": "我去！南昌好吃的“民间米其林”果然都藏在居民楼里…#南昌美食 #展示菜系",
+      "url": "https://www.douyin.com/video/7675001763715741044",
+      "shareURL": "https://v.douyin.com/RSKRmC-SmA4/",
+      "publishedOn": "2026-08-17",
+      "durationSeconds": 15.222222,
+      "sourceSHA256": "2de516a57f9ad1bca333ecb834a65b202f0347ca3b767840523b9094c2291558",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "15秒实拍居民楼院内夜宵菜品展示，全程未出现门店招牌、路牌或门牌线索，按真实原则标为unlocated。",
+      "segments": [
+        {
+          "id": "nc-huangqiguai-juminlouyexiao",
+          "name": "居民楼夜宵私房菜（铁板八爪鱼/捞汁海鲜）",
+          "category": "夜宵 / 私房大排档",
+          "addressText": "视频未标注固定街区或具体门牌（居民楼院内摆桌夜宵）",
+          "start": 0,
+          "end": 15,
+          "posterSecond": 10,
+          "summary": "居民楼院落现出铁板八爪鱼、鸡腰生蚝、酱板鸭牛蛙、捞汁荔枝三文鱼、捞汁海灵菇与凉拌西瓜皮。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84"
+        }
+      ]
+    },
+    {
+      "id": "nc-chizigululu-7690520147135663370",
+      "author": "迟子咕噜噜",
+      "title": "24小时逛吃南昌！挑战不吃网红店！ 全是本地人都怕倒闭的私藏小店！#南昌美食 #长长长假美食判官  #江西百味一次带走 #昌大南号 #昌大南号特产 #我的假期生活图鉴 #我的长长长假",
+      "url": "https://www.douyin.com/video/7690520147135663370",
+      "shareURL": "https://v.douyin.com/N4bXa3bBm40/",
+      "publishedOn": "2026-09-28",
+      "durationSeconds": 360.72,
+      "sourceSHA256": "4b83f216b9e667a6b0748981d17c09b6b5bab7dc7e2adc5b10ab5aa065f515c8",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "原片打卡7处：其中下午1点半美味肉饼（62s门头电话15088622706）、昌大南号（164s万寿宫街区对面门头归并）、老字号百味水煮（220s“羊子街”蓝路牌下店招）、春洪猪血店（290s“春洪猪血店”红牌/300s《春洪猪血店赋》）定位确凿；其余3处社区老摊无固定店招或路牌诚实标unlocated。",
+      "segments": [
+        {
+          "id": "nc-chizigululu-laowubianli",
+          "name": "社区老式拌粉瓦罐汤（老五便利旁）",
+          "category": "拌粉 / 瓦罐汤",
+          "addressText": "视频可见邻店“老五…”标牌与价目墙，本铺未露明确店名及路牌",
+          "start": 8,
+          "end": 61,
+          "posterSecond": 24,
+          "summary": "2.5元老式拌粉配4元熬炖6小时皮蛋肉饼汤、1.5元现炸糖果白糖糕与袋装热豆浆。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84"
+        },
+        {
+          "id": "nc-chizigululu-xiawuyidianban",
+          "name": "下午1点半美味肉饼（翠苑路店）",
+          "category": "烧饼 / 肉饼",
+          "addressText": "江西省南昌市红谷滩区翠苑路（地铁翠苑路站旁）",
+          "start": 62,
+          "end": 83,
+          "posterSecond": 72,
+          "summary": "现点现包、300度高温炭炉烤出薄透爆汁小烧饼（香葱小肉与梅干菜馅）。",
+          "coordinates": [
+            115.8418,
+            28.6758
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "红谷滩区翠苑路（地铁翠苑路站旁）",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片62-64s清晰拍摄“下午1点半”门头及价目表电话 15088622706，核对门店位于红谷滩区翠苑路。",
+            "reviewedOn": "2026-12-03",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 229566652,
+              "name": "翠苑路",
+              "url": "https://www.openstreetmap.org/way/229566652",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 2381408554
+            }
+          }
+        },
+        {
+          "id": "nc-chizigululu-haohaochifan",
+          "name": "社区小炒馆（文…社区对面待核）",
+          "category": "赣菜 / 社区小炒",
+          "addressText": "视频对面见“文…社区”门牌但本铺未拍到明确店招与完整路牌",
+          "start": 84,
+          "end": 163,
+          "posterSecond": 116,
+          "summary": "现写小本点单社区馆子：酥骨香辣小金蛙、整茄不断刀功夫盘龙茄子与洋葱爆炒黄牛肉。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84"
+        },
+        {
+          "id": "nc-chizigululu-changdananhao",
+          "placeId": "nc-tulaoshi-changdananhao",
+          "name": "昌大南号·江西特产（万寿宫店）",
+          "category": "伴手礼 / 江西特产",
+          "addressText": "江西省南昌市西湖区中山路（万寿宫历史文化街区对面）",
+          "start": 164,
+          "end": 177,
+          "posterSecond": 164,
+          "summary": "饭后逛中山路昌大南号伴手礼集合店，选购手撕酱鸭、酒糟鱼、齐云山南酸枣与九江茶饼。",
+          "coordinates": [
+            115.8832,
+            28.6788
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西湖区中山路（万寿宫对面）",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片164s实拍“昌大南号·老南昌土特产”整栋门店，与不爱做攻略的兔老师同店归并。",
+            "reviewedOn": "2026-12-03",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 116599963,
+              "name": "中山路",
+              "url": "https://www.openstreetmap.org/way/116599963",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 1835415643
+            }
+          }
+        },
+        {
+          "id": "nc-chizigululu-shuijiu",
+          "name": "巷弄原浆水酒铺（10元/斤）",
+          "category": "水酒 / 本地米酿",
+          "addressText": "视频实拍玻璃柜“水酒/原浆/老酒”但无明确店招及路牌",
+          "start": 178,
+          "end": 217,
+          "posterSecond": 184,
+          "summary": "1元一碗清甜冰水酒配花生米与原浆试饮，地道“见风倒”后劲体验。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84"
+        },
+        {
+          "id": "nc-chizigululu-baiweishuizhu",
+          "name": "老字号百味水煮（羊子街店）",
+          "category": "水煮 / 老字号",
+          "addressText": "江西省南昌市西湖区羊子街（羊子街路牌下转角老店）",
+          "start": 218,
+          "end": 289,
+          "posterSecond": 240,
+          "summary": "近30年中草药汤底老水煮：心肺、肥肠结、大鸡脚、红烧肉丸与吸汁“八宝”脚板。",
+          "coordinates": [
+            115.8916,
+            28.6781
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西湖区羊子街（老字号百味水煮）",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片220s清晰拍摄转角“老字号 百味水煮”店招与蓝底“羊子街”路牌，228s墙面价目表印“百味水煮 二十年老店”。",
+            "reviewedOn": "2026-12-03",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 217395776,
+              "name": "羊子街",
+              "url": "https://www.openstreetmap.org/way/217395776",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 8313591580
+            }
+          }
+        },
+        {
+          "id": "nc-chizigululu-chunhong",
+          "name": "春洪猪血店（包家巷店）",
+          "category": "猪血粉 / 炒粉夜宵",
+          "addressText": "江西省南昌市西湖区包家巷89号",
+          "start": 290,
+          "end": 360,
+          "posterSecond": 298,
+          "summary": "三代传承50年老店：果冻般嫩滑白胡椒猪血粉、吸汤蜂窝大油泡与猛火锅气肉丝炒粉（25元夜宵）。",
+          "coordinates": [
+            115.8842,
+            28.6863
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西湖区包家巷 89 号",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片290s实拍“春洪猪血店 五十年老字号”红招与300s《春洪猪血店赋》，公开地址位于西湖区包家巷89号。",
+            "reviewedOn": "2026-12-03",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 231335584,
+              "name": "包家巷",
+              "url": "https://www.openstreetmap.org/way/231335584",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 13037247535
             }
           }
         }
