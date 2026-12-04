@@ -1,0 +1,312 @@
+{
+  "city": "nanchang",
+  "verifiedAt": "2026-12-04 16:33:52",
+  "previewUrl": "http://127.0.0.1:8799",
+  "total": 19,
+  "passed": 19,
+  "checks": [
+    {
+      "name": "1. Map readiness signal and Nanchang title",
+      "passed": true,
+      "details": {
+        "title": "食途 · 南昌地图",
+        "statusText": "南昌地图已展开"
+      }
+    },
+    {
+      "name": "2. Nanchang renders 80 on-map food cards",
+      "passed": true,
+      "details": {
+        "cardCount": 80
+      }
+    },
+    {
+      "name": "3. Authentic Nanchang shop names visible across Batches 1-9",
+      "passed": true,
+      "details": {
+        "sample": [
+          "小罗子汤店（大士院总店）",
+          "老南昌白糖糕（大士院）",
+          "安安酥油烧饼（大士院）",
+          "福顺记油条包麻糍（大士院）",
+          "无矾鸡蛋油条（大士院）",
+          "江鹰包行（大士院店）",
+          "江西老清汤（大士院）",
+          "民德路茶馆",
+          "大头壳烧烤（船山路/万寿宫店）",
+          "杨大娘粽子（带子街店）"
+        ]
+      }
+    },
+    {
+      "name": "4. Desktop 1440x960 popover visible, in viewport, and media ratio >= 2/3",
+      "passed": true,
+      "details": {
+        "inViewport": true,
+        "pRect": {
+          "left": 780,
+          "top": 88,
+          "right": 1090,
+          "bottom": 508.5,
+          "width": 310,
+          "height": 420.5
+        },
+        "viewport": {
+          "width": 1440,
+          "height": 960
+        },
+        "ratio": 0.6675923439837367
+      }
+    },
+    {
+      "name": "5. Double-sample playback advances (dt >= 0.3s && !paused)",
+      "passed": true,
+      "details": {
+        "t1": {
+          "t": 0,
+          "paused": false
+        },
+        "t2": {
+          "t": 0.760926,
+          "paused": false
+        },
+        "dt": 0.760926
+      }
+    },
+    {
+      "name": "6. Switching shop pauses old video, removes src, and new video advances (&& assertion)",
+      "passed": true,
+      "details": {
+        "old1": {
+          "paused": true,
+          "src": null
+        },
+        "dt2": 0.8039459999999998,
+        "s2": {
+          "t": 1.109962,
+          "paused": false
+        }
+      }
+    },
+    {
+      "name": "7. Escape hides popover, pauses retained video, and removes src",
+      "passed": true,
+      "details": {
+        "hidden": true,
+        "paused": true,
+        "src": null
+      }
+    },
+    {
+      "name": "7b. Multi-creator switcher plays, stops previous clip on switch, plays 2nd creator, and stops on Escape",
+      "passed": true,
+      "details": {
+        "authors": [
+          "番茄酱酱.",
+          "小魔鱼",
+          "日食记",
+          "嘴馋小迟",
+          "迈扣来了",
+          "小羊馋馋"
+        ],
+        "dt1": 0.805051,
+        "old1": {
+          "paused": true,
+          "src": null
+        },
+        "dt2": 0.8065819999999999,
+        "old2": {
+          "paused": true,
+          "src": null
+        }
+      }
+    },
+    {
+      "name": "8. 3-stop straight vs road toggle computes real cross-Ganjiang road legs",
+      "passed": true,
+      "details": {
+        "direct": {
+          "mode": "direct",
+          "phase": "ready",
+          "total": 5146.894685433445,
+          "count": 2,
+          "missing": 0
+        },
+        "road": {
+          "mode": "road",
+          "phase": "ready",
+          "total": 6344.881886042607,
+          "count": 2,
+          "missing": 0
+        },
+        "badges": [
+          "沿路约 1.5 公里",
+          "沿路约 4.9 公里"
+        ]
+      }
+    },
+    {
+      "name": "9. Desktop 1440x960 screenshot saved",
+      "passed": true
+    },
+    {
+      "name": "10. Video library displays all 33 creator tabs (155 clips total) and filters out-of-bounds 熊庆彬",
+      "passed": true,
+      "details": {
+        "tabCounts": {
+          "0:番茄酱酱.17": 17,
+          "1:一坨小草莓9": 9,
+          "2:演员王迅1": 1,
+          "3:TC在中国1": 1,
+          "4:一支凯子10": 10,
+          "5:Renyi毅哥5": 5,
+          "6:小魔鱼16": 16,
+          "7:椰子Ryan1": 1,
+          "8:不爱做攻略的兔老师1": 1,
+          "9:演员王迅1": 1,
+          "10:日食记11": 11,
+          "11:老王在中国1": 1,
+          "12:特别乌啦啦1": 1,
+          "13:芋泥脑袋不装了1": 1,
+          "14:达哥在上海1": 1,
+          "15:嘴馋小迟9": 9,
+          "16:寻味中国1": 1,
+          "17:TC在中国7": 7,
+          "18:密子君1": 1,
+          "19:朱孝天1": 1,
+          "20:南昌李知恩1": 1,
+          "21:爱吃西瓜的欢乐4": 4,
+          "22:迈扣来了23": 23,
+          "23:章余飞不是章鱼飞4": 4,
+          "24:黄奇怪1": 1,
+          "25:迟子咕噜噜7": 7,
+          "26:Renyi毅哥1": 1,
+          "27:图图吃不饱1": 1,
+          "28:小羊馋馋13": 13,
+          "29:密子君1": 1,
+          "30:烟火里的江西1": 1,
+          "31:东北大个1": 1,
+          "32:特别乌啦啦1": 1
+        },
+        "filtered": [
+          "熊庆彬小锅小灶（莲塘力高总店）"
+        ]
+      }
+    },
+    {
+      "name": "11. Cross-city switches isolate city names and card counts with 0 contamination",
+      "passed": true,
+      "details": {
+        "chongqing": {
+          "name": "重庆",
+          "cards": 81
+        },
+        "wuhan": {
+          "name": "武汉",
+          "cards": 104
+        },
+        "zhengzhou": {
+          "name": "郑州",
+          "cards": 140
+        },
+        "nanchang": {
+          "name": "南昌",
+          "cards": 80
+        }
+      }
+    },
+    {
+      "name": "12. Street mode road search returns Nanchang roads containing 八一大道",
+      "passed": true,
+      "details": {
+        "results": [
+          "八一大道",
+          "八一大道辅路"
+        ]
+      }
+    },
+    {
+      "name": "13. Viewport 390x844 popover in viewport & media ratio >= 2/3",
+      "passed": true,
+      "details": {
+        "inViewport": true,
+        "pRect": {
+          "left": 12,
+          "top": 412,
+          "right": 272,
+          "bottom": 832,
+          "width": 260,
+          "height": 420
+        },
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "ratio": 0.6668131868131868
+      }
+    },
+    {
+      "name": "14. Viewport 320x680 popover in viewport & media ratio >= 2/3",
+      "passed": true,
+      "details": {
+        "inViewport": true,
+        "pRect": {
+          "left": 12,
+          "top": 76,
+          "right": 272,
+          "bottom": 496,
+          "width": 260,
+          "height": 420
+        },
+        "viewport": {
+          "width": 320,
+          "height": 680
+        },
+        "ratio": 0.6668131868131868
+      }
+    },
+    {
+      "name": "15. Viewport 736x414 popover in viewport & media ratio >= 2/3",
+      "passed": true,
+      "details": {
+        "inViewport": true,
+        "pRect": {
+          "left": 12,
+          "top": 72,
+          "right": 322,
+          "bottom": 402,
+          "width": 310,
+          "height": 330
+        },
+        "viewport": {
+          "width": 736,
+          "height": 414
+        },
+        "ratio": 0.6683870967741935
+      }
+    },
+    {
+      "name": "16. Standalone preview-nanchang.html renders 80 food cards",
+      "passed": true,
+      "details": {
+        "offCards": 80
+      }
+    },
+    {
+      "name": "17. videos-nanchang.html (155 clip cards), places-nanchang.html (114 place cards) and detail page render cleanly",
+      "passed": true,
+      "details": {
+        "vidCards": 155,
+        "placeCards": 114,
+        "hasVideo": true
+      }
+    },
+    {
+      "name": "18. Zero unhandled page errors",
+      "passed": true,
+      "details": {
+        "errors": []
+      }
+    }
+  ]
+}

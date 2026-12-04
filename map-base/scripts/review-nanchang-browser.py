@@ -6,7 +6,7 @@ from playwright.sync_api import sync_playwright
 root = Path(__file__).resolve().parents[1]
 output_dir = root / '../output/playwright/nanchang'
 output_dir.mkdir(parents=True, exist_ok=True)
-report_path = root / '../output/research/nanchang/nanchang-browser-qa-20261203.json'
+report_path = root / '../output/research/nanchang/nanchang-browser-qa-20261204.json'
 report_path.parent.mkdir(parents=True, exist_ok=True)
 
 base_url = os.environ.get('PREVIEW_URL', 'http://127.0.0.1:8799').rstrip('/')
@@ -74,11 +74,11 @@ with sync_playwright() as pw:
 
     page.wait_for_selector('.food-card', timeout=10000)
     card_count = page.locator('.food-card').count()
-    check('2. Nanchang renders 77 on-map food cards', card_count == 77, {'cardCount': card_count})
+    check('2. Nanchang renders 80 on-map food cards', card_count == 80, {'cardCount': card_count})
 
     card_names = page.evaluate("() => Array.from(document.querySelectorAll('.food-card strong')).map(el => el.textContent)")
-    check('3. Authentic Nanchang shop names visible across Batches 1-8',
-          any('小罗子' in n for n in card_names) and any('胖子水煮' in n for n in card_names) and any('浪琴汤店' in n for n in card_names) and any('老太婆小吃店' in n for n in card_names) and any('豫章宴' in n for n in card_names) and any('超越猪血粉' in n for n in card_names) and any('春洪猪血店' in n for n in card_names) and any('陶记绿豆饼' in n for n in card_names) and any('芒树下' in n for n in card_names),
+    check('3. Authentic Nanchang shop names visible across Batches 1-9',
+          any('小罗子' in n for n in card_names) and any('胖子水煮' in n for n in card_names) and any('浪琴汤店' in n for n in card_names) and any('老太婆小吃店' in n for n in card_names) and any('豫章宴' in n for n in card_names) and any('超越猪血粉' in n for n in card_names) and any('春洪猪血店' in n for n in card_names) and any('陶记绿豆饼' in n for n in card_names) and any('芒树下' in n for n in card_names) and any('辣小鲜' in n for n in card_names) and any('南浦两室一厅' in n for n in card_names),
           {'sample': card_names[:10]})
 
     # Popover open + >= 2/3 ratio + in viewport
@@ -210,8 +210,8 @@ with sync_playwright() as pw:
     page.fill('#video-library-search', '熊庆彬')
     time.sleep(0.3)
     filtered_names = page.evaluate("() => Array.from(document.querySelectorAll('#video-library-grid .video-clip-card strong')).map(e => e.textContent.trim())")
-    check('10. Video library displays all 29 creator tabs (151 clips total) and filters out-of-bounds 熊庆彬',
-          len(tab_counts) == 29 and sum(tab_counts.values()) == 151 and any('熊庆彬' in n for n in filtered_names),
+    check('10. Video library displays all 33 creator tabs (155 clips total) and filters out-of-bounds 熊庆彬',
+          len(tab_counts) == 33 and sum(tab_counts.values()) == 155 and any('熊庆彬' in n for n in filtered_names),
           {'tabCounts': tab_counts, 'filtered': filtered_names})
     page.click('#video-library-close')
     page.evaluate("() => { const d = document.getElementById('food-pick-dialog'); if (d?.open) d.close(); }")
@@ -224,7 +224,7 @@ with sync_playwright() as pw:
         time.sleep(0.5)
         switched[cid] = page.evaluate("() => ({ name: window.foodCityMap.city.name, cards: document.querySelectorAll('.food-card').length })")
     check('11. Cross-city switches isolate city names and card counts with 0 contamination',
-          switched['chongqing']['name'] == '重庆' and switched['wuhan']['name'] == '武汉' and switched['zhengzhou']['name'] == '郑州' and switched['nanchang']['name'] == '南昌' and switched['nanchang']['cards'] == 77,
+          switched['chongqing']['name'] == '重庆' and switched['wuhan']['name'] == '武汉' and switched['zhengzhou']['name'] == '郑州' and switched['nanchang']['name'] == '南昌' and switched['nanchang']['cards'] == 80,
           switched)
     ctx.close()
 
@@ -267,7 +267,7 @@ with sync_playwright() as pw:
     p_off.wait_for_function("() => window.foodCityMap && window.foodCityMap.ready", timeout=30000)
     p_off.wait_for_selector('.food-card', timeout=5000)
     off_cards = p_off.locator('.food-card').count()
-    check('16. Standalone preview-nanchang.html renders 77 food cards', off_cards == 77, {'offCards': off_cards})
+    check('16. Standalone preview-nanchang.html renders 80 food cards', off_cards == 80, {'offCards': off_cards})
     c_off.close()
 
     # 17. videos-nanchang.html & places-nanchang.html pages
@@ -279,8 +279,8 @@ with sync_playwright() as pw:
     place_cards = p_pg.locator('.card').count()
     p_pg.goto(f"{base_url}/places/video-nc-tczhongguo-chunjiao.html", wait_until='networkidle', timeout=20000)
     has_video = p_pg.locator('video').count() == 1
-    check('17. videos-nanchang.html (151 clip cards), places-nanchang.html (110 place cards) and detail page render cleanly',
-          vid_cards == 151 and place_cards == 110 and has_video,
+    check('17. videos-nanchang.html (155 clip cards), places-nanchang.html (114 place cards) and detail page render cleanly',
+          vid_cards == 155 and place_cards == 114 and has_video,
           {'vidCards': vid_cards, 'placeCards': place_cards, 'hasVideo': has_video})
     c_pg.close()
 
