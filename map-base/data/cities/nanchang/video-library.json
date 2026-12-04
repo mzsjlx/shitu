@@ -4,7 +4,7 @@
   "updatedAt": "2026-12-04",
   "rights": {
     "status": "user-confirmed",
-    "note": "一至九期共33条南昌探店视频均由用户提供抖音分享链接，仅整理所给作品，保留原作者、原页及发布日期（另批六1条景德镇作品已核实剔除）；原片与切分MP4留.local，封面及公开索引随库提交。"
+    "note": "一至十期共35条南昌探店视频均由用户提供抖音分享链接，仅整理所给作品，保留原作者、原页及发布日期（另批六1条景德镇作品已核实剔除、批十2条重复链接已自动去重跳过）；原片与切分MP4留.local，封面及公开索引随库提交。"
   },
   "sources": [
     {
@@ -5123,6 +5123,82 @@
             }
           },
           "footageNote": "2024年原视频 · 营业情况、搬迁及价格变动请出发前确认。"
+        }
+      ]
+    },
+    {
+      "id": "nc-fanfan-7631928794258403497",
+      "author": "饭饭.",
+      "title": "南昌我吃过很多次的一个海鲜苍蝇馆子 #南昌美食#南昌海鲜#苍蝇馆子 #醉虾",
+      "url": "https://www.douyin.com/video/7631928794258403497",
+      "shareURL": "https://v.douyin.com/JnA9-ikC5cU/",
+      "publishedOn": "2026-04-23",
+      "durationSeconds": 56.89,
+      "sourceSHA256": "7b917dc9360c83b2daf7229232d12dc71f73ae744101276f2e4a938ba3c2b970",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-04-23 发布原片；12s 实拍绳金塔附近巷口“半桶水海鲜排档”竖牌，16s 老式手写点菜单清晰印有“半桶水海鲜排档 / 地址：南昌市西湖区会堂侧51号”。",
+      "segments": [
+        {
+          "id": "nc-fanfan-bantongshui",
+          "name": "半桶水海鲜排档（会堂侧路店）",
+          "category": "海鲜排档 / 醉虾",
+          "addressText": "江西省南昌市西湖区会堂侧路51号",
+          "start": 0,
+          "end": 56.8,
+          "posterSecond": 2,
+          "summary": "绳金塔附近开了八年的海鲜苍蝇馆子，活挑现腌醉虾、葱香鱿鱼卷、海鲜炒饭、雪蛤与辣炒钉螺重辣够味。",
+          "coordinates": [
+            115.89782,
+            28.6659
+          ],
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "coordinateSystem": "WGS84",
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西湖区会堂侧路（近绳金塔）",
+            "basis": "video-address",
+            "branchMatch": "exact",
+            "note": "原片16s手写菜单明确印有“半桶水海鲜排档 / 南昌市西湖区会堂侧51号”，沿会堂侧路主连通分量节点锚定。",
+            "reviewedOn": "2026-12-04",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 221042771,
+              "name": "会堂侧路",
+              "url": "https://www.openstreetmap.org/way/221042771",
+              "sourceDate": "2026-11-25",
+              "method": "original-way-node",
+              "nodeId": 1960670600
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "nc-langweixian-7667052795589152042",
+      "author": "浪胃仙做自己",
+      "title": "今天在南昌吃了一顿好吃的私房菜！！ #心动打卡指南 #南昌 #江西菜 #南昌美食 #南昌水煮",
+      "url": "https://www.douyin.com/video/7667052795589152042",
+      "shareURL": "https://v.douyin.com/oyZLolcQsyE/",
+      "publishedOn": "2026-07-27",
+      "durationSeconds": 475.34,
+      "sourceSHA256": "9275ac4da445652fd2af81f86d2418d83f1684d192340b9354ea57577b32dafb",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-07-27 发布原片；8s 实拍隔壁“二十年老店 丰和绝味水煮”及“鲜奶豆花”，36s 菜单右下角仅露“...子私房菜馆”，因门店全称与门牌未完全出镜，按 unlocated 收录。",
+      "segments": [
+        {
+          "id": "nc-langweixian-sifangcai",
+          "name": "私房菜馆与隔壁水煮（未明示全称）",
+          "category": "江西私房菜 / 南昌水煮",
+          "addressText": null,
+          "start": 0,
+          "end": 475,
+          "posterSecond": 70,
+          "summary": "私房热拌牛肉、梅干菜猪脚、蒜子肥肠、风味柚子皮、小土豆烧肉配隔壁老店南昌水煮，重油重辣超级下饭。",
+          "coordinates": null,
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "addressNote": "原片仅拍到隔壁“丰和绝味水煮”及菜单“...子私房菜馆”，未拍到完整店名与明确街巷门牌，暂留视频库不造点。"
         }
       ]
     }
