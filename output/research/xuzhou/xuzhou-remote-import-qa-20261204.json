@@ -1,0 +1,111 @@
+{
+  "verifiedAt": "2026-12-04T15:44:18.100Z",
+  "passed": true,
+  "scope": "remote-public-download-sample-and-isolated-import-qa",
+  "note": "本次从公开 Release 下载 URL 匿名实际拉取 4 个代表性 ZIP（覆盖首批单店、首批一作拆 3 店、第二批跨博主归并及第七批摆摊，共 6 段剪辑 / 228.8 MB），重算字节与 SHA256 并在独立空目录完成首次导入、重复导入幂等及错城拒绝校验；不等同于重新下载全部 49 包（5.88 GiB）或验证任意历史旧包无损升级。",
+  "summary": {
+    "sampledBundles": 4,
+    "totalXuzhouBundles": 49,
+    "sampledClips": 6,
+    "totalSampledBytes": 228800971,
+    "totalFirstNewFiles": 16,
+    "totalRepeatNewFiles": 0,
+    "isolatedReportRecords": 6,
+    "wrongCityRejected": true,
+    "wrongCityError": "素材包城市与所选城市不一致"
+  },
+  "samples": [
+    {
+      "sourceId": "xz-xiaozhang-7704984026990063464",
+      "name": "shitu-media-xz-xiaozhang-7704984026990063464-6f128310fe5b679b.zip",
+      "url": "https://github.com/mzsjlx/shitu/releases/download/media-2026-12-03-xuzhou/shitu-media-xz-xiaozhang-7704984026990063464-6f128310fe5b679b.zip",
+      "publicAnonymousDownloadOK": true,
+      "downloadSeconds": 35.9,
+      "expectedBytes": 17388073,
+      "downloadedBytes": 17388073,
+      "expectedSha256": "90865215258bb216ce1eade109acbc68c20144f90f32024cf5b00235420afc0d",
+      "downloadedSha256": "90865215258bb216ce1eade109acbc68c20144f90f32024cf5b00235420afc0d",
+      "hashMatched": true,
+      "expectedClips": 1,
+      "firstImport": {
+        "city": "xuzhou",
+        "clips": 1,
+        "newFiles": 3
+      },
+      "repeatImport": {
+        "city": "xuzhou",
+        "clips": 1,
+        "newFiles": 0
+      }
+    },
+    {
+      "sourceId": "xz-xunweixuzhou-7696729279849188651",
+      "name": "shitu-media-xz-xunweixuzhou-7696729279849188651-b6c79c697db9bfad.zip",
+      "url": "https://github.com/mzsjlx/shitu/releases/download/media-2026-12-03-xuzhou/shitu-media-xz-xunweixuzhou-7696729279849188651-b6c79c697db9bfad.zip",
+      "publicAnonymousDownloadOK": true,
+      "downloadSeconds": 256.5,
+      "expectedBytes": 114797711,
+      "downloadedBytes": 114797711,
+      "expectedSha256": "d574a006b348103673ef2064155b73570287ce48a72ba71a4c862173582bb6ab",
+      "downloadedSha256": "d574a006b348103673ef2064155b73570287ce48a72ba71a4c862173582bb6ab",
+      "hashMatched": true,
+      "expectedClips": 3,
+      "firstImport": {
+        "city": "xuzhou",
+        "clips": 3,
+        "newFiles": 7
+      },
+      "repeatImport": {
+        "city": "xuzhou",
+        "clips": 3,
+        "newFiles": 0
+      }
+    },
+    {
+      "sourceId": "xz-cange-7638986724856696104",
+      "name": "shitu-media-xz-cange-7638986724856696104-3d405c424fd336be.zip",
+      "url": "https://github.com/mzsjlx/shitu/releases/download/media-2026-12-03-xuzhou/shitu-media-xz-cange-7638986724856696104-3d405c424fd336be.zip",
+      "publicAnonymousDownloadOK": true,
+      "downloadSeconds": 156.3,
+      "expectedBytes": 84330997,
+      "downloadedBytes": 84330997,
+      "expectedSha256": "ebc87bade6f462cfff0286551e1007ae0b27fec38b72d34e9d3485dd7a90a945",
+      "downloadedSha256": "ebc87bade6f462cfff0286551e1007ae0b27fec38b72d34e9d3485dd7a90a945",
+      "hashMatched": true,
+      "expectedClips": 1,
+      "firstImport": {
+        "city": "xuzhou",
+        "clips": 1,
+        "newFiles": 3
+      },
+      "repeatImport": {
+        "city": "xuzhou",
+        "clips": 1,
+        "newFiles": 0
+      }
+    },
+    {
+      "sourceId": "xz-zaoxiaoyu21-7643252744538664569",
+      "name": "shitu-media-xz-zaoxiaoyu21-7643252744538664569-959bcfb57d24b44e.zip",
+      "url": "https://github.com/mzsjlx/shitu/releases/download/media-2026-12-03-xuzhou/shitu-media-xz-zaoxiaoyu21-7643252744538664569-959bcfb57d24b44e.zip",
+      "publicAnonymousDownloadOK": true,
+      "downloadSeconds": 22.8,
+      "expectedBytes": 12284190,
+      "downloadedBytes": 12284190,
+      "expectedSha256": "72396495a4f3470ad31b97f2cc0054633c41646c85f848ce23a1d3078979c77e",
+      "downloadedSha256": "72396495a4f3470ad31b97f2cc0054633c41646c85f848ce23a1d3078979c77e",
+      "hashMatched": true,
+      "expectedClips": 1,
+      "firstImport": {
+        "city": "xuzhou",
+        "clips": 1,
+        "newFiles": 3
+      },
+      "repeatImport": {
+        "city": "xuzhou",
+        "clips": 1,
+        "newFiles": 0
+      }
+    }
+  ]
+}

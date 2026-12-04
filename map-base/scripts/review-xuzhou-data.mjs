@@ -260,10 +260,42 @@ await check('9. Built HTML pages, 61 shop pages (incl. 2-video merged cross-link
   return { previewBytes: Buffer.byteLength(preview), shopPages: allSegs.length };
 });
 
-// 10. Isolated media bundle import (49 sources / 61 clips)
-await check('10. Media bundle integrity (49 sources / 61 clips): isolated import, idempotent repeat import, and wrong-city rejection', async () => {
+// 10. Media bundles index (49 sources / 61 clips) & isolated import verification
+await check('10. Media bundle index (49 sources / 61 clips) & isolated import, idempotent repeat import, and wrong-city rejection', async () => {
   const lib = JSON.parse(await readFile(p('data/cities/xuzhou/video-library.json'), 'utf8'));
   const xzSourceIds = lib.sources.map(s => s.id);
+
+  // Always verify global data/media-bundles.json integrity (works both with and without .local)
+  const bundleIndex = JSON.parse(await readFile(p('data/media-bundles.json'), 'utf8'));
+  assert(
+    bundleIndex.releases.some(r => r.tag === 'media-2026-12-03-xuzhou' && r.url === 'https://github.com/mzsjlx/shitu/releases/tag/media-2026-12-03-xuzhou'),
+    'Missing media-2026-12-03-xuzhou release entry in data/media-bundles.json'
+  );
+  const globalBundleIds = new Set();
+  for (const s of bundleIndex.sources) {
+    assert(!globalBundleIds.has(s.sourceId), `Duplicate sourceId in data/media-bundles.json: ${s.sourceId}`);
+    globalBundleIds.add(s.sourceId);
+  }
+  const xzIndexed = bundleIndex.sources.filter(s => s.city === 'xuzhou');
+  assert.equal(xzIndexed.length, 49, `Expected 49 Xuzhou entries in data/media-bundles.json, got ${xzIndexed.length}`);
+  const xzIndexedById = new Map(xzIndexed.map(s => [s.sourceId, s]));
+  let indexedTotalBytes = 0;
+  let indexedTotalClips = 0;
+  for (const src of lib.sources) {
+    const entry = xzIndexedById.get(src.id);
+    assert(entry, `Missing Xuzhou entry in data/media-bundles.json for ${src.id}`);
+    assert.equal(entry.clips, src.segments.length, `Clip count mismatch in media-bundles.json for ${src.id}`);
+    assert(typeof entry.bytes === 'number' && entry.bytes > 0, `Invalid bytes in media-bundles.json for ${src.id}`);
+    assert(/^[0-9a-f]{64}$/.test(entry.sha256), `Invalid sha256 in media-bundles.json for ${src.id}`);
+    assert.equal(
+      entry.url,
+      `https://github.com/mzsjlx/shitu/releases/download/media-2026-12-03-xuzhou/${entry.name}`,
+      `Invalid download URL in media-bundles.json for ${src.id}`
+    );
+    indexedTotalBytes += entry.bytes;
+    indexedTotalClips += entry.clips;
+  }
+  assert.equal(indexedTotalClips, 61);
 
   let allBundles = null;
   try {
@@ -280,7 +312,13 @@ await check('10. Media bundle integrity (49 sources / 61 clips): isolated import
       assert.equal(distRaw.length, entry.bytes);
       assert.equal(sha256Of(distRaw), entry.sha256);
     }
-    return { mode: 'code-only-clean-checkout', verifiedDistPosters: 61 };
+    return {
+      mode: 'code-only-clean-checkout',
+      verifiedDistPosters: 61,
+      indexedXuzhouBundles: xzIndexed.length,
+      indexedTotalClips,
+      indexedTotalBytes
+    };
   }
 
   const report = JSON.parse(await readFile(p('.local/video-clips/report.json'), 'utf8'));
@@ -296,6 +334,10 @@ await check('10. Media bundle integrity (49 sources / 61 clips): isolated import
     const zipRaw = await readFile(zipPath);
     assert.equal(zipRaw.length, summary.bytes, `Byte mismatch for ${matches[0]}`);
     assert.equal(sha256Of(zipRaw), summary.sha256, `SHA256 mismatch for ${matches[0]}`);
+    const idxEntry = xzIndexedById.get(src.id);
+    assert.equal(matches[0], idxEntry.name, `Filename mismatch vs media-bundles.json for ${src.id}`);
+    assert.equal(zipRaw.length, idxEntry.bytes, `Bytes mismatch vs media-bundles.json for ${src.id}`);
+    assert.equal(sha256Of(zipRaw), idxEntry.sha256, `SHA256 mismatch vs media-bundles.json for ${src.id}`);
     bundles.push({ sourceId: src.id, segCount: src.segments.length, zipPath, summary });
   }
 
@@ -356,9 +398,9 @@ console.log(`\nVerification finished: ${checks.filter(c => c.passed).length}/${c
 const reportArgIdx = process.argv.indexOf('--report');
 const outPath = reportArgIdx >= 0 && process.argv[reportArgIdx + 1]
   ? path.resolve(process.argv[reportArgIdx + 1])
-  : path.join(root, '../output/research/xuzhou/xuzhou-data-qa-20261202-b7.json');
+  : path.join(root, '../output/research/xuzhou/xuzhou-data-qa-20261204.json');
 await mkdir(path.dirname(outPath), { recursive: true });
-await writeFile(outPath, JSON.stringify({ verifiedOn: '2026-12-02', passed: checks.every(c => c.passed), checks }, null, 2) + '\n', 'utf8');
+await writeFile(outPath, JSON.stringify({ verifiedOn: new Date().toISOString().slice(0, 10), passed: checks.every(c => c.passed), checks }, null, 2) + '\n', 'utf8');
 
 if (checks.some(c => !c.passed)) {
   process.exitCode = 1;
