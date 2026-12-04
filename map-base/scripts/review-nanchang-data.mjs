@@ -92,14 +92,14 @@ await check('5. food-road-network.json and manifest have strict LF line endings,
   return { nodes: net.nodes.length, ways: net.ways.length, crossRiverMetres: Math.round(routeCrossRiver.distanceMetres) };
 });
 
-await check('6. video-library.json validates 35 sources, 157 segments, 121 in-bounds anchors (81 unique places, 100% connected), 2 out-of-bounds, 34 unlocated', async () => {
+await check('6. video-library.json validates 39 sources, 172 segments, 132 in-bounds anchors (82 unique places, 100% connected), 2 out-of-bounds, 38 unlocated', async () => {
   const catalog = JSON.parse(await readFile(path.join(root, 'data/cities/nanchang/video-library.json'), 'utf8'));
   const validated = validateVideoLibrary(catalog, 'nanchang');
-  assert.equal(validated.sources.length, 35, 'Must have 35 sources');
+  assert.equal(validated.sources.length, 39, 'Must have 39 sources');
   const allSegments = validated.sources.flatMap(s => s.segments);
-  assert.equal(allSegments.length, 157, 'Must have 157 segments');
+  assert.equal(allSegments.length, 172, 'Must have 172 segments');
   const authors = new Set(validated.sources.map(s => s.author));
-  assert.equal(authors.size, 30, 'Must have 30 distinct authors');
+  assert.equal(authors.size, 34, 'Must have 34 distinct authors');
 
   // Verify pre-2026 videos have footageNote
   for (const oldId of [
@@ -116,6 +116,7 @@ await check('6. video-library.json validates 35 sources, 157 segments, 121 in-bo
     'nc-mizijun-7568780605098413346',
     'nc-dongbeidage-7581039491147700550',
     'nc-wulala-7330838832692137243',
+    'nc-fangzishangya-7476746161701883195',
   ]) {
     const oldSrc = validated.sources.find(s => s.id === oldId);
     assert(oldSrc && oldSrc.segments.every(s => typeof s.footageNote === 'string' && /2024|2025/.test(s.footageNote)), `${oldId} segments must have footageNote`);
@@ -123,15 +124,15 @@ await check('6. video-library.json validates 35 sources, 157 segments, 121 in-bo
 
   const bounds = [115.77, 28.58, 116.01, 28.76];
   const groups = groupVideoPlaces(catalog);
-  assert.equal(groups.length, 116, '116 distinct places (81 in-bounds + 1 out-of-bounds + 34 unlocated)');
+  assert.equal(groups.length, 121, '121 distinct places (82 in-bounds + 1 out-of-bounds + 38 unlocated)');
   const multiCreator = groups.filter(g => g.clips.length > 1);
-  assert.equal(multiCreator.length, 24, 'Must have 24 multi-clip merged places (23 cross-creator + 1 repeat revisit)');
+  assert.equal(multiCreator.length, 30, 'Must have 30 multi-clip merged places (29 cross-creator + 1 repeat revisit)');
   const inBounds = allSegments.filter(s => withinMapBounds(s, bounds));
-  assert.equal(inBounds.length, 121, 'Must have 121 in-bounds stops across 81 unique places');
+  assert.equal(inBounds.length, 132, 'Must have 132 in-bounds stops across 82 unique places');
   const outOrNull = allSegments.filter(s => !withinMapBounds(s, bounds));
-  assert.equal(outOrNull.length, 36, 'Must have 2 out-of-bounds + 34 unlocated segments');
+  assert.equal(outOrNull.length, 40, 'Must have 2 out-of-bounds + 38 unlocated segments');
   assert.equal(outOrNull.filter(s => s.locationStatus === 'out-of-bounds' && Array.isArray(s.coordinates) && s.coordinates[1] < 28.58).length, 2);
-  assert.equal(outOrNull.filter(s => s.locationStatus === 'unlocated' && s.coordinates === null).length, 34);
+  assert.equal(outOrNull.filter(s => s.locationStatus === 'unlocated' && s.coordinates === null).length, 38);
 
   const net = JSON.parse(await readFile(path.join(root, 'data/cities/nanchang/food-road-network.json'), 'utf8'));
   const router = buildFoodRoadRouter(net);
@@ -165,10 +166,10 @@ await check('6. video-library.json validates 35 sources, 157 segments, 121 in-bo
   return { sources: validated.sources.length, segments: allSegments.length, inBounds: inBounds.length, outOrNull: outOrNull.length };
 });
 
-await check('7. video-posters.json records all 157 posters matching disk SHA256 and bytes', async () => {
+await check('7. video-posters.json records all 172 posters matching disk SHA256 and bytes', async () => {
   const postersData = JSON.parse(await readFile(path.join(root, 'data/cities/nanchang/video-posters.json'), 'utf8'));
   const entries = Object.entries(postersData.segments);
-  assert.equal(entries.length, 157, 'Must have 157 poster entries');
+  assert.equal(entries.length, 172, 'Must have 172 poster entries');
   for (const [segId, entry] of entries) {
     const bytes = await readFile(path.join(root, entry.path));
     assert.equal(bytes.length, entry.bytes, `Poster size mismatch for ${segId}`);
