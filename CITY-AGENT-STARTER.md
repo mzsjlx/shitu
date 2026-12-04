@@ -17,7 +17,7 @@
 | 郑州 | `zhengzhou` | `zz-` | 已合入 `main`（PR #11，`7f513e1`） |
 | 哈尔滨 | `harbin` | `hb-` | 已合入 `main`（PR #12，`3f52b16`） |
 | 成都 | `chengdu` | `cd-` | 已通过复核合入 `main`（PR #13，首期 6/82 包已实装） |
-| 南昌 | `nanchang` | `nc-` | 十期扩充就绪：35 来源 / 30 作者 / 157 片段 / 81 在图点 / 24 多切片合并（23 跨博主）（`codex/city-nanchang-prep` / PR #16） |
+| 南昌 | `nanchang` | `nc-` | 十一期扩充就绪：39 来源 / 34 作者 / 172 片段 / 82 在图点 / 30 多切片合并（29 跨博主）（`codex/city-nanchang-prep` / PR #16） |
 
 新同学开工前请先与仓库维护者确认未占用的 `cityId` 与 `sourceId` 前缀，避免撞城或撞 ID。
 
