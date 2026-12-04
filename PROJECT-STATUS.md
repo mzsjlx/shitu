@@ -1,3 +1,19 @@
+## 2026-12-04 徐州（xuzhou）全 7 批闭环交付与 49 套公开 Release 发布（49 作品 / 49 作者 / 61 片段 / 59 在图点，待 PR 合入主线）
+
+在独立隔离工作树分支 `codex/city-xuzhou-prep`（已无损同步最新 15 城 `origin/main` `046ce20`，含昆明 PR #18 与安顺 PR #20）完成徐州第一至第七批（早餐 / 烧烤 / 地锅鸡 / 夜市 / 大排档 / 自助餐 / 摆摊）全栈闭环交付与公开 Release 发布，并向 `mzsjlx/shitu` 提交正式 PR：
+
+- **规模与真实 OSM 路网全连通**：
+  - 累计 **49 个抖音作品 / 49 位独立作者 / 61 段 H.264+AAC 单店切片 / 61 张实拍美食封面 / 60 处去重地点**（**59 处在图点位** + **1 处跨博主同店归并**「袁姐烧烤（津浦东路店）」2 博主共点 + **1 段未定位诚实留库**「一方晶点烧烤」标 `coordinates: null` 留视频库不造点；0 范围外点，全站 16 城封面库增至 **1,664 张**）；
+  - 基于冻结 Geofabrik 江苏快照 `jiangsu-261126.osm.pbf`（官方 MD5 校验通过）生成 `map-base/data/cities/xuzhou/food-road-network.json`（`2,415,005` 字节，严格 LF，SHA256 `b167f9acb3124c135253fa66f0121244445a78d9c69eaa2f38cda8ead8e6fa44`；`35,147` 节点 / `6,911` 道路）并在 `.gitattributes` 锁定 LF；配 Protomaps 3D 底图 `xuzhou.pmtiles`（`3,089,376` 字节，675/675 瓦片，305 组命名道路）与 137 张 Terrarium DEM 瓦片；
+  - 60/60 在图片段绑定主连通分量真实整型 OSM `way`/`nodeId`（最大锚点距 `0.1m`，最大吸附 `0.0m`），59 处独立在图点双向 A* 路由 **`1,711/1,711` 对 100% 全通**。
+- **公开 Release 全量分页核验与远端下载抽样导入**：
+  - 主仓独立公开预发布 Release：[media-2026-12-03-xuzhou](https://github.com/mzsjlx/shitu/releases/tag/media-2026-12-03-xuzhou)（ID `467910789`，基线提交 `74285bc`），API 分页拉取确认 **98/98 附件（49 ZIP + 49 `.zip.json`，ZIP 精确合计 `6,311,444,598` 字节 ≈ `5.88 GiB`）全部 `state=uploaded`、0 `starter`**，49/49 字节数、公开 URL 与服务端 `sha256` digest 与本地及 [media-bundles.json](map-base/data/media-bundles.json)（全库现 **20 套 Release / 572 条来源**）0 偏差（详见 [xuzhou-release-audit-20261204.json](output/research/xuzhou/xuzhou-release-audit-20261204.json)）；
+  - 从公开下载链接匿名实测下载 **4 个代表性 ZIP（6 段切片 / `228,800,971` 字节 ≈ `218.2 MiB`）**（`xz-xiaozhang`、`xz-xunweixuzhou` 3 店拆片、`xz-cange` 袁姐双博主归并、`xz-zaoxiaoyu21` 第七批摆摊），重算本地 SHA256 0 偏差，在独立空目录实测 `media:import --city xuzhou` 首次 `newFiles=16`、重复导入幂等 `newFiles=0`、错城 `--city chongqing` 拒绝（核验边界：代表全量服务端 digest 核验 + 4 包远端实测导入，不等同于重新下载全部 `5.88 GiB` 或验证旧包自动升级，详见 [xuzhou-remote-import-qa-20261204.json](output/research/xuzhou/xuzhou-remote-import-qa-20261204.json)）。
+- **16 城零污染、干净新检出构建与浏览器强断言**：
+  - 公共源码 `map-base/src/*` 与既往 15 城文件 0 改动，保持 `activeCity: "chongqing"`；
+  - `review-xuzhou-data.mjs` **10/10 PASS**（[xuzhou-data-qa-20261204.json](output/research/xuzhou/xuzhou-data-qa-20261204.json)）、`review-xuzhou-browser.py` **20/20 PASS**（[xuzhou-browser-qa-20261203.json](output/research/xuzhou/xuzhou-browser-qa-20261203.json)，59 卡、4 视口媒体占比 `66.71%–66.84% >= 2/3`、双采样实播推进、切店/双博主切集/Escape 强 `&&` 停音清 `src`、6 站直线 23.0 公里 ↔ 沿路 30.2 公里、重庆 81 / 泉州 66 零污染回归与离线单文件包全部通过）；
+  - 无 `.local` 媒体的全新独立 detached worktree（`089d3ff`）实测冻结路网与清单 0 CRLF、`npm.cmd ci && npm.cmd run build` 完整构建 16 城与 1,664 张封面（构建后已跟踪文件 0 脏变动）且 `review-xuzhou-data.mjs` 10/10 PASS。详见 [徐州交接记录](output/research/xuzhou/xuzhou-city-handoff.md)。
+
 ## 2026-12-02 昆明 PR #18 与安顺 PR #20 已通过独立复核并相继合入主线（15 城基线就绪）
 
 昆明 `e06f90c`（[PR #18](https://github.com/mzsjlx/shitu/pull/18)）与安顺 `eea4c38`（[PR #20](https://github.com/mzsjlx/shitu/pull/20)）均已通过接收端独立全项复核（0 阻塞项），并在独立集成 worktree 相继以标准非快进合并（`62a5ba2`、`e5910c7`）合入 `origin/main`（按城市/ID 无损合并 5 处多城增量文件）。主线现包含 **15 城**：重庆、长沙、柳州（51 点版）、南京、潮汕、武汉、郑州、哈尔滨、成都、杭州、泉州、扬州、广州、昆明、安顺。

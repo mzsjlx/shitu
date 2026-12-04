@@ -1,9 +1,9 @@
-# 徐州（xuzhou）城市开发与分批闭环交付记录（最新更新：2026-12-02）
+# 徐州（xuzhou）城市开发与分批闭环交付记录（最新更新：2026-12-04）
 
-## 0. 累计总览（2026-12-02 · 早餐 + 烧烤 + 地锅鸡 + 夜市 + 大排档 + 自助餐 + 摆摊｜49 作品 / 49 作者 / 61 片段 / 60 在图片段 / 59 独立地图点 / 1 处双博主同店归并 / 1 段未定位留库）
+## 0. 累计总览（2026-12-04 · 早餐 + 烧烤 + 地锅鸡 + 夜市 + 大排档 + 自助餐 + 摆摊｜49 作品 / 49 作者 / 61 片段 / 60 在图片段 / 59 独立地图点 / 1 处双博主同店归并 / 1 段未定位留库）
 
 - **城市与范围**：徐州 / `xuzhou`（高德城市码 `320300`），WGS84 `[117.08, 34.12, 117.36, 34.34]`（涵盖云龙/鼓楼/泉山主城核心、云龙湖西岸与云龙山、彭城广场/金地商都/苏宁广场、户部山/回龙窝、富国街/丰储街/1818美食广场、东阁街/开明市场/宝龙广场、徐州站/徐州东站、云龙万达/九里山/祥和/西苑/民富园/翟山/万科淮海新天地/荣益广场/和平上东，以及铜山新区/铜山万达金街、江苏师大南京路步行街、大学路高新区与矿大南湖大学城片区）。
-- **分支与工作区状态**：基于最新 11 城主线 `origin/main`（`c1264bd`，含泉州 PR #15）在独立 worktree `map-base/.local/worktrees/xuzhou-prep` 创建分支 `codex/city-xuzhou-prep`；主目录泉州分支 `codex/city-quanzhou-prep` 保持原样零改动。按用户确认（A3），目前七批均已完成本地全套闭环验收与本地打包，**尚未执行 `git commit`、推送分支、上传 GitHub Release、登记 `data/media-bundles.json`、更新根 `PROJECT-STATUS.md` 或创建 PR**，便于继续扩充徐州其他品类后统一发布。
+- **分支与 16 城收口状态**：在独立隔离 worktree `map-base/.local/worktrees/xuzhou-prep` 分支 `codex/city-xuzhou-prep` 上，已无损快进同步至最新 **15 城主线 `origin/main`（`046ce20`，含扬州/广州/昆明/安顺）**，按城市/ID 无损合并 `.gitattributes`、`map-base/config/cities.json`、`map-base/data/video-posters.json` 与 `map-base/data/media-bundles.json`（保留 `activeCity: "chongqing"`、公共源码 `map-base/src/*` 与既往 15 城零污染；主目录工作区零改动）。核心代码提交 `74285bc`、Release 索引与远端抽样提交 `089d3ff` 均已完成，并向 `mzsjlx/shitu` 提交正式 PR 待合入 `main`。
 - **地图与冻结路网底座**：
   - 矢量底图：`map-base/data/cities/xuzhou/xuzhou.pmtiles`（Protomaps `20261127.pmtiles`，`3,089,376` 字节，SHA256 `1de259c0721adfe56ca9acc9724ddcecb5799c101e0f9886fd9b6c7be0fefc18`，`675/675` 瓦片通过审计，`305` 组命名道路）；
   - 地形高程：`map-base/data/cities/xuzhou/terrain/`（137 张 Terrarium DEM PNG，共 `3,484,194` 字节）；
@@ -19,7 +19,7 @@
   - **累计总计**：**49 作品 / 49 位独立作者 / 61 个 H.264+AAC 片段 / 61 张实拍美食封面 / 60 条在图片段 / 59 处独立地图点 / 1 处双博主同店归并 / 1 段未定位留库**；
   - 全部 49 份原片均留存于 worktree `.local/video-intake/xz-*/source.mp4`；全部 61 张封面均已亲自目视复核，地图全部 59 个圆点均为实拍菜品主体特写。
 - **主路网整型 `osm-way` 锚点与全连通核验**：全部 60 条在图片段均绑定 `food-road-network.json` 主连通分量内的真实整型 `osm-way` ID 与所属 `nodeId`（最大锚点距 `0.1m`，最大道路吸附 `0.0m`），59 处独立地图点两两 A* 寻路 **`1,711/1,711` 全连通**（然然姐铜山万达金街 → 巧妹小菜祥和沿路 `13,447m`；阿晨宝龙广场 → 60后老阿姨富国街沿路 `7,405m`；糟小鱼东阁街 → 小稳家师大南京路沿路 `10,917m`；开元名都 → 無燎云龙万达沿路 `10,904m`；界外点 `[118.5, 35.2]` 正确返回 `outside-network`）。
-- **本地素材包清单（49 个 ZIP，均位于 worktree `.local/media-bundles/`，尚未上传 GitHub Release）**：
+- **公开 Release 与素材包清单（49 个 ZIP + 49 份 `.zip.json` = 98 个附件，已全量发布至 [media-2026-12-03-xuzhou](https://github.com/mzsjlx/shitu/releases/tag/media-2026-12-03-xuzhou)，ID `467910789`，并完整登记至 `map-base/data/media-bundles.json`）**：
   - 第一批 7 包（10 段，合计 `965,294,099` 字节，约 `920.58 MiB`）：
     1. `shitu-media-xz-jiezailaile-7615177640996522139-52a555fa9dd02369.zip`（`164,364,448` 字节，1 段，SHA256 `cc8837628efb5a812b2d3f23b15550cba4bf5967f84f6de27e2416ae1ac01ff1`）
     2. `shitu-media-xz-xiaozhang-7704984026990063464-6f128310fe5b679b.zip`（`17,388,073` 字节，1 段，SHA256 `90865215258bb216ce1eade109acbc68c20144f90f32024cf5b00235420afc0d`）
@@ -76,12 +76,14 @@
     47. `shitu-media-xz-xiaowen-7713765821554246585-ffc55a3dfba9e4c9.zip`（`21,324,770` 字节，1 段，SHA256 `f91d635eda424d9f9bc9b432cef4b8d87ef5baf853f668d342fdd842fdbabc54`）
     48. `shitu-media-xz-qiaomei-7634448246810827513-4beb2935d35f860a.zip`（`156,179,255` 字节，1 段，SHA256 `4e1cf2950f629f5819948734d4bfb52eae1e1c0f87519fc8ed4b0c3f2688178d`）
     49. `shitu-media-xz-latiaoayi-7713859165206727333-3307ad1b0c9b3a6e.zip`（`47,982,160` 字节，1 段，SHA256 `f44d0bd5ce8f81b4ceed3a6dd7d1209abd597a908a024a0b965c7c98c80b81ca`）
-  - **49 包累计总量**：`6,311,444,598` 字节（约 `5.88 GiB` / `6,019.06 MiB`）。
-- **2026-12-02 本地全量 12 城验证（第六批自助餐 + 第七批摆摊均独立全跑通过）**：
-  - 第六批归档证据：`output/research/xuzhou/xuzhou-data-qa-20261202.json`（**`10/10 PASS`**，52 点 `1,326/1,326` 全连通）与 `output/research/xuzhou/xuzhou-browser-qa-20261202.json`（**`20/20 PASS`**）；
-  - 第七批最终全量数据、锚点、全连通与 49 包隔离导入 QA：`output/research/xuzhou/xuzhou-data-qa-20261202-b7.json`（**`10/10 PASS`**；全局 `data/video-posters.json` **1,263 张** = 既有 11 城 1,202 + 徐州 61；49 包隔离空目录首次导入 `totalClips=61 / totalFirstNewFiles=171`、重复导入幂等 `totalRepeatNewFiles=0`、错城 `--city chongqing` 拒绝通过；`preview-xuzhou.html` `14,730,743` 字节）；
-  - 第七批最终无头 Chrome 端到端强断言 QA：`output/research/xuzhou/xuzhou-browser-qa-20261202-b7.json`（**`20/20 PASS`**；59 张徐州卡片渲染齐全；四视口浮窗完全在屏内且媒体面积占比 `66.71%–66.84% >= 2/3`；「然然姐爆浆章鱼小丸子摊」与「江好好菜市地摊火锅」双采样实播推进 `dt=0.993s / 1.005s`、切店与 Escape 强 `&&` 停音清 `src`；「袁姐烧烤」双博主切换 `dt=1.001s / 1.000s`；6 站跨区直线 `23.0 公里` / 沿路 `30.2 公里` 切换与 `localStorage` 隔离；重庆 81 店与泉州 66 店零污染回归；离线单文件 `preview-xuzhou.html`（59 店）及目录页/奔腾大道搜索全部通过；0 异常）；
-  - 第六批 7 张自助餐封面、第七批 7 张摆摊封面及两批各 5 张端到端浏览器截图均已亲自目视复核通过。
+  - **49 包累计总量**：`6,311,444,598` 字节（约 `5.88 GiB` / `6,019.06 MiB`），全量 49 包已完整上传并登记于 `map-base/data/media-bundles.json`（全库增至 **20 套 Release / 572 条来源**）。
+- **2026-12-03 / 2026-12-04 16 城全量收口与远端 Release 验证**：
+  - **公开 Release 全量分页核验**：`output/research/xuzhou/xuzhou-release-audit-20261204.json`（通过 GitHub Releases API 显式翻页 `page 1: 50, page 2: 48, page 3: 0`，确认 **98/98 附件全部 `state=uploaded`、0 `starter`**，49/49 ZIP 精确字节数、公开下载 URL 与服务端 `sha256` digest 与本地及 `media-bundles.json` 0 偏差）；
+  - **公开 Release 匿名下载抽样与隔离导入 QA**：`output/research/xuzhou/xuzhou-remote-import-qa-20261204.json`（从公开下载 URL 匿名实测下载 4 个代表性 ZIP：`xz-xiaozhang` 1 段 / 17.4 MB、`xz-xunweixuzhou` 3 段 / 114.8 MB、`xz-cange` 双博主袁姐归并 1 段 / 84.3 MB、`xz-zaoxiaoyu21` 第七批摆摊 1 段 / 12.3 MB，合计 **6 段 / `228,800,971` 字节 ≈ `218.2 MiB`**，重算本地字节与 SHA256 0 偏差；独立空目录 `media:import --city xuzhou` 首次 `newFiles=3/7/3/3` 共 16、重复导入幂等 `newFiles=0`、错城 `--city chongqing` 被拒绝）；
+  - **16 城数据与索引全连通 QA**：`output/research/xuzhou/xuzhou-data-qa-20261203.json` 与增强版 `output/research/xuzhou/xuzhou-data-qa-20261204.json`（均 **`10/10 PASS`**；全站 16 城 0 重 ID；全局 `data/video-posters.json` **1,664 张** = 既有 15 城 1,603 + 徐州 61；`media-bundles.json` 49/49 徐州索引逐项核对 0 偏差；49 包本地隔离导入 `totalClips=61 / totalFirstNewFiles=171 / repeat=0`、错城拒绝；`preview-xuzhou.html` `14,807,439` 字节）；
+  - **16 城无头 Chrome 端到端强断言 QA**：`output/research/xuzhou/xuzhou-browser-qa-20261203.json`（**`20/20 PASS`**；59 张徐州卡片渲染齐全；四视口浮窗完全在屏内且媒体面积占比 `66.71%–66.84% >= 2/3`；「然然姐爆浆章鱼小丸子摊」与「江好好菜市地摊火锅」双采样实播推进、切店与 Escape 强 `&&` 停音清 `src`；「袁姐烧烤」双博主切换强停音通过；6 站跨区直线 `23.0 公里` / 沿路 `30.2 公里` 切换与 `localStorage` 隔离；重庆 81 店与泉州 66 店零污染回归；无媒体回退显示封面与“视频待同步”；离线单文件 `preview-xuzhou.html` 59 店及目录页/奔腾大道搜索全部通过；0 异常）；
+  - **无 `.local` 媒体全新独立 Git 检出复验**：在临时 detached worktree 检出 `089d3ff`，实测 `food-road-network.json`（`2,415,005` B，SHA256 `b167f9ac...`）与 `food-road-network-manifest.json`（`894` B）均 **0 CRLF**；运行 `npm.cmd ci && npm.cmd run build` 成功编译全部 16 城与 **1,664 张封面**（`0 local clips, 1664 posters`、构建后已跟踪文件 0 脏变动）；`review-xuzhou-data.mjs`（`code-only-clean-checkout` 模式）**10/10 PASS**；
+  - 全部 61 张公开实拍封面与多视口端到端浏览器截图均已亲自目视复核通过。
 
 ---
 
@@ -198,11 +200,14 @@
 ## 8. 验证范围与未做项（诚实口径）
 
 - **已实测通过**：
-  - 冻结 PBF 逐节点/逐道路反向核验（35,147 节点 / 6,911 道路）；
-  - 12 城本地构建、`review-xuzhou-data.mjs`（**10/10 PASS**，含 60 个真实整型 OSM 锚点、59 处独立地图点 `1,711/1,711` 两两全连通、袁姐烧烤双向互链、`1,263` 张全局封面零污染、全量 49 个本地 ZIP 隔离空目录导入 `totalClips=61 / totalFirstNewFiles=171`、重复导入幂等 `0` 与错城拒绝）；
-  - `review-xuzhou-browser.py`（**20/20 PASS**，含双采样实播推进、切店与 Escape 强 `&&` 停音清 `src`、袁姐烧烤 `iChris-Lee → 灿哥逛徐州` 双博主切集强 `&&` 停音清 `src`、四视口在屏内且媒体占比 `>= 2/3`、6 站跨区直线/沿路切换与 `localStorage` 隔离、无媒体拦截回退、重庆 81 店与泉州 66 店零污染回归、离线单文件 `preview-xuzhou.html` 及 `places-xuzhou.html`/`videos-xuzhou.html` 与奔腾大道搜索）；
-  - 全部 61 张公开实拍封面与第六、七批各 5 张端到端浏览器截图均已亲自目视核对。
-- **尚未执行（按已确认 A3 边界留待扩充后统一收口）**：
-  - 暂未执行 `git commit`、推送 `codex/city-xuzhou-prep`、上传 49 个 ZIP 至 GitHub Release、写入 `map-base/data/media-bundles.json`、更新根 `PROJECT-STATUS.md` 或创建 PR；
-  - 尚未在无 `.local` 媒体的全新独立 Git 检出中复验 LF 与干净构建（本地已通过浏览器拦截 `video-library-assets.json` 验证无媒体回退显示实拍封面与“视频待同步”）；
-  - 手机与短横屏视口为无头 Chrome 模拟，非实体手机真机验证。
+  - **路网与地理全连通**：冻结江苏 PBF 逐节点/逐道路反向核验（35,147 节点 / 6,911 道路）；60 条在图片段 100% 绑定主连通分量真实整型 OSM `way`/`nodeId`（最大锚点距 `0.1m`、最大道路吸附 `0.0m`），59 处独立地图点 **`1,711/1,711` 两两全连通**；
+  - **16 城本地构建与数据索引 QA**：`review-xuzhou-data.mjs`（**10/10 PASS**，`xuzhou-data-qa-20261204.json`），16 城全局 `sourceId`/`segmentId` 0 冲突、`1,664` 张全局封面零污染、`media-bundles.json` 49/49 索引 0 偏差、全量 49 个本地 ZIP 隔离空目录导入 `totalClips=61 / totalFirstNewFiles=171`、幂等重复导入 `0` 与错城拒绝；
+  - **公开 Release 全量服务端核验**：`media-2026-12-03-xuzhou`（ID `467910789`）GitHub API 分页拉取全部 **98/98 附件均为 `uploaded`、0 `starter`**，49/49 ZIP 字节数、公开下载 URL 与服务端 `sha256` digest 全部匹配（`xuzhou-release-audit-20261204.json`）；
+  - **公开 Release 远端抽样下载与隔离导入**：从公开下载链接匿名实测下载 **4 个代表性 ZIP（6 段切片 / 218.2 MiB）**，重算本地字节与 SHA256 0 偏差，在独立空目录实测 `media:import --city xuzhou` 首次导入 `newFiles=16`、重复导入 `0`、错城 `--city chongqing` 拒绝（`xuzhou-remote-import-qa-20261204.json`）；
+  - **无 `.local` 媒体全新独立 Git 检出复验**：在临时 detached worktree 检出 `089d3ff`，实测冻结路网与清单 0 CRLF、`npm.cmd ci && npm.cmd run build` 完整构建 16 城与 1,664 张封面（构建后已跟踪文件 0 脏变动）、`review-xuzhou-data.mjs` 10/10 PASS；
+  - **浏览器端到端强断言 QA 与目视复核**：`review-xuzhou-browser.py`（**20/20 PASS**，`xuzhou-browser-qa-20261203.json`），覆盖双采样实播推进、切店/双博主切集/Escape 强 `&&` 停音清 `src`、四视口在屏内且媒体占比 `>= 2/3`、6 站跨区直线/沿路切换与 `localStorage` 隔离、无媒体回退显示封面与“视频待同步”、重庆 81 店与泉州 66 店零污染回归、离线单文件 `preview-xuzhou.html` 及目录页/奔腾大道搜索；全部 61 张封面与多视口截图均已亲自目视核对。
+- **未覆盖范围与待办项（如实界定）**：
+  - 远端真实下载仅抽样覆盖 **4/49 包（6/61 段 / 218.2 MiB）**，其余 45 包采用 GitHub Release API 服务端 `sha256` digest 与大小全量比对，不等同于重新远端回拉全部 `5.88 GiB` 或验证任意历史旧包无损升级；
+  - 浏览器实播验证覆盖代表性单店与双博主切集样本，未逐一在浏览器内人工点播全部 61 段（全部 61 段均已通过 FFprobe H.264+AAC 与本地隔离导入校验）；
+  - 手机与短横屏视口为无头 Chrome 模拟，非实体手机真机验证；
+  - 当前已向 `mzsjlx/shitu` 提交正式 PR，尚未合入 `main`。
