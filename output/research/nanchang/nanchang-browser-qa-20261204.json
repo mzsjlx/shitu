@@ -1,7 +1,7 @@
 {
   "city": "nanchang",
-  "verifiedAt": "2026-12-04 23:25:01",
-  "previewUrl": "http://127.0.0.1:8799",
+  "verifiedAt": "2026-12-05 11:29:38",
+  "previewUrl": "http://127.0.0.1:8791",
   "total": 19,
   "passed": 19,
   "checks": [
@@ -14,14 +14,14 @@
       }
     },
     {
-      "name": "2. Nanchang renders 82 on-map food cards",
+      "name": "2. Nanchang renders 89 on-map food cards",
       "passed": true,
       "details": {
-        "cardCount": 82
+        "cardCount": 89
       }
     },
     {
-      "name": "3. Authentic Nanchang shop names visible across Batches 1-11",
+      "name": "3. Authentic Nanchang shop names visible across Batches 1-12",
       "passed": true,
       "details": {
         "sample": [
@@ -67,10 +67,10 @@
           "paused": false
         },
         "t2": {
-          "t": 0.640569,
+          "t": 0.676966,
           "paused": false
         },
-        "dt": 0.640569
+        "dt": 0.676966
       }
     },
     {
@@ -81,9 +81,9 @@
           "paused": true,
           "src": null
         },
-        "dt2": 0.790972,
+        "dt2": 0.791347,
         "s2": {
-          "t": 1.124932,
+          "t": 1.122047,
           "paused": false
         }
       }
@@ -108,14 +108,15 @@
           "嘴馋小迟",
           "迈扣来了",
           "小羊馋馋",
-          "方自赏呀"
+          "方自赏呀",
+          "我是十二是我"
         ],
-        "dt1": 0.8035410000000001,
+        "dt1": 0.802937,
         "old1": {
           "paused": true,
           "src": null
         },
-        "dt2": 0.802989,
+        "dt2": 0.7913859999999999,
         "old2": {
           "paused": true,
           "src": null
@@ -151,7 +152,7 @@
       "passed": true
     },
     {
-      "name": "10. Video library displays all 39 creator tabs (172 clips total) and filters out-of-bounds 熊庆彬",
+      "name": "10. Video library displays all 44 creator tabs (189 clips total) and filters out-of-bounds 熊庆彬",
       "passed": true,
       "details": {
         "tabCounts": {
@@ -193,7 +194,12 @@
           "35:小准同学1": 1,
           "36:丁一D4": 4,
           "37:方自赏呀9": 9,
-          "38:徐食魏旅1": 1
+          "38:徐食魏旅1": 1,
+          "39:哒哒1": 1,
+          "40:老王在中国1": 1,
+          "41:Sasaaaaa5": 5,
+          "42:我是十二是我9": 9,
+          "43:演员王迅1": 1
         },
         "filtered": [
           "熊庆彬小锅小灶（莲塘力高总店）"
@@ -218,7 +224,7 @@
         },
         "nanchang": {
           "name": "南昌",
-          "cards": 82
+          "cards": 89
         }
       }
     },
@@ -293,18 +299,18 @@
       }
     },
     {
-      "name": "16. Standalone preview-nanchang.html renders 82 food cards",
+      "name": "16. Standalone preview-nanchang.html renders 89 food cards",
       "passed": true,
       "details": {
-        "offCards": 82
+        "offCards": 89
       }
     },
     {
-      "name": "17. videos-nanchang.html (172 clip cards), places-nanchang.html (121 place cards) and detail page render cleanly",
+      "name": "17. videos-nanchang.html (189 clip cards), places-nanchang.html (132 place cards) and detail page render cleanly",
       "passed": true,
       "details": {
-        "vidCards": 172,
-        "placeCards": 121,
+        "vidCards": 189,
+        "placeCards": 132,
         "hasVideo": true
       }
     },
