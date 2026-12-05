@@ -1,3 +1,56 @@
+## 2026-12-05 南昌（`nanchang`）十二期扩充完成（44 来源 / 37 作者 / 189 片段 / 89 在图点 / 31 多切片合并（30 跨博主），更新 PR #16）
+- **十二期增量扩充**：完成十二期 5 作品实拍核验与入库（`哒哒` `NEED创意韩国料理（南昌万象天地店）`、`老王在中国` `2024年原视频` `footageNote` 跨博主归并 `辣小鲜·南昌大排档`、`Sasaaaaa` 5 段含 `小罗子` / `打平伙（第一街区店）` 归并及 `电信猪血粉` / `逆山·江西菜（武商MALL店）` / `炉忆·江西菜（万寿宫店）`、`我是十二是我` `2025年原视频` `footageNote` 9 段含 3 归并 + `铁头烧菜馆` / `徐军老汤店` + 4 `unlocated`、`演员王迅` `2025年原视频` `footageNote` 确认实拍江西·南昌 `顺记菜馆（孺子路老店）`）。
+- **全量规模与 Release**：全库现含 `44` 来源 / `37` 作者 / `189` 片段 / `132` 去重点 / `89` 在图点（`145` 条在图片段 100% 绑定 OSM 整型节点主连通分量）/ `2` 范围外 / `42` `unlocated` / `31` 多切片合并点（`30` 跨博主 + `1` 同店二访）。十二期发布 `media-2026-12-05-nanchang-batch12`（ID `469990303`，10/10 `uploaded`），更新 `media-bundles.json`。
+- **端到端验证**：`node scripts/review-nanchang-data.mjs --require-bundles` **8/8 PASS**，`python scripts/review-nanchang-browser.py` **19/19 PASS**，无 `.local` 干净检出 `npm ci && npm run build`（10 城 `1,202` 封面）及十二期抽样包 `shitu-media-nc-dada-7655635498178091890-8d94cfae6364529a.zip` 远端下载+幂等导入（`newFiles: 3 -> 0`）通过；详情见 [nanchang-delivery-20261205.md](output/research/nanchang/nanchang-delivery-20261205.md)。
+
+## 2026-12-04 南昌（`nanchang`）九至十一期扩充完成（39 来源 / 34 作者 / 172 片段 / 82 在图点 / 30 多切片合并（29 跨博主），更新 PR #16）
+- **九至十一期增量扩充**：完成九期 4 作品（`辣小鲜·南昌大排档` / `老地方乡土烧菜馆` / `南浦两室一厅` / `烟火里的江西` `unlocated`）、十期 4 条链接（`半桶水海鲜排档` / `浪胃仙做自己` `unlocated` + 2 条重复跳过）及十一期 4 作品（`小准同学` `unlocated`、`丁一D` 3 段 `unlocated` + `小罗子汤店` 归并、`方自赏呀` 9 处老店跨博主归并、`徐食魏旅` 永叔路 `万瑞饮食馆`）。
+- **全量规模与 Release**：全库现含 `39` 来源 / `34` 作者 / `172` 片段 / `121` 去重点 / `82` 在图点（`132` 条在图片段 100% 绑定 OSM 整型节点主连通分量）/ `2` 范围外 / `38` `unlocated` / `30` 多切片合并点（`29` 跨博主 + `1` 同店二访）。十一期发布 `media-2026-12-04-nanchang-batch11`（ID `469357576`，8/8 `uploaded`），更新 `media-bundles.json`（总 `386` 条）。
+- **端到端验证**：`node scripts/review-nanchang-data.mjs --require-bundles` **8/8 PASS**，`python scripts/review-nanchang-browser.py` **19/19 PASS**，无 `.local` 干净检出 `npm ci && npm run build`（10 城 `1,185` 封面）及十一期抽样包 `shitu-media-nc-xiaozhuntongxue-7690961595794863039-fa40c1f0d3fc539f.zip` 远端下载+幂等导入（`newFiles: 3 -> 0`）通过；详情见 [nanchang-delivery-20261204.md](output/research/nanchang/nanchang-delivery-20261204.md)。
+
+## 2026-12-03 南昌（`nanchang`）七/八期扩充完成（29 来源 / 26 作者 / 151 片段 / 77 在图点 / 24 多切片合并（23 跨博主），更新 PR #16）
+- **七期与八期增量扩充**：完成七期 3 作品（`章余飞不是章鱼飞` 2025-08-08 标注 `footageNote`、`黄奇怪` `unlocated`、`迟子咕噜噜` 3 处新在图店 + 1 归并 + 3 `unlocated`）及八期 3 作品（`Renyi毅哥` 2025-11-30 标注 `footageNote` 并以门头/玻璃门“胖子”红字跨博主归并至 `胖子水煮店（铁路三村店）`、`图图吃不饱` 无门牌线索诚实标 `unlocated`、`小羊馋馋` 13 段含 `胖子小吃（京山北路店）` / `陶记绿豆饼（大士院店）` / `老字号胖子炒粉（大士院店）` / `芒树下（珠宝街）` 4 处新在图店 + 5 处跨博主归并 + 4 处 `unlocated`）。
+- **全量规模与 Release**：全库现含 `29` 来源 / `26` 作者 / `151` 片段 / `110` 去重点 / `77` 在图点（`117` 条在图片段 100% 绑定 OSM 整型节点主连通分量）/ `2` 范围外 / `32` `unlocated` / `24` 多切片合并点（`23` 跨博主 + `1` 同店二访）。七期发布 `media-2026-12-03-nanchang-batch7`（ID `467307359`，`645,861,463` B），八期发布 `media-2026-12-03-nanchang-batch8`（ID `467560171`，6/6 `uploaded`，0 `starter`，ZIP 共 `432,330,560` B），更新 `media-bundles.json`（总 `376` 条 / 南昌 `29` 条 / `19` Release）。
+- **端到端验证**：`node scripts/review-nanchang-data.mjs --require-bundles` **8/8 PASS**，`python scripts/review-nanchang-browser.py` **19/19 PASS**，无 `.local` 干净检出 `npm ci && npm run build`（10 城 `1,164` 封面）及七/八期 Release 样本远端下载+隔离回导+幂等验证通过；详情见 [nanchang-delivery-20261203.md](output/research/nanchang/nanchang-delivery-20261203.md)。
+
+## 2026-12-02 南昌（`nanchang`）六期扩充完成（23 来源 / 21 作者 / 124 片段 / 69 在图点 / 18 多切片合并（17 跨博主），更新 PR #16）
+- **增量扩充与跨城核实剔除**：完成六期 4 条抖音分享链接查重与实拍核验，其中 3 条实拍于南昌有效入库（`南昌李知恩` 1 段 `云境·豫章宴`、`爱吃西瓜的欢乐` 4 段 `品之味餐厅` / `飞哥烧烤店（系马桩店）` / `味徕地道南昌味（墅溪路店）` / `湖边人家（南湖路店）`、`迈扣来了` 23 段含桃苑/羊子巷/洪都/中山路/船山路/保赤仓等 13 处新在图店、3 处大士院跨博主老店归并、1 处同店二访与 6 处 `unlocated`）；另 1 条 `庞师不是师`（`https://v.douyin.com/Zu7vh9bfErU/`）经核对画面“景德镇北站”与结尾口播确认全程实拍于景德镇而非南昌，已剔除避免混入南昌图面。
+- **全量规模与 Release**：全库现含 `23` 来源 / `21` 作者 / `124` 片段 / `93` 去重点 / `69` 在图点（`99` 条在图片段 100% 绑定 OSM 整型节点主连通分量）/ `2` 范围外 / `23` `unlocated` / `18` 多切片合并点（`17` 跨博主）。六期打包发布 `media-2026-12-02-nanchang-batch6`（ID `466154004`，6/6 `uploaded`，0 `starter`，ZIP 共 `758,965,334` B），更新 `media-bundles.json`（总 `370` 条 / 南昌 `23` 条 / `17` Release）。
+- **端到端验证**：`node scripts/review-nanchang-data.mjs --require-bundles` **8/8 PASS**，`python scripts/review-nanchang-browser.py` **19/19 PASS**，无 `.local` 干净检出 `npm ci && npm run build`（10 城 `1,137` 封面）及远端抽样下载回导+幂等验证通过；详情见 [nanchang-delivery-20261202.md](output/research/nanchang/nanchang-delivery-20261202.md)。
+
+## 2026-12-01 南昌（`nanchang`）四/五期扩充完成（20 来源 / 18 作者 / 96 片段 / 51 在图点 / 16 跨博主归并，更新 PR #16）
+
+在 `codex/city-nanchang-prep` 三期基础上连续响应用户新交的四期 4 条（`老王在中国`、`特别乌啦啦`、`芋泥脑袋不装了`、`达哥在上海`）与五期 5 条（`嘴馋小迟`、`寻味中国`、`TC在中国` 大士院/小柴米篇、`密子君`、`朱孝天`）共 9 条抖音探店链接（其中 2024/2025 年老片 `老王在中国`、`特别乌啦啦`、`达哥在上海`、`密子君`、`朱孝天` 均已补齐 `footageNote`）。全库现含 **20 作品 / 18 独立作者 / 96 段 H.264+AAC 切片 / 69 处去重地点 / 51 处在图美食点（77 段在图切片，16 处跨博主归并，如`小罗子汤店` 5 博主、`老南昌白糖糕` 4 博主、`无矾鸡蛋油条` 4 博主、`堂瓦里`/`杨大娘粽子`/`秦胖子肉陀`/`江鹰包行` 各 3 博主）/ 2 段范围外（`熊庆彬小锅小灶` 2 博主合并）/ 17 段无明确门店街巷线索诚实标 `coordinates: null` / `unlocated`**。
+
+- **公开 Release 与远端导入核验**：
+  - 新增四期 [media-2026-11-30-nanchang-batch4](https://github.com/mzsjlx/shitu/releases/tag/media-2026-11-30-nanchang-batch4)（ID `462986669`，分页核实 **8/8 附件（4 ZIP + 4 `.zip.json`，ZIP 共 `853,248,264` 字节）全部 `uploaded`**、0 `starter`，其中 `达哥`、`老王` 按 `FOODCITY_CRF=28` 压制）。
+  - 新增五期 [media-2026-11-30-nanchang-batch5](https://github.com/mzsjlx/shitu/releases/tag/media-2026-11-30-nanchang-batch5)（ID `463293693`，分页核实 **10/10 附件（5 ZIP + 5 `.zip.json`，ZIP 共 `1,383,352,806` 字节）全部 `uploaded`**、0 `starter`，单包均 `< 1 GiB`）。
+  - 以上四/五期共 18 个附件服务端 `sha256` digest 与 `map-base/data/media-bundles.json`（全库 `367` 条 / 南昌 `20` 条 / `16` 个 Release）100% 一致；并实际从远端 Release 抽样下载四期 `nc-yuninaodai-7661458422240394929`（`39,140,287` B）与五期 `nc-xunweizhongguo-7602642016060722438`（`76,131,042` B），在隔离无 `.local` 临时目录实测首轮 `media:import`（各 `clips: 1, newFiles: 3`）与重复导入（`newFiles: 0`）。
+- **验证与构建范围**：无 `.local` 媒体干净构建通过（10 城 `1,109` 张封面 0 丢失）；`review-nanchang-data.mjs --require-bundles` **8/8 PASS**；`review-nanchang-browser.py` **19/19 PASS**（含 `老南昌白糖糕（大士院）` 4 博主同店切换播放停音、`1440/390/320/736` 四视口与跨城零串台；本机已安装全部 96 段切片实测通过）。详见 [南昌四五期交付记录](output/research/nanchang/nanchang-delivery-20261201.md) 与 [PR #16](https://github.com/mzsjlx/shitu/pull/16)。
+
+## 2026-11-29 南昌（`nanchang`）三期扩充完成（11 来源 / 10 作者 / 73 片段 / 45 在图点 / 12 跨博主归并，更新 PR #16）
+
+在 `codex/city-nanchang-prep` 二期基础上响应用户新交的 4 条抖音链接：其中 1 条（`番茄酱酱.` `PaORScuD060`）跳转指向首期已录入原片 `7620293280337585536` 已自动去重跳过，新增其余 3 作品（`不爱做攻略的兔老师`、`演员王迅` 下水路篇、`日食记`；2025 年老片全量 12 段均已补 `footageNote`）。全库现含 **11 作品 / 10 独立作者 / 73 段 H.264+AAC 切片 / 59 处去重地点 / 45 处在图美食点（58 段在图切片，12 处跨博主归并）/ 2 段范围外（`熊庆彬小锅小灶` 2 博主合并）/ 13 段无明确门店街巷线索诚实标 `coordinates: null` / `unlocated`**。
+
+- **公开 Release 与远端导入核验**：新增 [media-2026-11-29-nanchang-batch3](https://github.com/mzsjlx/shitu/releases/tag/media-2026-11-29-nanchang-batch3)（ID `462826665`），分页核实三期 **6/6 附件（3 ZIP + 3 `.zip.json`，共 `1,096,138,328` 字节，单包均 `< 1 GiB`）全部 `uploaded`**、0 `starter`，服务端 `sha256` digest 与 `map-base/data/media-bundles.json`（全库 `358` 条 / 南昌 `11` 条）100% 一致；从三期 Release 实际远端下载 `nc-wangxun-7477054091148021019`（`141,819,302` 字节，1 片段）在空 `.local` 隔离目录实测首轮 `media:import`（`newFiles: 3`）与重复导入（`newFiles: 0`）。
+- **验证与构建范围**：无 `.local` 媒体干净构建通过（10 城 `1,086` 张封面 0 丢失）；`review-nanchang-data.mjs --require-bundles` **8/8 PASS**；`review-nanchang-browser.py` **19/19 PASS**（含 3 博主 `老南昌白糖糕（大士院）` 切换播放停音、`1440/390/320/736` 四视口与跨城零串台）。详见 [南昌三期交付记录](output/research/nanchang/nanchang-delivery-20261129.md) 与 [PR #16](https://github.com/mzsjlx/shitu/pull/16)。
+
+## 2026-11-28 南昌（`nanchang`）二期扩充完成（8 来源 / 60 片段 / 40 在图点 / 9 跨博主归并，已由三期续扩）
+
+在 `codex/city-nanchang-prep` 首期基础上完成二期 4 条抖音探店视频扩充（`一支凯子`、`Renyi毅哥`、`小魔鱼`、`椰子Ryan`），全库现含 **8 作品 / 8 独立作者 / 60 段 H.264+AAC 切片 / 51 处去重地点 / 40 处在图美食点（49 段在图切片，9 处跨博主归并）/ 1 处范围外（`熊庆彬小锅小灶`）/ 10 段无明确门店街巷线索诚实标 `coordinates: null` / `unlocated`**（100% 绑定 `jiangxi-latest.osm.pbf` 真实整型 `way` 与 `nodeId`，`<= 174.3m` 连通主分量）。
+
+- **公开 Release 与远端导入核验**：新增 [media-2026-11-28-nanchang-batch2](https://github.com/mzsjlx/shitu/releases/tag/media-2026-11-28-nanchang-batch2)（ID `461638914`），分页核实二期 **8/8 附件（4 ZIP + 4 `.zip.json`，共 `811,183,783` 字节）全部 `uploaded`**、0 `starter`，服务端 `sha256` digest 与 `map-base/data/media-bundles.json`（全库 `355` 条 / 南昌 `8` 条）100% 一致；从二期 Release 实际远端下载 `nc-yizhikaizi`（`145,939,809` 字节，10 片段）在空 `.local` 隔离目录实测首轮 `media:import`（`newFiles: 21`）与重复导入（`newFiles: 0`）。
+- **验证与构建范围**：无 `.local` 媒体干净构建通过（10 城 `1,073` 张封面 0 丢失）；`review-nanchang-data.mjs --require-bundles` **8/8 PASS**；`review-nanchang-browser.py` **19/19 PASS**（含 `老南昌白糖糕（大士院）` 多博主切换播放与停音强断言、`1440/390/320/736` 四视口及跨城零串台）。详见 [南昌交付记录](output/research/nanchang/nanchang-delivery-20261128.md) 与 [PR #16](https://github.com/mzsjlx/shitu/pull/16)。
+
+## 2026-11-28 南昌（`nanchang`）首期 4 来源 / 28 片段 / 26 在图点与 Release 全链路就绪（已由二期续扩）
+
+在最新 `origin/main`（9 城基线 `a13549f`）基础上于独立分支 `codex/city-nanchang-prep` 完成南昌（`cityId: "nanchang"`，`sourceId` 前缀 `nc-`）全栈交付：
+
+- **规模与定位口径**：**4 作品 / 4 独立作者 / 28 段 H.264+AAC 切片 / 28 处去重地点 / 26 处在图美食点**（覆盖东湖区大士院、民德路、建德观，西湖区万寿宫/珠宝街/船山路/羊子巷/系马桩/桃苑/广场东路及红谷滩区万象天地，跨赣江直通；**1 处范围外段** `熊庆彬小锅小灶（莲塘力高总店）` 保留真实 WGS84 坐标 `[115.929, 28.5407]` 标 `out-of-bounds` 留库；**1 处未定位段** `地铁A口鸡蛋汉堡` 诚实标 `coordinates: null` / `unlocated` 留库；**0 处跨博主归并**；2024 年旧片 `一坨小草莓` 全量 9 段已补 `footageNote`）。
+- **开放底图与冻结路网**：`nanchang.pmtiles`（`7,251,348` 字节，z15 全 `460/460` 瓦片齐备）；`food-road-network.json` 提取自 Geofabrik 江西省原始切片 `jiangxi-latest.osm.pbf`（快照 `2026-11-25`，`8,882,983` 字节，LF，SHA256 `53f64576bcc2a709a22c17cfacbabdcf408067e3f31067b4a8f9c0ce4707852d`，`128,151` 节点 / `25,276` way），`.gitattributes` 已锁定 LF；`26/26` 在图点均绑定真实整型 OSM `way` 与所属 `nodeId`（`<= 174.3m`），100% 连通主分量（`126,050` 节点）。
+- **公开 Release 与远端导入核验**：[media-2026-11-27-nanchang](https://github.com/mzsjlx/shitu/releases/tag/media-2026-11-27-nanchang)（ID `460853689`）分页核实 **8/8 附件（4 ZIP + 4 `.zip.json`，共 `1,186,760,911` 字节）全部 `uploaded`**、0 `starter`，服务端 SHA256 与 `media-bundles.json`（总 `351` 条 / 南昌 `4` 条）100% 一致。实际从远端下载 `nc-fanqiejiangjiang`（`215,007,666` 字节，17 片段）在隔离空目录完成首轮 `media:import`（`newFiles: 35`）与重复导入（`newFiles: 0`）。
+- **验证与构建范围**：无 `.local` 媒体干净新检出构建通过（10 城 `1,041` 张封面 0 丢失、0 脏文件）；`review-nanchang-data.mjs --require-bundles` **8/8 PASS**；`review-nanchang-browser.py` **18/18 PASS**（双采样播放 `dt >= 0.3s`、切店与 Escape 保留旧 `<video>` 引用 `&&` 强断言、1440/390/320/736 四视口在屏内且媒体占比 `>= 2/3`、跨赣江 3 站直线↔沿路切换、离线单页包 `preview-nanchang.html`、静态页及 4 城防串城）。证据见 [南昌交付记录](output/research/nanchang/nanchang-delivery-20261127.md)。
+
 ## 2026-12-02 昆明 PR #18 与安顺 PR #20 已通过独立复核并相继合入主线（15 城基线就绪）
 
 昆明 `e06f90c`（[PR #18](https://github.com/mzsjlx/shitu/pull/18)）与安顺 `eea4c38`（[PR #20](https://github.com/mzsjlx/shitu/pull/20)）均已通过接收端独立全项复核（0 阻塞项），并在独立集成 worktree 相继以标准非快进合并（`62a5ba2`、`e5910c7`）合入 `origin/main`（按城市/ID 无损合并 5 处多城增量文件）。主线现包含 **15 城**：重庆、长沙、柳州（51 点版）、南京、潮汕、武汉、郑州、哈尔滨、成都、杭州、泉州、扬州、广州、昆明、安顺。

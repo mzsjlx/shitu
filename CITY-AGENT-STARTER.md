@@ -23,6 +23,7 @@
 | 广州 | `guangzhou` | `gz-` | 已合入 `main`（PR #19，`7b68042`，首批 7/7 包已上线） |
 | 昆明 | `kunming` | `km-` | 已合入 `main`（PR #18，`62a5ba2`，两批 22/22 包已上线） |
 | 安顺 | `anshun` | `as-` | 已合入 `main`（PR #20，`e5910c7`，两批 14/14 包已上线） |
+| 南昌 | `nanchang` | `nc-` | 已合入 `main`（PR #16，十二期 44/44 包已上线） |
 | 大同 | `datong` | `dt-` | 制作中（`codex/city-datong-prep`） |
 
 新同学开工前请先与仓库维护者确认未占用的 `cityId` 与 `sourceId` 前缀，避免撞城或撞 ID。
