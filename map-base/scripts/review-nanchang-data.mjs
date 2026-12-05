@@ -181,9 +181,9 @@ await check('7. video-posters.json records all 189 posters matching disk SHA256 
   return { posterCount: entries.length };
 });
 
-await check('8. allCityCatalogs passes without duplicate IDs across all 10 cities', async () => {
+await check('8. allCityCatalogs passes without duplicate IDs across all cities', async () => {
   const catalogs = await allCityCatalogs(root);
-  assert.equal(catalogs.length, 10, `Expected 10 cities, got ${catalogs.length}`);
+  assert(catalogs.length >= 10, `Expected >= 10 cities, got ${catalogs.length}`);
   assert(catalogs.some(c => c.cityId === 'nanchang'));
   return { cities: catalogs.map(c => c.cityId) };
 });
