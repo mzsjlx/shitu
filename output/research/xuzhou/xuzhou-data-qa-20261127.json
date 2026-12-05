@@ -1,0 +1,148 @@
+{
+  "verifiedOn": "2026-11-27",
+  "passed": true,
+  "checks": [
+    {
+      "name": "1. config/cities.json includes valid xuzhou entry and retains all 11 prior cities",
+      "passed": true,
+      "details": {
+        "cityCount": 12,
+        "xuzhouBounds": [
+          117.08,
+          34.12,
+          117.36,
+          34.34
+        ],
+        "amapCityCode": "320300"
+      }
+    },
+    {
+      "name": "2. data/cities/xuzhou/xuzhou.pmtiles bytes and SHA256 match source-manifest.json",
+      "passed": true,
+      "details": {
+        "bytes": 3089376,
+        "sha256": "1de259c0721adfe56ca9acc9724ddcecb5799c101e0f9886fd9b6c7be0fefc18",
+        "upstreamBuild": "20261127.pmtiles"
+      }
+    },
+    {
+      "name": "3. data-audit.json (675/675 tiles) and terrain-manifest.json (137 DEM PNGs) verified on disk",
+      "passed": true,
+      "details": {
+        "vectorTiles": 675,
+        "terrainTiles": 137
+      }
+    },
+    {
+      "name": "4. roads-index.json has valid Xuzhou road groups within bounds",
+      "passed": true,
+      "details": {
+        "roadGroups": 305
+      }
+    },
+    {
+      "name": "5. food-road-network.json bytes and SHA256 match manifest (LF-stable)",
+      "passed": true,
+      "details": {
+        "bytes": 2415005,
+        "sha256": "b167f9acb3124c135253fa66f0121244445a78d9c69eaa2f38cda8ead8e6fa44",
+        "nodes": 35147,
+        "ways": 6911
+      }
+    },
+    {
+      "name": "6. food-road-router validates all 10 numeric OSM anchors (<= 300m), snaps <= 250m, and routes all 45 pairs",
+      "passed": true,
+      "details": {
+        "locatedSegments": 10,
+        "onMapPlaces": 10,
+        "connectedPairs": 45,
+        "maxSnapMetres": 0,
+        "maxAnchorDistMetres": 0,
+        "mashijieToLianglaifeng": "1251m",
+        "tibeiToTongshanZhangdafa": "10582m",
+        "jiuliXuliToJianguoZaodian": "10866m"
+      }
+    },
+    {
+      "name": "7. allCityCatalogs loads 12 cities without collision; Xuzhou 7 sources / 10 segments / 10 places / posters & anchors match disk hashes",
+      "passed": true,
+      "details": {
+        "totalCities": 12,
+        "sources": 7,
+        "authors": 7,
+        "segments": 10,
+        "locatedSegments": 10,
+        "onMapPlaces": 10
+      }
+    },
+    {
+      "name": "8. Global video-posters.json (1212) and dist/data/video-library-assets.json (1212) preserve all 11 prior cities",
+      "passed": true,
+      "details": {
+        "mode": "local-media-present",
+        "globalPosters": 1212,
+        "distAssetsTotal": 1212,
+        "xuzhouPosters": 10,
+        "xuzhouClips": 10
+      }
+    },
+    {
+      "name": "9. Built HTML pages, 10 shop pages, and preview-xuzhou.html are valid",
+      "passed": true,
+      "details": {
+        "previewBytes": 14598530,
+        "shopPages": 10
+      }
+    },
+    {
+      "name": "10. Media bundle integrity (7 sources / 10 clips): isolated import, idempotent repeat import, and wrong-city rejection",
+      "passed": true,
+      "details": {
+        "mode": "local-bundles-isolated-import",
+        "bundleCount": 7,
+        "totalClips": 10,
+        "totalFirstNewFiles": 27,
+        "totalRepeatNewFiles": 0,
+        "wrongCityRejected": true,
+        "bundles": [
+          {
+            "name": "shitu-media-xz-jiezailaile-7615177640996522139-52a555fa9dd02369.zip",
+            "bytes": 164364448,
+            "sha256": "cc8837628efb5a812b2d3f23b15550cba4bf5967f84f6de27e2416ae1ac01ff1"
+          },
+          {
+            "name": "shitu-media-xz-xiaozhang-7704984026990063464-6f128310fe5b679b.zip",
+            "bytes": 17388073,
+            "sha256": "90865215258bb216ce1eade109acbc68c20144f90f32024cf5b00235420afc0d"
+          },
+          {
+            "name": "shitu-media-xz-mizonglaile-7709705532285666810-077e950d2fbb7ee5.zip",
+            "bytes": 182920064,
+            "sha256": "750af9e593730a13cdefcec2d761abb01761a680e8865c1f44f4f26ec8bf6ead"
+          },
+          {
+            "name": "shitu-media-xz-chibupang-7707205619539822810-131dea5142e3d9e3.zip",
+            "bytes": 423117707,
+            "sha256": "6c8b9598ed3bba114a86b364c5a522702b7fa01f0256d3301cb32254ac731cb3"
+          },
+          {
+            "name": "shitu-media-xz-xunweixuzhou-7696729279849188651-b6c79c697db9bfad.zip",
+            "bytes": 114797711,
+            "sha256": "d574a006b348103673ef2064155b73570287ce48a72ba71a4c862173582bb6ab"
+          },
+          {
+            "name": "shitu-media-xz-aichidamifan-7643749962832763584-a7bb27d580a8c92b.zip",
+            "bytes": 18739455,
+            "sha256": "1f76d4ce83350daac64c42965fda73ffdf8fa2c9db20958051198d43cdd3363e"
+          },
+          {
+            "name": "shitu-media-xz-guangchina-7661457726031742821-c372fd88d05fd77a.zip",
+            "bytes": 43966641,
+            "sha256": "4e38a6ae7c6343726f8012ec942339a9bd2e63a3aa3740dbabcf3a7a761869e8"
+          }
+        ]
+      }
+    }
+  ]
+}

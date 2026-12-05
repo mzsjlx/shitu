@@ -1,0 +1,916 @@
+{
+  "schemaVersion": 1,
+  "city": "xuzhou",
+  "reviewedOn": "2026-11-28",
+  "sourcePbf": {
+    "fileName": "jiangsu-261126.osm.pbf",
+    "sourceDate": "2026-11-26",
+    "url": "https://download.geofabrik.de/asia/china/jiangsu-261126.osm.pbf",
+    "sha256": "c59ce7f368da210f5cecf3e9b2ac4157db1ab04b4c0b167be2d1fa88f668b88a",
+    "license": "ODbL 1.0",
+    "attribution": "© OpenStreetMap contributors"
+  },
+  "anchors": [
+    {
+      "segmentId": "xz-jiezailaile-hengxiang-baozi",
+      "name": "恒香包子铺（黄河市场老店）",
+      "kind": "osm-way",
+      "id": 901116825,
+      "nodeId": 8371021769,
+      "anchorName": "苏堤北路",
+      "url": "https://www.openstreetmap.org/way/901116825",
+      "coordinates": [
+        117.162615,
+        34.277232
+      ],
+      "method": "original-way-node",
+      "basis": "video-storefront-and-public-address"
+    },
+    {
+      "segmentId": "xz-xiaozhang-xuli-jidanxiaobing",
+      "name": "徐立鸡蛋小饼·老味豆脑（九里店）",
+      "kind": "osm-way",
+      "id": 1274186546,
+      "nodeId": 7137738862,
+      "anchorName": "苏山头街区道路",
+      "url": "https://www.openstreetmap.org/way/1274186546",
+      "coordinates": [
+        117.125773,
+        34.28908
+      ],
+      "method": "poi-node-and-adjacent-way-node",
+      "basis": "video-storefront-and-search-clue"
+    },
+    {
+      "segmentId": "xz-mizonglaile-tibei-zaocanjie",
+      "name": "堤北早餐街合集（阿兰馄饨·魏记火烧·丸子汤）",
+      "kind": "osm-way",
+      "id": 517231936,
+      "nodeId": 5047827516,
+      "anchorName": "堤北路",
+      "url": "https://www.openstreetmap.org/way/517231936",
+      "coordinates": [
+        117.194808,
+        34.283585
+      ],
+      "method": "original-way-node",
+      "basis": "video-creator-comment-and-street-collection"
+    },
+    {
+      "segmentId": "xz-chibupang-bingge-jidanxiaobing",
+      "name": "饼哥鸡蛋小饼（西区幸福家园）",
+      "kind": "osm-way",
+      "id": 463874015,
+      "nodeId": 3400094338,
+      "anchorName": "淮海西路",
+      "url": "https://www.openstreetmap.org/way/463874015",
+      "coordinates": [
+        117.153334,
+        34.263732
+      ],
+      "method": "poi-node-and-adjacent-way-node",
+      "basis": "video-apron-and-creator-comment"
+    },
+    {
+      "segmentId": "xz-chibupang-pengcheng-wanzitang",
+      "name": "彭城老味丸子汤（西余窑店）",
+      "kind": "osm-way",
+      "id": 452588810,
+      "nodeId": 3987091401,
+      "anchorName": "苏堤路",
+      "url": "https://www.openstreetmap.org/way/452588810",
+      "coordinates": [
+        117.168884,
+        34.255672
+      ],
+      "method": "poi-node-and-adjacent-way-node",
+      "basis": "video-creator-comment-and-osm-neighborhood"
+    },
+    {
+      "segmentId": "xz-xunweixuzhou-mashijie-shatang",
+      "name": "马市街饣它汤（解放南路总店）",
+      "kind": "osm-way",
+      "id": 1460732568,
+      "nodeId": 5059533426,
+      "anchorName": "解放南路",
+      "url": "https://www.openstreetmap.org/way/1460732568",
+      "coordinates": [
+        117.186177,
+        34.257196
+      ],
+      "method": "original-way-node",
+      "basis": "video-storefront-and-public-address"
+    },
+    {
+      "segmentId": "xz-xunweixuzhou-lianglaifeng-wenting",
+      "name": "两来风（文亭街8号旗舰店）",
+      "kind": "osm-way",
+      "id": 136210131,
+      "nodeId": 4571214021,
+      "anchorName": "文亭街",
+      "url": "https://www.openstreetmap.org/way/136210131",
+      "coordinates": [
+        117.177502,
+        34.262266
+      ],
+      "method": "original-way-node",
+      "basis": "video-subtitle-and-storefront"
+    },
+    {
+      "segmentId": "xz-xunweixuzhou-chenkaiwu-shatang",
+      "name": "陈开武老味饣它汤（云东路店）",
+      "kind": "osm-way",
+      "id": 457511242,
+      "nodeId": 4536631656,
+      "anchorName": "云东路",
+      "url": "https://www.openstreetmap.org/way/457511242",
+      "coordinates": [
+        117.18311,
+        34.249359
+      ],
+      "method": "original-way-node",
+      "basis": "video-storefront-and-public-address"
+    },
+    {
+      "segmentId": "xz-aichidamifan-jianguo-zaodian",
+      "name": "建国早点（建国小区锅贴）",
+      "kind": "osm-way",
+      "id": 457125933,
+      "nodeId": 4533196319,
+      "anchorName": "丰储街",
+      "url": "https://www.openstreetmap.org/way/457125933",
+      "coordinates": [
+        117.189473,
+        34.255522
+      ],
+      "method": "poi-node-and-adjacent-way-node",
+      "basis": "video-storefront-and-osm-neighborhood"
+    },
+    {
+      "segmentId": "xz-guangchina-zhangdafa-mixian",
+      "name": "张大发徐州米线（铜山万达上海路店）",
+      "kind": "osm-way",
+      "id": 332895027,
+      "nodeId": 8617459052,
+      "anchorName": "上海路",
+      "url": "https://www.openstreetmap.org/way/332895027",
+      "coordinates": [
+        117.181018,
+        34.204396
+      ],
+      "method": "original-way-node",
+      "basis": "video-storefront-and-platform-poi"
+    },
+    {
+      "segmentId": "xz-juanjuan-yuchen-yangrouchuan",
+      "name": "昱琛小两口羊肉串（苏宁店）",
+      "kind": "osm-way",
+      "id": 1554789857,
+      "nodeId": 3400094390,
+      "anchorName": "解放北路",
+      "url": "https://www.openstreetmap.org/way/1554789857",
+      "coordinates": [
+        117.185998,
+        34.267659
+      ],
+      "method": "original-way-node",
+      "basis": "video-platform-poi-and-storefront"
+    },
+    {
+      "segmentId": "xz-yangyang-azheng-shaokao",
+      "name": "阿正烧烤（奥都花园店）",
+      "kind": "osm-way",
+      "id": 962066084,
+      "nodeId": 5786289163,
+      "anchorName": "紫金路",
+      "url": "https://www.openstreetmap.org/way/962066084",
+      "coordinates": [
+        117.303645,
+        34.225022
+      ],
+      "method": "poi-node-and-adjacent-way-node",
+      "basis": "video-creator-comment-and-osm-neighborhood"
+    },
+    {
+      "segmentId": "xz-lixiaobai-bafang-shaokao",
+      "name": "八方烧烤（铜山万达店）",
+      "kind": "osm-way",
+      "id": 332895027,
+      "nodeId": 3400124673,
+      "anchorName": "上海路",
+      "url": "https://www.openstreetmap.org/way/332895027",
+      "coordinates": [
+        117.180305,
+        34.197335
+      ],
+      "method": "original-way-node",
+      "basis": "video-storefront-and-platform-poi"
+    },
+    {
+      "segmentId": "xz-lijiuri-zhenhe-shaokao",
+      "name": "镇河小区烧烤",
+      "kind": "osm-way",
+      "id": 457511236,
+      "nodeId": 7415148967,
+      "anchorName": "镇河街",
+      "url": "https://www.openstreetmap.org/way/457511236",
+      "coordinates": [
+        117.188676,
+        34.269956
+      ],
+      "method": "original-way-node",
+      "basis": "video-subtitle-and-osm-street"
+    },
+    {
+      "segmentId": "xz-yisuan-huxiyayuan-laoweishaokao",
+      "name": "徐州老味烧烤店（湖西雅苑店）",
+      "kind": "osm-way",
+      "id": 901122214,
+      "nodeId": 13660679874,
+      "anchorName": "开元路",
+      "url": "https://www.openstreetmap.org/way/901122214",
+      "coordinates": [
+        117.119767,
+        34.243972
+      ],
+      "method": "poi-node-and-adjacent-way-node",
+      "basis": "video-creator-comment-and-osm-neighborhood"
+    },
+    {
+      "segmentId": "xz-cange-yuanjie-shaokao",
+      "name": "袁姐烧烤（津浦东路店）",
+      "kind": "osm-way",
+      "id": 403104488,
+      "nodeId": 3393274884,
+      "anchorName": "津浦东路",
+      "url": "https://www.openstreetmap.org/way/403104488",
+      "coordinates": [
+        117.203516,
+        34.261796
+      ],
+      "method": "original-way-node",
+      "basis": "video-title-and-public-address"
+    },
+    {
+      "segmentId": "xz-ichrislee-bajie-shaokaocheng",
+      "name": "八戒烧烤城（总店）",
+      "kind": "osm-way",
+      "id": 154376455,
+      "nodeId": 7923589463,
+      "anchorName": "迎宾大道",
+      "url": "https://www.openstreetmap.org/way/154376455",
+      "coordinates": [
+        117.206801,
+        34.232363
+      ],
+      "method": "original-way-node",
+      "basis": "video-label-and-public-address"
+    },
+    {
+      "segmentId": "xz-ichrislee-fujie-shouganmian",
+      "name": "付姐手擀面（铜沛路店）",
+      "kind": "osm-way",
+      "id": 450518497,
+      "nodeId": 7430874473,
+      "anchorName": "铜沛路",
+      "url": "https://www.openstreetmap.org/way/450518497",
+      "coordinates": [
+        117.176669,
+        34.274911
+      ],
+      "method": "original-way-node",
+      "basis": "video-subtitle-and-public-address"
+    },
+    {
+      "segmentId": "xz-ichrislee-yuanjie-shaokao",
+      "name": "袁姐烧烤（津浦东路店）",
+      "kind": "osm-way",
+      "id": 403104488,
+      "nodeId": 3393274884,
+      "anchorName": "津浦东路",
+      "url": "https://www.openstreetmap.org/way/403104488",
+      "coordinates": [
+        117.203516,
+        34.261796
+      ],
+      "method": "original-way-node",
+      "basis": "video-menu-subtitle-and-same-branch-merge"
+    },
+    {
+      "segmentId": "xz-ichrislee-lingdang-shaokao",
+      "name": "铃铛烧烤（黄山陇老店）",
+      "kind": "osm-way",
+      "id": 793874096,
+      "nodeId": 7424197082,
+      "anchorName": "黄山路",
+      "url": "https://www.openstreetmap.org/way/793874096",
+      "coordinates": [
+        117.227332,
+        34.257878
+      ],
+      "method": "poi-node-and-adjacent-way-node",
+      "basis": "video-subtitle-and-creator-comment"
+    },
+    {
+      "segmentId": "xz-ichrislee-jiaqing-shaokao",
+      "name": "贾青烧烤（丰储街店）",
+      "kind": "osm-way",
+      "id": 457125935,
+      "nodeId": 4533196322,
+      "anchorName": "丰储街",
+      "url": "https://www.openstreetmap.org/way/457125935",
+      "coordinates": [
+        117.187034,
+        34.255441
+      ],
+      "method": "original-way-node",
+      "basis": "video-label-and-adjacent-ticket"
+    },
+    {
+      "segmentId": "xz-ichrislee-yier-shaokao",
+      "name": "一二龙虾羊肉串（丰储街店）",
+      "kind": "osm-way",
+      "id": 457125935,
+      "nodeId": 4533196321,
+      "anchorName": "丰储街",
+      "url": "https://www.openstreetmap.org/way/457125935",
+      "coordinates": [
+        117.187446,
+        34.255469
+      ],
+      "method": "original-way-node",
+      "basis": "video-receipt-and-storefront"
+    },
+    {
+      "segmentId": "xz-ichrislee-dalaochen-shaokao",
+      "name": "大佬陈·徐州非遗烧烤（永安街店）",
+      "kind": "osm-way",
+      "id": 452588809,
+      "nodeId": 3276140934,
+      "anchorName": "王陵路",
+      "url": "https://www.openstreetmap.org/way/452588809",
+      "coordinates": [
+        117.167859,
+        34.259264
+      ],
+      "method": "poi-node-and-adjacent-way-node",
+      "basis": "video-label-and-public-address"
+    },
+    {
+      "segmentId": "xz-ichrislee-lvdi-sanzhiyang",
+      "name": "绿地三只羊羊肉串（绿地世纪城片区）",
+      "kind": "osm-way",
+      "id": 332886287,
+      "nodeId": 6202010277,
+      "anchorName": "庆丰路",
+      "url": "https://www.openstreetmap.org/way/332886287",
+      "coordinates": [
+        117.244577,
+        34.249053
+      ],
+      "method": "poi-node-and-adjacent-way-node",
+      "basis": "video-label-and-osm-neighborhood"
+    },
+    {
+      "segmentId": "xz-ichrislee-69hao-yangrouchuan",
+      "name": "69号羊肉串（西区湖滨老店）",
+      "kind": "osm-way",
+      "id": 417535748,
+      "nodeId": 14149578615,
+      "anchorName": "湖北路",
+      "url": "https://www.openstreetmap.org/way/417535748",
+      "coordinates": [
+        117.139683,
+        34.251262
+      ],
+      "method": "poi-node-and-adjacent-way-node",
+      "basis": "video-subtitle-and-public-address"
+    },
+    {
+      "segmentId": "xz-yikouwini-xiaoliangkou-diguoji",
+      "name": "小两口地锅鸡（富国街店）",
+      "coordinates": [
+        117.177083,
+        34.267394
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 136208345,
+      "osmNodeId": 1494492784,
+      "osmRoadName": "富国街",
+      "basis": "video-hashtag-and-osm-street",
+      "reviewedOn": "2026-11-29"
+    },
+    {
+      "segmentId": "xz-shenbaobao-baiwei-diguoji",
+      "name": "忠立·百味地锅鸡（回龙窝店）",
+      "coordinates": [
+        117.185981,
+        34.261091
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 1460732568,
+      "osmNodeId": 14144667339,
+      "osmRoadName": "解放南路",
+      "basis": "video-subtitle-and-platform-poi",
+      "reviewedOn": "2026-11-29"
+    },
+    {
+      "segmentId": "xz-shaofeng-pengzu-meiwei",
+      "name": "彭祖美味（富国街醒狮小区店）",
+      "coordinates": [
+        117.1782,
+        34.267475
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 136208345,
+      "osmNodeId": 4557997971,
+      "osmRoadName": "富国街",
+      "basis": "video-storefront-and-platform-poi",
+      "reviewedOn": "2026-11-29"
+    },
+    {
+      "segmentId": "xz-daisuan-geji-diguoji",
+      "name": "葛记地锅鸡（殷庄轻工路二店）",
+      "coordinates": [
+        117.20227,
+        34.29674
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 1554800880,
+      "osmNodeId": 14144744463,
+      "osmRoadName": "奔腾大道",
+      "basis": "video-storefront-and-platform-poi",
+      "reviewedOn": "2026-11-29"
+    },
+    {
+      "segmentId": "xz-manman-laojia-diguo",
+      "name": "老家地锅（黄山垄店）",
+      "coordinates": [
+        117.222533,
+        34.261044
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 793874096,
+      "osmNodeId": 7827536411,
+      "osmRoadName": "黄山路",
+      "basis": "video-brand-logo-and-creator-comment",
+      "reviewedOn": "2026-11-29"
+    },
+    {
+      "segmentId": "xz-dingding-jiuli-pichaiyuan",
+      "name": "九里劈柴院（甜甜公鸡馆）",
+      "coordinates": [
+        117.14116,
+        34.301772
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 764019872,
+      "osmNodeId": 4535726005,
+      "osmRoadName": "平山北路",
+      "basis": "video-courtyard-and-platform-poi",
+      "reviewedOn": "2026-11-29"
+    },
+    {
+      "segmentId": "xz-zhangtongxue-mianbu-diguoji",
+      "name": "路家棉布地锅鸡（铜山新区上海路店）",
+      "coordinates": [
+        117.179227,
+        34.188524
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 332895027,
+      "osmNodeId": 5060334967,
+      "osmRoadName": "上海路",
+      "basis": "video-storefront-and-platform-poi",
+      "reviewedOn": "2026-11-29"
+    },
+    {
+      "segmentId": "xz-caomei-yiba-yeshi",
+      "name": "壹捌夜市（1818美食广场）",
+      "coordinates": [
+        117.181017,
+        34.271637
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 395909252,
+      "osmNodeId": 4666660984,
+      "osmRoadName": "夹河街",
+      "basis": "video-gateway-and-platform-poi",
+      "reviewedOn": "2026-11-30"
+    },
+    {
+      "segmentId": "xz-banshao-fuguojie-yeshi",
+      "name": "富国街夜市",
+      "coordinates": [
+        117.179779,
+        34.267539
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 136208345,
+      "osmNodeId": 4180910427,
+      "osmRoadName": "富国街",
+      "basis": "video-subtitle-and-osm-street",
+      "reviewedOn": "2026-11-30"
+    },
+    {
+      "segmentId": "xz-xiaoliu-xianghe-yeshi",
+      "name": "祥和夜市",
+      "coordinates": [
+        117.19673,
+        34.297244
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 1554800880,
+      "osmNodeId": 14144744476,
+      "osmRoadName": "奔腾大道",
+      "basis": "video-comments-and-osm-neighborhood",
+      "reviewedOn": "2026-11-30"
+    },
+    {
+      "segmentId": "xz-jiangtaigong-shida-yeshi",
+      "name": "师大夜市（铜山南京路步行街）",
+      "coordinates": [
+        117.175433,
+        34.193377
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 1055075451,
+      "osmNodeId": 9695031385,
+      "osmRoadName": "南京路步行街",
+      "basis": "video-title-creator-comment-and-osm-street",
+      "reviewedOn": "2026-11-30"
+    },
+    {
+      "segmentId": "xz-taozi-minfuyuan-yeshi",
+      "name": "民富园夜市",
+      "coordinates": [
+        117.23292,
+        34.248104
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 457501251,
+      "osmNodeId": 1669177971,
+      "osmRoadName": "民祥园路",
+      "basis": "video-subtitle-and-platform-poi",
+      "reviewedOn": "2026-11-30"
+    },
+    {
+      "segmentId": "xz-xiaochu-kuangda-nanhu-yeshi",
+      "name": "矿大南湖夜市（南湖美食广场）",
+      "coordinates": [
+        117.132629,
+        34.214826
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 273640666,
+      "osmNodeId": 2784759593,
+      "osmRoadName": "学苑南路",
+      "basis": "video-title-and-platform-poi",
+      "reviewedOn": "2026-11-30"
+    },
+    {
+      "segmentId": "xz-xiaoming-xiyuan-yeshi",
+      "name": "西苑夜市（黄河南路）",
+      "coordinates": [
+        117.150812,
+        34.270664
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 417555703,
+      "osmNodeId": 4180909636,
+      "osmRoadName": "二环西路",
+      "basis": "video-gateway-and-platform-poi",
+      "reviewedOn": "2026-11-30"
+    },
+    {
+      "segmentId": "xz-qiaobaiyi-liyali-dapaidang",
+      "name": "李呀理徐州大排档（万科淮海新天地店）",
+      "coordinates": [
+        117.140935,
+        34.26412
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 471689458,
+      "osmNodeId": 4658502072,
+      "osmRoadName": "新淮海西路",
+      "basis": "video-creator-comment-and-platform-poi",
+      "reviewedOn": "2026-12-01"
+    },
+    {
+      "segmentId": "xz-chiwantuan-laoxuzhou-dapaidang",
+      "name": "老徐州大排档（矿大文昌店）",
+      "coordinates": [
+        117.190352,
+        34.224625
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 461053763,
+      "osmNodeId": 1091457592,
+      "osmRoadName": "解放南路",
+      "basis": "video-title-and-platform-poi",
+      "reviewedOn": "2026-12-01"
+    },
+    {
+      "segmentId": "xz-dongshizhang-xiabaihu-dapaidang",
+      "name": "虾摆呼超级大排档（中环广场总店）",
+      "coordinates": [
+        117.177649,
+        34.278129
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 93890883,
+      "osmNodeId": 4547527409,
+      "osmRoadName": "环城路",
+      "basis": "video-signboard-and-platform-poi",
+      "reviewedOn": "2026-12-01"
+    },
+    {
+      "segmentId": "xz-heshilao-zhuhuohuo-dapaidang",
+      "name": "朱火火徐州大排档（庆丰路店）",
+      "coordinates": [
+        117.245272,
+        34.246393
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 1160394109,
+      "osmNodeId": 10792404913,
+      "osmRoadName": "庆丰路",
+      "basis": "video-signboard-and-platform-poi",
+      "reviewedOn": "2026-12-01"
+    },
+    {
+      "segmentId": "xz-aituangou-jiuba-dapaidang",
+      "name": "玖捌大排档（汉源大道店）",
+      "coordinates": [
+        117.261189,
+        34.259475
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 793925092,
+      "osmNodeId": 7827442284,
+      "osmRoadName": "黄山大道",
+      "basis": "video-subtitle-and-platform-poi",
+      "reviewedOn": "2026-12-01"
+    },
+    {
+      "segmentId": "xz-xiaoguo-wangpaopao-dapaidang",
+      "name": "王跑跑大排档（荣益广场店）",
+      "coordinates": [
+        117.121267,
+        34.258328
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 471688379,
+      "osmNodeId": 8371071849,
+      "osmRoadName": "新淮海西路",
+      "basis": "video-subtitle-signboard-and-platform-poi",
+      "reviewedOn": "2026-12-01"
+    },
+    {
+      "segmentId": "xz-xiaomaoni-tiantaishangjian-dapaidang",
+      "name": "天台上见大排档（翟山店）",
+      "coordinates": [
+        117.188454,
+        34.206122
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 332895041,
+      "osmNodeId": 3400139190,
+      "osmRoadName": "北京路",
+      "basis": "video-signboard-and-platform-poi",
+      "reviewedOn": "2026-12-01"
+    },
+    {
+      "segmentId": "xz-linshishanggang-fenghehui-buffet",
+      "name": "丰禾会蒸汽活海鲜自助（金地商都店）",
+      "coordinates": [
+        117.179701,
+        34.269103
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 332889715,
+      "osmNodeId": 4532638882,
+      "osmRoadName": "中山北路",
+      "basis": "video-signboard-and-platform-poi",
+      "reviewedOn": "2026-12-02"
+    },
+    {
+      "segmentId": "xz-najie-wuliao-buffet",
+      "name": "無燎鲜货火锅自助（云龙万达店）",
+      "coordinates": [
+        117.238938,
+        34.253497
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 764296070,
+      "osmNodeId": 3400078096,
+      "osmRoadName": "和平大道",
+      "basis": "video-subtitle-and-platform-poi",
+      "reviewedOn": "2026-12-02"
+    },
+    {
+      "segmentId": "xz-xiaoshui-ruxu-sukiyaki-buffet",
+      "name": "入绪寿喜烧自助（苏宁广场店）",
+      "coordinates": [
+        117.184315,
+        34.264999
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 463874052,
+      "osmNodeId": 4551857990,
+      "osmRoadName": "淮海东路",
+      "basis": "video-title-and-platform-poi",
+      "reviewedOn": "2026-12-02"
+    },
+    {
+      "segmentId": "xz-dandan-xusanfeng-frog-buffet",
+      "name": "徐三疯美蛙鱼头火锅（西安北路店）",
+      "coordinates": [
+        117.1701,
+        34.274176
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 456645947,
+      "osmNodeId": 4529008903,
+      "osmRoadName": "西安北路",
+      "basis": "video-and-platform-poi",
+      "reviewedOn": "2026-12-02"
+    },
+    {
+      "segmentId": "xz-wutongxue-jinmeina-bbq-buffet",
+      "name": "金美娜无限自助烤肉（苏宁广场店）",
+      "coordinates": [
+        117.184969,
+        34.26764
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 136208363,
+      "osmNodeId": 4499451307,
+      "osmRoadName": "河清路",
+      "basis": "video-creator-comment-and-platform-poi",
+      "reviewedOn": "2026-12-02"
+    },
+    {
+      "segmentId": "xz-manghejun-kaiyuan-lake-buffet",
+      "name": "徐州开元名都大酒店·香榭丽西餐厅（云龙湖自助）",
+      "coordinates": [
+        117.127665,
+        34.244779
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 93890878,
+      "osmNodeId": 3393186313,
+      "osmRoadName": "湖西路",
+      "basis": "video-exterior-and-platform-poi",
+      "reviewedOn": "2026-12-02"
+    },
+    {
+      "segmentId": "xz-shanshan-sheraton-buffet",
+      "name": "徐州喜来登酒店自助餐（大学路店）",
+      "coordinates": [
+        117.136614,
+        34.177596
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 135198439,
+      "osmNodeId": 6710494829,
+      "osmRoadName": "珠江西路",
+      "basis": "video-exterior-signboard-and-platform-poi",
+      "reviewedOn": "2026-12-02"
+    },
+    {
+      "segmentId": "xz-ranranjie-zhangyuxiaowanzi-stall",
+      "name": "然然姐爆浆章鱼小丸子摊（铜山万达金街）",
+      "coordinates": [
+        117.181221,
+        34.194087
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 1466927569,
+      "osmNodeId": 13454795627,
+      "osmRoadName": "万达金街",
+      "basis": "video-signboard-and-platform-poi",
+      "reviewedOn": "2026-12-02"
+    },
+    {
+      "segmentId": "xz-achenluroufan-baolong-stall",
+      "name": "阿晨卤肉饭摊（云龙宝龙广场）",
+      "coordinates": [
+        117.243307,
+        34.253671
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 417520660,
+      "osmNodeId": 1669178022,
+      "osmRoadName": "和平大道",
+      "basis": "video-and-platform-poi",
+      "reviewedOn": "2026-12-02"
+    },
+    {
+      "segmentId": "xz-zaoxiaoyu-donggejie-stall",
+      "name": "糟小鱼夫妇糟鱼小摊（东阁街菜市场疏导点）",
+      "coordinates": [
+        117.192561,
+        34.273011
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 457511231,
+      "osmNodeId": 4536619867,
+      "osmRoadName": "东华路",
+      "basis": "video-title-signboard-and-platform-poi",
+      "reviewedOn": "2026-12-02"
+    },
+    {
+      "segmentId": "xz-xiaowu-jianghaohao-ditanhuoguo",
+      "name": "江好好菜市地摊火锅（开明市场西门）",
+      "coordinates": [
+        117.238115,
+        34.257701
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 793878912,
+      "osmNodeId": 7827536389,
+      "osmRoadName": "黄山路",
+      "basis": "video-subtitle-comments-and-platform-poi",
+      "reviewedOn": "2026-12-02"
+    },
+    {
+      "segmentId": "xz-xiaowen-tanghulu-stall",
+      "name": "小稳家花样冰糖葫芦推车（师大南京路步行街）",
+      "coordinates": [
+        117.175684,
+        34.194837
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 1055075450,
+      "osmNodeId": 9695031381,
+      "osmRoadName": "南京路",
+      "basis": "video-title-signboard-and-osm-street",
+      "reviewedOn": "2026-12-02"
+    },
+    {
+      "segmentId": "xz-qiaomei-xianghe-xiaocai-stall",
+      "name": "巧妹小菜（祥和16年三轮车老摊）",
+      "coordinates": [
+        117.194327,
+        34.297523
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 136205810,
+      "osmNodeId": 1494481074,
+      "osmRoadName": "奔腾大道",
+      "basis": "video-subtitle-signboard-and-osm-neighborhood",
+      "reviewedOn": "2026-12-02"
+    },
+    {
+      "segmentId": "xz-latiaoayi-fuguojie-latiao-stall",
+      "name": "60后老阿姨手工辣条摊（富国街）",
+      "coordinates": [
+        117.176242,
+        34.267436
+      ],
+      "coordinateSystem": "WGS84",
+      "anchorKind": "osm-way",
+      "osmWayId": 320910026,
+      "osmNodeId": 4532638854,
+      "osmRoadName": "富国街",
+      "basis": "video-title-subtitle-and-osm-street",
+      "reviewedOn": "2026-12-02"
+    }
+  ],
+  "updatedAt": "2026-12-02"
+}

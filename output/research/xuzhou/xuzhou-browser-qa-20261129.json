@@ -1,0 +1,261 @@
+{
+  "verifiedOn": "2026-11-29",
+  "passed": true,
+  "checks": [
+    {
+      "name": "1. Map readiness signal and Xuzhou title",
+      "passed": true,
+      "details": {
+        "statusText": "徐州地图已展开",
+        "title": "食途 · 徐州地图"
+      }
+    },
+    {
+      "name": "2. Exact 31 on-map Xuzhou food cards rendered (10 B1 Breakfast + 14 B2 BBQ + 7 B3 Diguoji)",
+      "passed": true,
+      "details": {
+        "cardCount": 31
+      }
+    },
+    {
+      "name": "3. Verified Xuzhou B1 Breakfast, B2 BBQ & B3 Diguoji shop names present on map",
+      "passed": true,
+      "details": {
+        "totalCards": 31
+      }
+    },
+    {
+      "name": "4. Desktop 1440x960 popover in viewport and media area >= 2/3 on B3 Diguoji stop",
+      "passed": true,
+      "details": {
+        "shop": "忠立·百味地锅鸡（回龙窝店）",
+        "popoverWidth": 310,
+        "popoverHeight": 382,
+        "mediaWidth": 296,
+        "mediaHeight": 267,
+        "ratio": 0.6682619540861624,
+        "inViewport": true,
+        "bounds": {
+          "left": 663,
+          "top": 88,
+          "right": 973,
+          "bottom": 470,
+          "vw": 1440,
+          "vh": 960
+        }
+      }
+    },
+    {
+      "name": "5. Real playback advances across two samples (dt >= 0.3s, playing)",
+      "passed": true,
+      "details": {
+        "shop": "忠立·百味地锅鸡（回龙窝店）",
+        "s1": {
+          "t": 0,
+          "paused": false,
+          "readyState": 4
+        },
+        "s2": {
+          "t": 0.937195,
+          "paused": false,
+          "readyState": 4
+        },
+        "dt": 0.937
+      }
+    },
+    {
+      "name": "6. Shop switch stops & clears old video (&& assertion), plays new video, and Escape cleans up",
+      "passed": true,
+      "details": {
+        "shop2": "路家棉布地锅鸡（铜山新区上海路店）",
+        "v1AfterSwitch": {
+          "exists": true,
+          "paused": true,
+          "srcAttr": null
+        },
+        "dt2": 1.001,
+        "v2AfterEsc": {
+          "popoverHidden": true,
+          "exists": true,
+          "paused": true,
+          "srcAttr": null
+        }
+      }
+    },
+    {
+      "name": "7. Multi-creator 2-blogger switch on 袁姐烧烤 stops & clears Creator 1 (&&), advances Creator 2, and Escape cleans up",
+      "passed": true,
+      "details": {
+        "shop": "袁姐烧烤（津浦东路店）",
+        "clipButtons": [
+          {
+            "id": "xz-ichrislee-yuanjie-shaokao",
+            "author": "iChris-Lee",
+            "pressed": "true"
+          },
+          {
+            "id": "xz-cange-yuanjie-shaokao",
+            "author": "灿哥逛徐州",
+            "pressed": "false"
+          }
+        ],
+        "dtMc1": 1.001,
+        "mc1AfterSwitch": {
+          "exists": true,
+          "paused": true,
+          "srcAttr": null
+        },
+        "btn2Pressed": "true",
+        "dtMc2": 0.993,
+        "mc2AfterEsc": {
+          "popoverHidden": true,
+          "exists": true,
+          "paused": true,
+          "srcAttr": null
+        },
+        "screenshot": "D:\\美食地图\\map-base\\.local\\worktrees\\xuzhou-prep\\map-base\\..\\output\\research\\xuzhou\\screenshots\\xuzhou-yuanjie-multicreator-1440.png"
+      }
+    },
+    {
+      "name": "8. Direct and real-road cross-city routing compute & isolate localStorage to xuzhou",
+      "passed": true,
+      "details": {
+        "directSummary": "我的想去 6 站想去 直线约 33.8 公里 直线 沿路 1 徐州地锅鸡 / 30年老字号 2 铜山地锅鸡 / 地方老牌 3 老城老店 / 羊肉串 4 柴火地锅鸡 / 农家土灶院 5 徐州地锅鸡 / 社区老店 6 徐州地锅鸡 / 柴火地锅名店 一起看 ↗ 安排顺序",
+        "roadSummary": "我的想去 6 站想去 沿路约 41.8 公里 直线 沿路 1 徐州地锅鸡 / 30年老字号 2 铜山地锅鸡 / 地方老牌 3 老城老店 / 羊肉串 4 柴火地锅鸡 / 农家土灶院 5 徐州地锅鸡 / 社区老店 6 徐州地锅鸡 / 柴火地锅名店 一起看 ↗ 安排顺序",
+        "storage": {
+          "wants": "[\"video-xz-shenbaobao-baiwei-diguoji\",\"video-xz-zhangtongxue-mianbu-diguoji\",\"video-xz-ichrislee-yuanjie-shaokao\",\"video-xz-dingding-jiuli-pichaiyuan\",\"video-xz-daisuan-geji-diguoji\",\"video-xz-manman-laojia-diguo\"]",
+          "mode": "road",
+          "cqWants": null,
+          "qzWants": null
+        }
+      }
+    },
+    {
+      "name": "9. Desktop 1440x960 screenshot saved",
+      "passed": true,
+      "details": {
+        "file": "D:\\美食地图\\map-base\\.local\\worktrees\\xuzhou-prep\\map-base\\..\\output\\research\\xuzhou\\screenshots\\xuzhou-desktop-1440.png"
+      }
+    },
+    {
+      "name": "10. Cross-city regression clean (Chongqing 81 & Quanzhou 66, zero Xuzhou contamination)",
+      "passed": true,
+      "details": {
+        "cqCardCount": 81,
+        "qzCardCount": 66
+      }
+    },
+    {
+      "name": "11. Mobile 390x844 popover in viewport and media area >= 2/3",
+      "passed": true,
+      "details": {
+        "popoverWidth": 260,
+        "popoverHeight": 380,
+        "mediaWidth": 246,
+        "mediaHeight": 268,
+        "ratio": 0.6672874493927126,
+        "inViewport": true,
+        "bounds": {
+          "left": 118,
+          "top": 293,
+          "right": 378,
+          "bottom": 673,
+          "vw": 390,
+          "vh": 844
+        }
+      }
+    },
+    {
+      "name": "12. Mobile 390x844 screenshot saved",
+      "passed": true,
+      "details": {
+        "file": "D:\\美食地图\\map-base\\.local\\worktrees\\xuzhou-prep\\map-base\\..\\output\\research\\xuzhou\\screenshots\\xuzhou-mobile-390.png"
+      }
+    },
+    {
+      "name": "13. Small 320x680 popover in viewport and media area >= 2/3",
+      "passed": true,
+      "details": {
+        "popoverWidth": 260,
+        "popoverHeight": 380,
+        "mediaWidth": 246,
+        "mediaHeight": 268,
+        "ratio": 0.6672874493927126,
+        "inViewport": true,
+        "bounds": {
+          "left": 48,
+          "top": 76,
+          "right": 308,
+          "bottom": 456,
+          "vw": 320,
+          "vh": 680
+        }
+      }
+    },
+    {
+      "name": "14. Small 320x680 screenshot saved",
+      "passed": true,
+      "details": {
+        "file": "D:\\美食地图\\map-base\\.local\\worktrees\\xuzhou-prep\\map-base\\..\\output\\research\\xuzhou\\screenshots\\xuzhou-small-320.png"
+      }
+    },
+    {
+      "name": "15. Short landscape 736x414 popover in viewport and media area >= 2/3",
+      "passed": true,
+      "details": {
+        "popoverWidth": 310,
+        "popoverHeight": 330,
+        "mediaWidth": 296,
+        "mediaHeight": 231,
+        "ratio": 0.6683870967741935,
+        "inViewport": true,
+        "bounds": {
+          "left": 404,
+          "top": 72,
+          "right": 714,
+          "bottom": 402,
+          "vw": 736,
+          "vh": 414
+        }
+      }
+    },
+    {
+      "name": "16. Short landscape 736x414 screenshot saved",
+      "passed": true,
+      "details": {
+        "file": "D:\\美食地图\\map-base\\.local\\worktrees\\xuzhou-prep\\map-base\\..\\output\\research\\xuzhou\\screenshots\\xuzhou-landscape-736.png"
+      }
+    },
+    {
+      "name": "17. No-media fallback decodes real Git poster and displays 视频待同步",
+      "passed": true,
+      "details": {
+        "posterLoaded": true,
+        "missingText": "视频待同步"
+      }
+    },
+    {
+      "name": "18. Standalone preview-xuzhou.html renders all 31 Xuzhou stops and base view searches Xuzhou roads",
+      "passed": true,
+      "details": {
+        "cardCount": 31,
+        "roadHitsForFuguoJie": 1
+      }
+    },
+    {
+      "name": "19. HTTP directory pages places-xuzhou.html and videos-xuzhou.html render all B1+B2+B3 stops, 2-video badge & creators",
+      "passed": true,
+      "details": {
+        "placesOK": true,
+        "videosOK": true
+      }
+    },
+    {
+      "name": "20. Zero unhandled page errors across all checks",
+      "passed": true,
+      "details": {
+        "errors": []
+      }
+    }
+  ]
+}

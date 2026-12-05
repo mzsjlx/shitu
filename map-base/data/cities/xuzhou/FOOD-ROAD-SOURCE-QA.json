@@ -1,0 +1,12 @@
+{
+  "verifiedOn": "2026-11-27",
+  "passed": true,
+  "sourceSHA256": "c59ce7f368da210f5cecf3e9b2ac4157db1ab04b4c0b167be2d1fa88f668b88a",
+  "nodesChecked": 35147,
+  "waysChecked": 6911,
+  "checks": [
+    "Every retained node ID exists in the frozen PBF, with identical coordinates and retained tags.",
+    "Every retained way ID exists in the frozen PBF, with identical full node order and retained tags."
+  ],
+  "scope": "Original-source preservation only; no current access or shop-entrance verification."
+}

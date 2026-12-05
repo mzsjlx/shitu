@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 1,
+  "city": "xuzhou",
+  "source": "Protomaps / OpenStreetMap",
+  "scope": "徐州主城区及铜山新区、大学城片区（涵盖云龙湖/云龙山、彭城广场、户部山/回龙窝、富国街/丰储街、民富园、徐州站/徐州东站及铜山万达/矿大南湖片区）",
+  "bounds": [
+    117.08,
+    34.12,
+    117.36,
+    34.34
+  ],
+  "sourceZoom": 15,
+  "archiveBytes": 3089376,
+  "archiveHeader": {
+    "minZoom": 0,
+    "maxZoom": 15,
+    "bounds": [
+      117.08,
+      34.12,
+      117.36,
+      34.34
+    ]
+  },
+  "osmReplicationTime": "2026-11-27T04:00:00Z",
+  "counters": {
+    "requestedTiles": 675,
+    "presentTiles": 675,
+    "roadLineFragments": 4096,
+    "namedRoadLineFragments": 1688,
+    "unnamedRoadLineFragments": 2408,
+    "nonRoadTransportFragmentsExcluded": 726,
+    "buildingPolygonFragments": 2922,
+    "buildingFragmentsWithPositiveHeight": 59,
+    "buildingFragmentsWithoutPositiveHeight": 2863,
+    "namedRoadGroups": 305
+  },
+  "roadClassCounts": {
+    "major_road": 2530,
+    "minor_road": 1130,
+    "highway": 165,
+    "path": 271
+  },
+  "checks": {
+    "finiteAndClippedSearchBoundsAndAnchors": true,
+    "everyRequestedTilePresent": true,
+    "roadFragmentsHaveNamedOrUnnamedCounts": true,
+    "buildingHeightCountsBalance": true
+  },
+  "samples": {
+    "奥体路": {
+      "exact": {
+        "id": "road:奥体路",
+        "class": "major_road",
+        "detail": "tertiary",
+        "name": "奥体路",
+        "bounds": [
+          117.2933865,
+          34.2245951,
+          117.293762,
+          34.2301837
+        ],
+        "center": [
+          117.2936359,
+          34.2283264
+        ],
+        "bridge": false,
+        "tunnel": false,
+        "bridgeFragments": 0,
+        "tunnelFragments": 0,
+        "segments": 2
+      },
+      "related": [
+        "奥体路"
+      ]
+    },
+    "坝子街": {
+      "exact": {
+        "id": "road:坝子街",
+        "class": "major_road",
+        "detail": "tertiary",
+        "name": "坝子街",
+        "bounds": [
+          117.1866855,
+          34.2734869,
+          117.1912399,
+          34.2802358
+        ],
+        "center": [
+          117.1881138,
+          34.2747503
+        ],
+        "bridge": false,
+        "tunnel": false,
+        "bridgeFragments": 0,
+        "tunnelFragments": 0,
+        "segments": 4
+      },
+      "related": [
+        "坝子街",
+        "坝子街桥"
+      ]
+    },
+    "坝子街桥": {
+      "exact": {
+        "id": "road:坝子街桥",
+        "class": "major_road",
+        "detail": "primary",
+        "name": "坝子街桥",
+        "bounds": [
+          117.1866077,
+          34.2727178,
+          117.1869054,
+          34.2735135
+        ],
+        "center": [
+          117.1868303,
+          34.2731023
+        ],
+        "bridge": true,
+        "tunnel": false,
+        "bridgeFragments": 1,
+        "tunnelFragments": 0,
+        "segments": 1
+      },
+      "related": [
+        "坝子街桥"
+      ]
+    }
+  },
+  "limitations": [
+    "All counts are z15 vector-tile fragments except namedRoadGroups; clipped duplicates are not deduplicated physical assets.",
+    "A positive source height is a supplied basemap height, not a claim of survey accuracy or explicit OSM height provenance.",
+    "Road intersection coordinates, bridge/tunnel/floor connectivity, access and turn restrictions are not validated by this index."
+  ]
+}

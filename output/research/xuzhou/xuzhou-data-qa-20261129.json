@@ -1,0 +1,220 @@
+{
+  "verifiedOn": "2026-11-29",
+  "passed": true,
+  "checks": [
+    {
+      "name": "1. config/cities.json includes valid xuzhou entry and retains all 11 prior cities",
+      "passed": true,
+      "details": {
+        "cityCount": 12,
+        "xuzhouBounds": [
+          117.08,
+          34.12,
+          117.36,
+          34.34
+        ],
+        "amapCityCode": "320300"
+      }
+    },
+    {
+      "name": "2. data/cities/xuzhou/xuzhou.pmtiles bytes and SHA256 match source-manifest.json",
+      "passed": true,
+      "details": {
+        "bytes": 3089376,
+        "sha256": "1de259c0721adfe56ca9acc9724ddcecb5799c101e0f9886fd9b6c7be0fefc18",
+        "upstreamBuild": "20261127.pmtiles"
+      }
+    },
+    {
+      "name": "3. data-audit.json (675/675 tiles) and terrain-manifest.json (137 DEM PNGs) verified on disk",
+      "passed": true,
+      "details": {
+        "vectorTiles": 675,
+        "terrainTiles": 137
+      }
+    },
+    {
+      "name": "4. roads-index.json has valid Xuzhou road groups within bounds",
+      "passed": true,
+      "details": {
+        "roadGroups": 305
+      }
+    },
+    {
+      "name": "5. food-road-network.json bytes and SHA256 match manifest (LF-stable)",
+      "passed": true,
+      "details": {
+        "bytes": 2415005,
+        "sha256": "b167f9acb3124c135253fa66f0121244445a78d9c69eaa2f38cda8ead8e6fa44",
+        "nodes": 35147,
+        "ways": 6911
+      }
+    },
+    {
+      "name": "6. food-road-router validates all 32 numeric OSM anchors (<= 300m), snaps <= 250m, and routes all 465 pairs (31 places)",
+      "passed": true,
+      "details": {
+        "locatedSegments": 32,
+        "onMapPlaces": 31,
+        "connectedPairs": 465,
+        "maxSnapMetres": 0,
+        "maxAnchorDistMetres": 0.1,
+        "huilongwoToJiuliPichaiyuan": "7468m",
+        "gejiYinzhuangToTongshanMianbu": "13796m",
+        "fuguoXiaoliangkouToHuangshanLaojia": "4884m"
+      }
+    },
+    {
+      "name": "7. allCityCatalogs loads 12 cities; Xuzhou 21 sources / 33 segments / 31 places (incl. 1 merged 2-creator place, 1 unlocated)",
+      "passed": true,
+      "details": {
+        "totalCities": 12,
+        "sources": 21,
+        "authors": 21,
+        "segments": 33,
+        "locatedSegments": 32,
+        "onMapPlaces": 31,
+        "mergedPlaces": 1,
+        "unlocated": 1
+      }
+    },
+    {
+      "name": "8. Global video-posters.json (1235) and dist/data/video-library-assets.json (1235) preserve all 11 prior cities",
+      "passed": true,
+      "details": {
+        "mode": "local-media-present",
+        "globalPosters": 1235,
+        "distAssetsTotal": 1235,
+        "xuzhouPosters": 33,
+        "xuzhouClips": 33
+      }
+    },
+    {
+      "name": "9. Built HTML pages, 33 shop pages (incl. 2-video merged cross-links for 袁姐烧烤 & all B3 Diguoji), and preview-xuzhou.html are valid",
+      "passed": true,
+      "details": {
+        "previewBytes": 14651262,
+        "shopPages": 33
+      }
+    },
+    {
+      "name": "10. Media bundle integrity (21 sources / 33 clips): isolated import, idempotent repeat import, and wrong-city rejection",
+      "passed": true,
+      "details": {
+        "mode": "local-bundles-isolated-import",
+        "bundleCount": 21,
+        "totalClips": 33,
+        "totalFirstNewFiles": 87,
+        "totalRepeatNewFiles": 0,
+        "wrongCityRejected": true,
+        "bundles": [
+          {
+            "name": "shitu-media-xz-jiezailaile-7615177640996522139-52a555fa9dd02369.zip",
+            "bytes": 164364448,
+            "sha256": "cc8837628efb5a812b2d3f23b15550cba4bf5967f84f6de27e2416ae1ac01ff1"
+          },
+          {
+            "name": "shitu-media-xz-xiaozhang-7704984026990063464-6f128310fe5b679b.zip",
+            "bytes": 17388073,
+            "sha256": "90865215258bb216ce1eade109acbc68c20144f90f32024cf5b00235420afc0d"
+          },
+          {
+            "name": "shitu-media-xz-mizonglaile-7709705532285666810-077e950d2fbb7ee5.zip",
+            "bytes": 182920064,
+            "sha256": "750af9e593730a13cdefcec2d761abb01761a680e8865c1f44f4f26ec8bf6ead"
+          },
+          {
+            "name": "shitu-media-xz-chibupang-7707205619539822810-131dea5142e3d9e3.zip",
+            "bytes": 423117707,
+            "sha256": "6c8b9598ed3bba114a86b364c5a522702b7fa01f0256d3301cb32254ac731cb3"
+          },
+          {
+            "name": "shitu-media-xz-xunweixuzhou-7696729279849188651-b6c79c697db9bfad.zip",
+            "bytes": 114797711,
+            "sha256": "d574a006b348103673ef2064155b73570287ce48a72ba71a4c862173582bb6ab"
+          },
+          {
+            "name": "shitu-media-xz-aichidamifan-7643749962832763584-a7bb27d580a8c92b.zip",
+            "bytes": 18739455,
+            "sha256": "1f76d4ce83350daac64c42965fda73ffdf8fa2c9db20958051198d43cdd3363e"
+          },
+          {
+            "name": "shitu-media-xz-guangchina-7661457726031742821-c372fd88d05fd77a.zip",
+            "bytes": 43966641,
+            "sha256": "4e38a6ae7c6343726f8012ec942339a9bd2e63a3aa3740dbabcf3a7a761869e8"
+          },
+          {
+            "name": "shitu-media-xz-juanjuan-7709077966953188681-261cc997ac2b0fce.zip",
+            "bytes": 374836593,
+            "sha256": "5a1575510d22e8859ca88bda2ac39687590134cb2b93bc3402e47c778516e8df"
+          },
+          {
+            "name": "shitu-media-xz-yangyang-7711686664032177434-4b69739bcafd5a13.zip",
+            "bytes": 79652145,
+            "sha256": "c3e0462aa589fe6b31847255fd38b1ee3f981a228377c2405755f19ca9a31d6b"
+          },
+          {
+            "name": "shitu-media-xz-lixiaobai-7618152025478235462-9128265b67de76fa.zip",
+            "bytes": 212651487,
+            "sha256": "4a05c75abed30ec3b5c960a82db5d381ec5809e6b200e16cd2d8f56b97ff0578"
+          },
+          {
+            "name": "shitu-media-xz-lijiuri-7709706631937197903-ab98d1274e2ae123.zip",
+            "bytes": 222046696,
+            "sha256": "56e83f07e627e87483eff3cd7bcda5c6a66f6f616850bc48d8343a97a669ddb1"
+          },
+          {
+            "name": "shitu-media-xz-yisuan-7712389760006398543-4390e83f5336f1b9.zip",
+            "bytes": 48374009,
+            "sha256": "47eddd049892bbfa7374c489974b8d126c464c824bf5519f598d1a6b9eaba894"
+          },
+          {
+            "name": "shitu-media-xz-ichrislee-7633375994892481865-93abc3576934f4ec.zip",
+            "bytes": 225905320,
+            "sha256": "c41e55f4f59a5481aa54bf1749431e4f93a5df51b16439211fcf078893261d64"
+          },
+          {
+            "name": "shitu-media-xz-cange-7638986724856696104-3d405c424fd336be.zip",
+            "bytes": 84330997,
+            "sha256": "ebc87bade6f462cfff0286551e1007ae0b27fec38b72d34e9d3485dd7a90a945"
+          },
+          {
+            "name": "shitu-media-xz-yikouwini-7712656572261895433-ad6b3f6161bcded8.zip",
+            "bytes": 154502196,
+            "sha256": "3d971cfac2aab5a23e172b1679541f830f0e382c7aba3ba6b8b762ed6cfc2fc2"
+          },
+          {
+            "name": "shitu-media-xz-shenbaobao-7651204475693068217-776d9d549d4f9491.zip",
+            "bytes": 236251480,
+            "sha256": "53026d39cfd509c9d80989de94ca3c0cfbe625fc8fbb7048e3bac0a354c57a8d"
+          },
+          {
+            "name": "shitu-media-xz-shaofeng-7665646748262430377-ac2d44d5178f0223.zip",
+            "bytes": 217210209,
+            "sha256": "76c24d0a1f1f2db4b730a6d194f809723a4e92fedc32500d253475439a196feb"
+          },
+          {
+            "name": "shitu-media-xz-daisuan-7696420248198590793-53999a2a63070d38.zip",
+            "bytes": 234906970,
+            "sha256": "09cabb860f8c2710c6f60790e94efa9eaaa007ac458e9a8f519d16a8e38c290e"
+          },
+          {
+            "name": "shitu-media-xz-manman-7647089830572210347-b2a9f726b2b8942e.zip",
+            "bytes": 56483293,
+            "sha256": "12f9b7b7c8eded8695ee59d2fc3c5652de28621f1a912bd1e0aac48694e08c29"
+          },
+          {
+            "name": "shitu-media-xz-dingding-7709053299580627691-04dc564cd4ee287f.zip",
+            "bytes": 197158698,
+            "sha256": "05ae2ac5cd73b6a244347a51c600437a775e8009fef9054a99f95cc87a4023b6"
+          },
+          {
+            "name": "shitu-media-xz-zhangtongxue-7552492332063477049-755e60a7e5500da7.zip",
+            "bytes": 29943805,
+            "sha256": "a3ac114dbf0d5f95ffc87902ba7a5a6ae5b1c4b5b70ac5c4bd6d71baac126905"
+          }
+        ]
+      }
+    }
+  ]
+}

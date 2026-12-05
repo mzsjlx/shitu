@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "city": "xuzhou",
+  "bounds": [
+    117.08,
+    34.12,
+    117.36,
+    34.34
+  ],
+  "source": {
+    "date": "2026-11-26",
+    "sha256": "c59ce7f368da210f5cecf3e9b2ac4157db1ab04b4c0b167be2d1fa88f668b88a",
+    "url": "https://download.geofabrik.de/asia/china/jiangsu.html",
+    "fileName": "jiangsu-261126.osm.pbf",
+    "attribution": "© OpenStreetMap contributors",
+    "license": "ODbL 1.0"
+  },
+  "networkSHA256": "b167f9acb3124c135253fa66f0121244445a78d9c69eaa2f38cda8ead8e6fa44",
+  "bytes": 2415005,
+  "nodes": 35147,
+  "ways": 6911,
+  "footRestrictionWays": 0,
+  "topology": "Only consecutive original OSM node IDs connect; missing nodes break ways. No links are invented at geometric crossings.",
+  "profile": "Approximate walking reference: no motorways or known foot/access restrictions; source bridges and tunnels may connect only at their original nodes."
+}

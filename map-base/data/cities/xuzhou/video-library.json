@@ -1,0 +1,2817 @@
+{
+  "schemaVersion": 1,
+  "city": "xuzhou",
+  "preparedOn": "2026-11-28",
+  "rights": {
+    "status": "user-confirmed",
+    "confirmedOn": "2026-11-28",
+    "scope": "徐州首批7条当地早餐探店视频（2026-11-27）及第二批7条徐州烧烤探店视频（2026-11-28用户确认追加A1方向，按不重名且主城/铜山可落点筛选）均获用户确认用于食途本地剪辑、提取原片封面与地图展示，保留原作者署名与原页链接；原片与MP4剪辑留本机.local，小封面与公开元数据进Git。",
+    "evidence": "本项目2026-11-27至2026-11-28用户会话明确指定并确认（首批7条徐州早餐 + 二批7条徐州烧烤）；未独立审查纸质授权合同。"
+  },
+  "sources": [
+    {
+      "id": "xz-jiezailaile-7615177640996522139",
+      "author": "杰仔来了",
+      "title": "早起就为了吃这一口这热乎的包子#恒香包子 #辣汤  #徐州早餐 #徐州 #徐州美食",
+      "url": "https://www.douyin.com/video/7615177640996522139",
+      "shareURL": "https://www.douyin.com/video/7615177640996522139",
+      "publishedOn": "2026-03-09",
+      "durationSeconds": 188.33,
+      "sourceSHA256": "6702cab0ee0931b5cf1ef5595a14e5c3bb0f3f3b4c801b634a3006d6d8872f0f",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-27通过正常浏览器打开公开作品页取得完整1080x1920音画原片；逐帧回看实拍19.6s黄色门牌“黄河综合市场”隔壁与38.2s店内红底牌（标注西苑店/湖滨店为分店地址），确认本片拍摄为黄河市场老店（黄河新村农贸市场门口）。",
+      "segments": [
+        {
+          "id": "xz-jiezailaile-hengxiang-baozi",
+          "name": "恒香包子铺（黄河市场老店）",
+          "category": "徐州早餐 / 蒸包辣汤",
+          "addressText": "徐州市泉山区黄河新村农贸市场（黄河综合市场隔壁，近苏堤北路）",
+          "start": 0,
+          "end": 188.3,
+          "posterSecond": 62,
+          "summary": "徐州西区20年老牌包子铺，现包半发面猪肉、胡萝卜粉丝、荠菜蒸包配2.5元一碗的滚烫胡椒辣汤，烟火气十足。",
+          "coordinates": [
+            117.162615,
+            34.277232
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "黄河新村 / 苏堤北路附近",
+            "basis": "video-storefront-and-public-address",
+            "branchMatch": "verified-main-store-approximate-road",
+            "note": "原片19.6s清晰实拍“黄河综合市场”招牌并字幕标注“黄河市场隔壁”，38.2s红底牌列出西苑店与湖滨店两处分店；公开资料指向苏堤北路/黄河新村农贸市场门口，锚定冻结江苏OSM苏堤北路主连通分量原节点。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 901116825,
+              "name": "苏堤北路",
+              "url": "https://www.openstreetmap.org/way/901116825",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 8371021769
+            }
+          },
+          "footageNote": "2026年3月原视频 · 片中价格、菜品及营业情况可能已变化，出发前请核实。"
+        }
+      ]
+    },
+    {
+      "id": "xz-xiaozhang-7704984026990063464",
+      "author": "小张的吃喝日记",
+      "title": "早起去徐州九里去吃超级好吃的脆皮鸡蛋小饼和老味豆脑，徐州的鸡蛋小饼也是徐州早餐不被低估的一道美食！#徐州豆脑 #徐州鸡蛋小饼 #徐州早餐 #徐州美食 #总要来徐州看看吧",
+      "url": "https://www.douyin.com/video/7704984026990063464",
+      "shareURL": "https://www.douyin.com/video/7704984026990063464",
+      "publishedOn": "2026-11-06",
+      "durationSeconds": 17.7,
+      "sourceSHA256": "8fa73fa57c9f49f0ac1cca4dbcc62141448f4a46ac6430eff65bc42a7b481b46",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-27通过正常浏览器打开公开作品页取得完整1080x1920音画原片；0-2s清晰实拍“徐立鸡蛋小饼”红底招牌及同排“老味豆脑”门面，结合标题“徐州九里”与热搜关联词“徐州苏山头小饼鸡蛋地址”核对街区位置。",
+      "segments": [
+        {
+          "id": "xz-xiaozhang-xuli-jidanxiaobing",
+          "name": "徐立鸡蛋小饼·老味豆脑（九里店）",
+          "category": "徐州早餐 / 鸡蛋小饼",
+          "addressText": "徐州市泉山区原九里苏山头片区（近苏山头公交站）",
+          "start": 0,
+          "end": 17.7,
+          "posterSecond": 10,
+          "summary": "两饼一蛋4.5元先烙后烤出酥脆外皮，抹辣椒油夹土豆丝、海带丝与火腿里脊，配隔壁一碗咸鲜老味豆脑极香。",
+          "coordinates": [
+            117.125773,
+            34.28908
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "九里 / 苏山头片区",
+            "basis": "video-storefront-and-search-clue",
+            "branchMatch": "approximate-neighborhood",
+            "note": "原片清晰实拍“徐立鸡蛋小饼”及旁侧“老味豆脑”门头，标题明确“徐州九里”，页面关联线索指向九里苏山头片区；锚定冻结江苏OSM苏山头公交站（node/11155288779）紧邻的主连通分量道路原节点，精确门牌待核。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1274186546,
+              "name": "苏山头街区道路",
+              "url": "https://www.openstreetmap.org/way/1274186546",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 7137738862
+            }
+          },
+          "footageNote": "2026年11月原视频 · 片中价格及出摊/营业时间可能变化，出发前请核实。"
+        }
+      ]
+    },
+    {
+      "id": "xz-mizonglaile-7709705532285666810",
+      "author": "米总来了",
+      "title": "藏在徐州城中村里的早餐每样都好吃，可办肆了！#接地气的小吃 #碳水快乐时刻 #街头小吃 #徐州美食 #徐州早餐",
+      "url": "https://www.douyin.com/video/7709705532285666810",
+      "shareURL": "https://www.douyin.com/video/7709705532285666810",
+      "publishedOn": "2026-11-19",
+      "durationSeconds": 105.93,
+      "sourceSHA256": "6c930e96e77d30cc38de090501bc63c00f2fa7e322ea6cbe00a577cf14466272",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-27通过正常浏览器打开公开作品页取得完整1080x1920音画原片；按规范将连片紧邻的堤北城中村早餐街（阿兰馄饨、隔壁魏记火烧、沓烙馍、肉盒玛糊及转角丸子汤）如实登记为街区早市合集。",
+      "segments": [
+        {
+          "id": "xz-mizonglaile-tibei-zaocanjie",
+          "name": "堤北早餐街合集（阿兰馄饨·魏记火烧·丸子汤）",
+          "category": "早市合集 / 馄饨火烧",
+          "addressText": "徐州市鼓楼区堤北路 / 堤北二巷城中村早餐街",
+          "start": 0,
+          "end": 105.9,
+          "posterSecond": 86,
+          "summary": "堤北城中村烟火气早市一条街：鸡汤鸡丝馄饨配隔壁刚出炉像薯片一样脆的油酥火烧，沿街还有现沓辣椒烙馍、灌蛋肉盒与红油丸子汤。",
+          "coordinates": [
+            117.194808,
+            34.283585
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "堤北路 / 堤北二巷早市",
+            "basis": "video-creator-comment-and-street-collection",
+            "branchMatch": "street-collection",
+            "note": "评论区多位本地网友指认并获作者确认地点为鼓楼区堤北（阿兰馄饨、魏记火烧及沿街早餐摊）；因片中含多处连片无名小摊，按规范作为堤北早餐街合集锚定冻结江苏OSM堤北路主连通分量原节点。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 517231936,
+              "name": "堤北路",
+              "url": "https://www.openstreetmap.org/way/517231936",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 5047827516
+            }
+          },
+          "footageNote": "2026年11月原视频 · 属于堤北城中村街区早市合集，各摊位出摊与营业时间以现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-chibupang-7707205619539822810",
+      "author": "吃不胖的好人✨",
+      "title": "老派徐州早点，都有着三十年的历史 #徐州美食 #徐州美食攻略 #美食判官已上线 #本地美食打卡 #徐州特色美食推荐",
+      "url": "https://www.douyin.com/video/7707205619539822810",
+      "shareURL": "https://www.douyin.com/video/7707205619539822810",
+      "publishedOn": "2026-11-12",
+      "durationSeconds": 224.14,
+      "sourceSHA256": "f7a617bcb717b27eeea63b78e502af0217468cd03daf487b5bb57390a9c24f1a",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-27通过正常浏览器打开公开作品页取得完整1080x1920音画原片；回看帧实拍30s围裙印字“饼哥”与55s第二家早点门头，并结合评论区作者亲口回复“饼哥，彭城老味丸子汤”及网友位置补充拆分为两家独立门店，避开185s后非菜品闲聊段。",
+      "segments": [
+        {
+          "id": "xz-chibupang-bingge-jidanxiaobing",
+          "name": "饼哥鸡蛋小饼（西区幸福家园）",
+          "category": "徐州早餐 / 鸡蛋小饼",
+          "addressText": "徐州市泉山区段庄 / 西区幸福家园片区",
+          "start": 21.5,
+          "end": 54.8,
+          "posterSecond": 53,
+          "summary": "三十年老派手法现打两饼一蛋，饼皮筋道焦香，刷满香辣红油酱再夹土豆丝与海带丝，是徐州西区地道早点摊。",
+          "coordinates": [
+            117.153334,
+            34.263732
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "段庄 / 西区幸福家园附近",
+            "basis": "video-apron-and-creator-comment",
+            "branchMatch": "approximate-neighborhood",
+            "note": "原片30s清晰实拍店主围裙“饼哥”字样，作者评论区确认店名“饼哥”，网友指认位于泉山区段庄/西区幸福家园；锚定冻结江苏OSM段庄节点（node/5206798994）紧邻淮海西路主连通分量原节点，精确摊位待核。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 463874015,
+              "name": "淮海西路",
+              "url": "https://www.openstreetmap.org/way/463874015",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 3400094338
+            }
+          },
+          "footageNote": "2026年11月原视频 · 片中价格及出摊营业时间可能变化，出发前请核实。"
+        },
+        {
+          "id": "xz-chibupang-pengcheng-wanzitang",
+          "name": "彭城老味丸子汤（西余窑店）",
+          "category": "徐州早餐 / 丸子汤",
+          "addressText": "徐州市泉山区西余窑小区片区（近苏堤路 / 王陵路）",
+          "start": 54.8,
+          "end": 184.5,
+          "posterSecond": 88,
+          "summary": "老派重油焦香绿豆小丸子铺满大碗，配厚实筋道汤皮与热油现炸的1元菜角、糖糕，本地大爷扎堆的晨间老店。",
+          "coordinates": [
+            117.168884,
+            34.255672
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西余窑 / 苏堤路附近",
+            "basis": "video-creator-comment-and-osm-neighborhood",
+            "branchMatch": "approximate-neighborhood",
+            "note": "作者评论区确认店名“彭城老味丸子汤”，本地网友确认位于泉山区西余窑；锚定冻结江苏OSM西余窑（way/793694505）南侧紧邻苏堤路主连通分量原节点。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 452588810,
+              "name": "苏堤路",
+              "url": "https://www.openstreetmap.org/way/452588810",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 3987091401
+            }
+          },
+          "footageNote": "2026年11月原视频 · 片段含搭配品尝前一家购入的鸡蛋小饼，营业时间以门店为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-xunweixuzhou-7696729279849188651",
+      "author": "寻味徐州GO",
+      "title": "徐州早餐哪家强？！评论区留下你的“天菜”店铺！ #徐州美食 #徐州早餐 #中餐的魅力 #马市街饣它汤 #两来风",
+      "url": "https://www.douyin.com/video/7696729279849188651",
+      "shareURL": "https://www.douyin.com/video/7696729279849188651",
+      "publishedOn": "2026-10-15",
+      "durationSeconds": 180.91,
+      "sourceSHA256": "4b008a698d31ddadff2de9e111c3dae523c3436de474022c3e1944f1cfdb3a9b",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-27通过正常浏览器打开公开作品页取得完整1080x1920音画原片；逐秒高清帧实拍三家老字号清晰门头与精确转场：12s“马市街饣它汤”、55s字幕“第二家文亭街8号”+“中华老字号·两来风”、130s红底黄字招牌“陈开武老味饣它汤”，精准拆分为3段独立门店。",
+      "segments": [
+        {
+          "id": "xz-xunweixuzhou-mashijie-shatang",
+          "name": "马市街饣它汤（解放南路总店）",
+          "category": "老字号早餐 / 饣它汤",
+          "addressText": "徐州市云龙区解放南路69号（戏马台北行约100米）",
+          "start": 11.5,
+          "end": 54.8,
+          "posterSecond": 39,
+          "summary": "徐州“天下第一羹”百年老字号，清晨六点半就排长队，大骨母鸡麦仁慢熬浓白饣它汤配5元一两焦脆煎包与八股油条。",
+          "coordinates": [
+            117.186177,
+            34.257196
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "解放南路69号 / 戏马台北侧",
+            "basis": "video-storefront-and-public-address",
+            "branchMatch": "verified-main-store",
+            "note": "原片12s清晰实拍“马市街饣它汤”黄底牌匾与“天下第一羹”堂食大堂，公开资料确认总店位于云龙区解放南路69号（戏马台北行100米）；锚定冻结江苏OSM解放南路（邻近戏马台way/793694486）主连通分量原节点。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1460732568,
+              "name": "解放南路",
+              "url": "https://www.openstreetmap.org/way/1460732568",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 5059533426
+            }
+          },
+          "footageNote": "2026年10月原视频 · 片中提示周末易排队且不便停车，价格与营业情况以现场为准。"
+        },
+        {
+          "id": "xz-xunweixuzhou-lianglaifeng-wenting",
+          "name": "两来风（文亭街8号旗舰店）",
+          "category": "老字号早餐 / 辣汤",
+          "addressText": "徐州市鼓楼区文亭街8号（原片字幕明确报出）",
+          "start": 54.8,
+          "end": 122.8,
+          "posterSecond": 78,
+          "summary": "中华老字号宽敞中式大堂，5元一碗加蛋辣汤胡椒味重、酸辣微甜开胃，搭配现煎两来风煎包，堂食环境舒适。",
+          "coordinates": [
+            117.177502,
+            34.262266
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "文亭街8号附近",
+            "basis": "video-subtitle-and-storefront",
+            "branchMatch": "verified-exact-branch",
+            "note": "原片55s字幕明确标出“第二家文亭街8号”并实拍“中华老字号·两来风”牌匾；锚定冻结江苏OSM文亭街主连通分量原节点。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 136210131,
+              "name": "文亭街",
+              "url": "https://www.openstreetmap.org/way/136210131",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 4571214021
+            }
+          },
+          "footageNote": "2026年10月原视频 · 片中价格、菜品及营业时间可能已变化，出发前请核实。"
+        },
+        {
+          "id": "xz-xunweixuzhou-chenkaiwu-shatang",
+          "name": "陈开武老味饣它汤（云东路店）",
+          "category": "社区老店 / 饣它汤",
+          "addressText": "徐州市云龙区和平路与云东路交叉口南约100米路西（宏远小区东门旁）",
+          "start": 122.8,
+          "end": 180.9,
+          "posterSecond": 134,
+          "summary": "本地老饕力荐的社区老店，5元加蛋饣它汤入口温和醇厚，煎包4元一两厚实压饱，胜在地道实惠的市井老味。",
+          "coordinates": [
+            117.18311,
+            34.249359
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "云东路 / 和平路交叉口南侧",
+            "basis": "video-storefront-and-public-address",
+            "branchMatch": "verified-single-store",
+            "note": "原片130-132s清晰实拍红底黄字“陈开武老味饣它汤”门头，公开资料指向云龙区和平路与云东路交叉口南100米路西（近云东小区）；锚定冻结江苏OSM云东路主连通分量原节点。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 457511242,
+              "name": "云东路",
+              "url": "https://www.openstreetmap.org/way/457511242",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 4536631656
+            }
+          },
+          "footageNote": "2026年10月原视频 · 社区小店环境朴素，上午售完即止，出发前请核实营业时间。"
+        }
+      ]
+    },
+    {
+      "id": "xz-aichidamifan-7643749962832763584",
+      "author": "爱吃大米饭",
+      "title": "跟着徐州本地大爷吃的早餐锅贴！太夯了！！#徐州美食 #本地人爱吃的店",
+      "url": "https://www.douyin.com/video/7643749962832763584",
+      "shareURL": "https://www.douyin.com/video/7643749962832763584",
+      "publishedOn": "2026-05-25",
+      "durationSeconds": 15.5,
+      "sourceSHA256": "00dbfcdca2ec00ba3602b125b9ef7ec5c94885fc8de74df403e09f0090285acd",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-27通过正常浏览器打开公开作品页取得完整1080x1920音画原片；0-1s门外街景与店内红牌清晰实拍“建国早点”，结合页面关联词“建国小区锅贴位置 / 徐州建国早点”与云龙区建国小区公开位置核对。",
+      "segments": [
+        {
+          "id": "xz-aichidamifan-jianguo-zaodian",
+          "name": "建国早点（建国小区锅贴）",
+          "category": "社区老店 / 早餐锅贴",
+          "addressText": "徐州市云龙区建国小区内（近建国东路 / 丰储街）",
+          "start": 0,
+          "end": 15.5,
+          "posterSecond": 14,
+          "summary": "开在老小区里三十多年的宝藏早点铺，大铁锅浇面糊现煎细长条爆汁锅贴，底部焦脆金黄蘸徐州红油香绝了。",
+          "coordinates": [
+            117.189473,
+            34.255522
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "建国小区 / 丰储街附近",
+            "basis": "video-storefront-and-osm-neighborhood",
+            "branchMatch": "verified-neighborhood",
+            "note": "原片0-1s实拍街边竖牌与店内红牌“建国早点”，页面关联词明确“建国小区锅贴”；锚定冻结江苏OSM建国小区东区（way/793531057）紧邻丰储街主连通分量原节点。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 457125933,
+              "name": "丰储街",
+              "url": "https://www.openstreetmap.org/way/457125933",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 4533196319
+            }
+          },
+          "footageNote": "2026年5月原视频 · 小区早点铺出锅较早，价格与营业时间以现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-guangchina-7661457726031742821",
+      "author": "逛吃娜",
+      "title": "铜山万达附近上海路上6块八不光一碗米线，还送你一个鸡蛋和肠，刷到的先囤着，想吃随时用#抖音美食推荐官 #接地气的地方小吃",
+      "url": "https://www.douyin.com/video/7661457726031742821",
+      "shareURL": "https://www.douyin.com/video/7661457726031742821",
+      "publishedOn": "2026-07-12",
+      "durationSeconds": 40.83,
+      "sourceSHA256": "a4dc17d3214af8da2eb1b88604de7b2c9792fc16ae3d354857413073cf6ed28d",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-27通过正常浏览器打开公开作品页取得完整1080x1920音画原片；2s字幕明确“铜山万达上海路”，4s高清实拍“张大发徐州米线”门头，且抖音官方POI锚点明确指向张大发徐州米线。",
+      "segments": [
+        {
+          "id": "xz-guangchina-zhangdafa-mixian",
+          "name": "张大发徐州米线（铜山万达上海路店）",
+          "category": "铜山早餐 / 徐州米线",
+          "addressText": "徐州市铜山区上海路（铜山万达广场 / 万达华府附近）",
+          "start": 0,
+          "end": 40.8,
+          "posterSecond": 6,
+          "summary": "铜山新区人气米线馆，现煮浓骨汤配肉酱红油徐州米线、卤蛋烤肠与手工馄饨，热气腾腾一口嗦完超满足。",
+          "coordinates": [
+            117.181018,
+            34.204396
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "铜山新区上海路 / 万达附近",
+            "basis": "video-storefront-and-platform-poi",
+            "branchMatch": "verified-branch-road",
+            "note": "原片2s字幕明确“在铜山万达上海路”、4s实拍“张大发徐州米线”门头、作品官方POI锚点为张大发徐州米线；锚定冻结江苏OSM铜山区上海路主连通分量原节点。",
+            "reviewedOn": "2026-11-27",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 332895027,
+              "name": "上海路",
+              "url": "https://www.openstreetmap.org/way/332895027",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 8617459052
+            }
+          },
+          "footageNote": "2026年7月原视频 · 片中团购价为拍摄期活动价，实际菜价及营业情况以门店为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-juanjuan-7709077966953188681",
+      "author": "卷卷又饿了",
+      "title": "徐州烧烤你实在太好吃了！ #徐州美食 #徐州烧烤 #碳水快乐时刻 #烧烤人气榜 #徐州特色美食推荐",
+      "url": "https://www.douyin.com/video/7709077966953188681",
+      "shareURL": "https://www.douyin.com/video/7709077966953188681",
+      "publishedOn": "2026-11-17",
+      "durationSeconds": 261.73,
+      "sourceSHA256": "aba1e0d8e6f17805a4987a6d6371333c6cb041def66c4ff22dec7945a90151d8",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-28通过正常浏览器打开公开作品页取得完整1080x1920音画原片；作品官方POI锚点明确指向“昱琛小两口羊肉串(苏宁店)”，地址徐州市鼓楼区黄楼街道解放北路6号，片中191s冰芒果碗亦印有“小两口”字样。",
+      "segments": [
+        {
+          "id": "xz-juanjuan-yuchen-yangrouchuan",
+          "name": "昱琛小两口羊肉串（苏宁店）",
+          "category": "徐州烧烤 / 羊肉串",
+          "addressText": "徐州市鼓楼区黄楼街道解放北路6号（苏宁广场北侧）",
+          "start": 0,
+          "end": 261.7,
+          "posterSecond": 81,
+          "summary": "市中心人气徐州烧烤，现烤羊肉串、白串、油包肝、秘制排骨、烤脆豆干与烤鸡配解腻冰芒果，焦香多汁。",
+          "coordinates": [
+            117.185998,
+            34.267659
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "解放北路6号 / 苏宁广场北侧",
+            "basis": "video-platform-poi-and-storefront",
+            "branchMatch": "verified-exact-branch",
+            "note": "作品官方POI明确“昱琛小两口羊肉串(苏宁店)”及地址鼓楼区解放北路6号，作者评论确认位于市中心；锚定冻结江苏OSM解放北路主连通分量原节点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1554789857,
+              "name": "解放北路",
+              "url": "https://www.openstreetmap.org/way/1554789857",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 3400094390
+            }
+          },
+          "footageNote": "2026年11月原视频 · 片中菜品与营业情况可能变化，出发前请核实。"
+        }
+      ]
+    },
+    {
+      "id": "xz-yangyang-7711686664032177434",
+      "author": "洋洋瞎溜达",
+      "title": "徐州烧烤天花板 一个月吃5次#徐州美食 #徐州烧烤",
+      "url": "https://www.douyin.com/video/7711686664032177434",
+      "shareURL": "https://www.douyin.com/video/7711686664032177434",
+      "publishedOn": "2026-11-26",
+      "durationSeconds": 67.53,
+      "sourceSHA256": "db5bb8b1d4564402dafd946552895d46c620496b2c158ff428cea2a774107cea",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-28通过正常浏览器打开公开作品页取得完整1080x1920音画原片；页面搜索词“徐州阿正烧烤”，评论区网友询问“奥都”获作者亲口确认“是的”，且阿正烧烤门店号互动。",
+      "segments": [
+        {
+          "id": "xz-yangyang-azheng-shaokao",
+          "name": "阿正烧烤（奥都花园店）",
+          "category": "徐州烧烤 / 羊肉串",
+          "addressText": "徐州市云龙区奥都花园片区（紫金路 / 奥体中心板块）",
+          "start": 0,
+          "end": 67.5,
+          "posterSecond": 11,
+          "summary": "傍晚六点就坐满的奥体片区口碑烧烤，焦香羊肉串、大油边、脸一样大的烤馒头片配徐州甜醋与麻辣手擀面，店内摆满烧烤奖杯。",
+          "coordinates": [
+            117.303645,
+            34.225022
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "奥都花园 / 紫金路附近",
+            "basis": "video-creator-comment-and-osm-neighborhood",
+            "branchMatch": "verified-neighborhood",
+            "note": "评论区作者确认位于奥都花园片区，门店小号现场互动；锚定冻结江苏OSM奥都花园北二区（way/795085744）紧邻紫金路主连通分量原节点，精确门牌待核。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 962066084,
+              "name": "紫金路",
+              "url": "https://www.openstreetmap.org/way/962066084",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 5786289163
+            }
+          },
+          "footageNote": "2026年11月原视频 · 傍晚较早满座，营业与排号情况以门店为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-lixiaobai-7618152025478235462",
+      "author": "李小白的记事本",
+      "title": "时隔一个月，俺俩又来吃徐州烧烤啦！ 这次吃的都是零零样，我愿称之为徐州烧烤2.0版本，脆皮牛肉、肚绷白串、鱿鱼虾滑越吃越上头，你们也来试试吧！#八方烧烤铜山万达店 #徐州烧烤 #徐州美食 #谁懂这一口的好吃程度 #徐州",
+      "url": "https://www.douyin.com/video/7618152025478235462",
+      "shareURL": "https://www.douyin.com/video/7618152025478235462",
+      "publishedOn": "2026-03-17",
+      "durationSeconds": 197.21,
+      "sourceSHA256": "60e1fa88e7fe57d7d01080d795126a1c8809c7e89c776b9a9bc5e1f8127fa032",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-28通过正常浏览器打开公开作品页取得完整1080x1920音画原片；25s实拍墙面“八方烧烤（铜山万达店）”承诺牌，作品官方POI明确地址铜山区上海路万达华府二期西门9-108。",
+      "segments": [
+        {
+          "id": "xz-lixiaobai-bafang-shaokao",
+          "name": "八方烧烤（铜山万达店）",
+          "category": "铜山烧烤 / 创意烤串",
+          "addressText": "徐州市铜山区上海路万达华府二期西门9-108（铜山万达商圈）",
+          "start": 0,
+          "end": 197.2,
+          "posterSecond": 97,
+          "summary": "铜山新区人气烧烤店，主打本地小山羊鲜切现穿，还有脆皮牛肉、肚绷白串、鱿鱼裹虾滑、烤烧饼与烙馍卷肉，搭配宽面收尾。",
+          "coordinates": [
+            117.180305,
+            34.197335
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "上海路 / 万达华府二期西门",
+            "basis": "video-storefront-and-platform-poi",
+            "branchMatch": "verified-exact-branch",
+            "note": "原片25s清晰实拍“八方烧烤(铜山万达店)”招牌承诺书，作品官方POI地址为铜山区上海路万达华府二期西门9-108；锚定冻结江苏OSM上海路主连通分量原节点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 332895027,
+              "name": "上海路",
+              "url": "https://www.openstreetmap.org/way/332895027",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 3400124673
+            }
+          },
+          "footageNote": "2026年3月原视频 · 片中菜品与营业情况可能变化，出发前请核实。"
+        }
+      ]
+    },
+    {
+      "id": "xz-lijiuri-7709706631937197903",
+      "author": "李九日",
+      "title": "#真实生活分享计划 徐州这家烧烤太有烟火气了#徐州美食 #地道的徐州烧烤 #美食分享 #街头美食",
+      "url": "https://www.douyin.com/video/7709706631937197903",
+      "shareURL": "https://www.douyin.com/video/7709706631937197903",
+      "publishedOn": "2026-11-19",
+      "durationSeconds": 212.33,
+      "sourceSHA256": "07716114489346fb659d3c43678f671ae3952e9c5b88da2059e4f86003549bb9",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-28通过正常浏览器打开公开作品页取得完整1080x1920音画原片；1s实拍进入巷口并字幕明确“在镇河小区这个巷子里”，评论区当地网友确认位于鼓楼区镇河小区/凌云饭庄对面巷内。",
+      "segments": [
+        {
+          "id": "xz-lijiuri-zhenhe-shaokao",
+          "name": "镇河小区烧烤",
+          "category": "老城巷子 / 炭火烧烤",
+          "addressText": "徐州市鼓楼区镇河小区巷内（镇河街 / 民主北路片区）",
+          "start": 0,
+          "end": 212.3,
+          "posterSecond": 31,
+          "summary": "藏在老居民楼巷口里的烟火气清真炭火老摊，招牌羊板筋、焦香油腰蘸徐州甜醋再用小烙馍卷着吃，地道老徐州夜宵味。",
+          "coordinates": [
+            117.188676,
+            34.269956
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "镇河街 / 镇河小区巷内",
+            "basis": "video-subtitle-and-osm-street",
+            "branchMatch": "verified-neighborhood",
+            "note": "原片1s实拍巷口并明确字幕“在镇河小区这个巷子里”，评论区确认为鼓楼区镇河小区巷内老店；锚定冻结江苏OSM镇河街主连通分量原节点（紧邻镇河小区way/792982675）。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 457511236,
+              "name": "镇河街",
+              "url": "https://www.openstreetmap.org/way/457511236",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 7415148967
+            }
+          },
+          "footageNote": "2026年11月原视频 · 老小区巷内出摊与营业时间以现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-yisuan-7712389760006398543",
+      "author": "乙酸爱逛吃",
+      "title": "啊啊啊徐州特别好吃的老味烧烤小店！！！#徐州 #徐州美食 #徐州烧烤 #徐州旅游",
+      "url": "https://www.douyin.com/video/7712389760006398543",
+      "shareURL": "https://www.douyin.com/video/7712389760006398543",
+      "publishedOn": "2026-11-26",
+      "durationSeconds": 53.5,
+      "sourceSHA256": "0c0f38e2925b132b0a056503df22916f4e7bd157fe0e4036d4d5c5cf14b690c5",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-28通过正常浏览器打开公开作品页取得完整720x1280音画原片；1s实拍小区门口夜景，评论区网友指出“徐州西，湖西雅苑小区对面”并获作者回复确认“对哒，离徐州乐园还近”。",
+      "segments": [
+        {
+          "id": "xz-yisuan-huxiyayuan-laoweishaokao",
+          "name": "徐州老味烧烤店（湖西雅苑店）",
+          "category": "徐州西区 / 夫妻烧烤",
+          "addressText": "徐州市泉山区湖滨街道开元路（湖西雅苑小区对面，近徐州乐园）",
+          "start": 0,
+          "end": 53.5,
+          "posterSecond": 13,
+          "summary": "湖西雅苑小区对面的宝藏夫妻老味烧烤店，自选脆脆筋、葱香白串、辣椒夹肥肠、油亮烤大串蘸甜醋，配蒜爆鱼与自熬肉酱手擀面。",
+          "coordinates": [
+            117.119767,
+            34.243972
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "湖西雅苑 / 开元路附近",
+            "basis": "video-creator-comment-and-osm-neighborhood",
+            "branchMatch": "verified-neighborhood",
+            "note": "评论区作者确认位于泉山区湖西雅苑小区对面、近徐州乐园；锚定冻结江苏OSM湖西雅苑F区（way/1490459000）紧邻开元路主连通分量原节点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 901122214,
+              "name": "开元路",
+              "url": "https://www.openstreetmap.org/way/901122214",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 13660679874
+            }
+          },
+          "footageNote": "2026年11月原视频 · 小店营业时间以现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-ichrislee-7633375994892481865",
+      "author": "iChris-Lee",
+      "title": "你们要的徐州烧烤攻略🫡（无广放心食用） #徐州 #烧烤 #徐州这地儿真的太好吃了 #抖音美食推荐官 #旅行推荐官",
+      "url": "https://www.douyin.com/video/7633375994892481865",
+      "shareURL": "https://www.douyin.com/video/7633375994892481865",
+      "publishedOn": "2026-04-27",
+      "durationSeconds": 159.87,
+      "sourceSHA256": "71772dc6ad408b945f2690b51c54d230065d28fd9d9c6038eda30ce85c192f1a",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-28通过正常浏览器打开公开作品页取得完整1080x1920音画原片；逐秒核对左上角店名标签与100.2s实拍小票“一二龙虾羊肉串(丰储街店)”，按真实门店精准拆为10段（9处在图、含与灿哥逛徐州归并的袁姐烧烤1处；无确切路名的一方晶点按规范留视频库不造点）。",
+      "segments": [
+        {
+          "id": "xz-ichrislee-yifang-jingdian",
+          "name": "一方晶点烧烤",
+          "category": "徐州烧烤 / 烤串手擀面",
+          "addressText": "徐州市中心骑车五六分钟片区（具体街道门牌待核）",
+          "start": 8.5,
+          "end": 24.5,
+          "posterSecond": 17,
+          "summary": "博主常去的宝藏烧烤店，招牌烤串搭配带黑咸菜、黄豆与卤蛋的老味手擀面，吃出小时候庆云桥路边摊的味道。",
+          "coordinates": null,
+          "coordinateSystem": "WGS84",
+          "locationStatus": "unlocated",
+          "routeEligible": false,
+          "addressNote": "原片左上角标注“一方晶点”并字幕提及“距离市中心骑车五六分钟就到”，未给出具体路名或门牌，公开资料未查得确切商户地址，按规范保留视频库不造点。",
+          "footageNote": "2026年4月发布合集 · 原片未提供确切门牌路名，暂留视频库不上图。"
+        },
+        {
+          "id": "xz-ichrislee-bajie-shaokaocheng",
+          "name": "八戒烧烤城（总店）",
+          "category": "徐州烧烤 / 炭火烤串",
+          "addressText": "徐州市云龙区迎宾大道与欣欣路交叉口附近",
+          "start": 24.5,
+          "end": 35.8,
+          "posterSecond": 27,
+          "summary": "带外地及外国朋友打卡都夸好的徐州老牌烧烤城，炭火烤肉串与鱼排焦香入味，堂食空间宽敞。",
+          "coordinates": [
+            117.206801,
+            34.232363
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "迎宾大道 / 欣欣路片区",
+            "basis": "video-label-and-public-address",
+            "branchMatch": "verified-main-store",
+            "note": "原片左上角标注“八戒烧烤城（总）”，公开商户资料指向迎宾大道与欣欣路交叉口附近；锚定冻结江苏OSM迎宾大道主连通分量原节点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 154376455,
+              "name": "迎宾大道",
+              "url": "https://www.openstreetmap.org/way/154376455",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 7923589463
+            }
+          },
+          "footageNote": "2026年4月发布合集（含部分2025年实拍素材）· 营业情况出发前请核实。"
+        },
+        {
+          "id": "xz-ichrislee-fujie-shouganmian",
+          "name": "付姐手擀面（铜沛路店）",
+          "category": "徐州烧烤 / 手擀面烤串",
+          "addressText": "徐州市鼓楼区铜沛路99号（1818美食广场北行约10分钟）",
+          "start": 35.8,
+          "end": 59.0,
+          "posterSecond": 47,
+          "summary": "铜沛路拐角人气深夜食堂，老板坚持纯手工现擀面配黑咸菜肉酱，烤得胖乎乎油润爆汁的烤翅油包肝配甜醋绝了。",
+          "coordinates": [
+            117.176669,
+            34.274911
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "铜沛路 / 1818北侧",
+            "basis": "video-subtitle-and-public-address",
+            "branchMatch": "verified-exact-branch",
+            "note": "原片36s字幕明确“1818夜市往北走十分钟就到的铜沛路”，左上角标明“付姐手擀面”，公开地址鼓楼区铜沛路99号；锚定冻结江苏OSM铜沛路主连通分量原节点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 450518497,
+              "name": "铜沛路",
+              "url": "https://www.openstreetmap.org/way/450518497",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 7430874473
+            }
+          },
+          "footageNote": "2026年4月发布合集 · 深夜营业时间以门店为准。"
+        },
+        {
+          "id": "xz-ichrislee-yuanjie-shaokao",
+          "name": "袁姐烧烤（津浦东路店）",
+          "category": "老城老店 / 羊肉串",
+          "addressText": "徐州市鼓楼区津浦东路（天桥东 / 徐州老火车站附近）",
+          "start": 59.0,
+          "end": 74.0,
+          "posterSecond": 62,
+          "summary": "徐州老火车站旁老字号烧烤，纸质点菜单配焦香羊肉串与胡椒味重、黑咸菜爽口的招牌手擀面，深夜返乡必吃。",
+          "coordinates": [
+            117.203516,
+            34.261796
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "津浦东路 / 徐州站附近",
+            "basis": "video-menu-subtitle-and-same-branch-merge",
+            "branchMatch": "verified-same-branch",
+            "note": "原片59-60s实拍印有“袁姐烧烤”的纸质点菜单并字幕明确“这家是在徐州老火车站附近”，与灿哥逛徐州“袁姐烧烤津浦路店”确认为同一分店并归并共点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 403104488,
+              "name": "津浦东路",
+              "url": "https://www.openstreetmap.org/way/403104488",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 3393274884
+            }
+          },
+          "footageNote": "2026年4月发布合集 · 与灿哥逛徐州片段同店归并，营业情况以门店为准。"
+        },
+        {
+          "id": "xz-ichrislee-lingdang-shaokao",
+          "name": "铃铛烧烤（黄山陇老店）",
+          "category": "老城老店 / 炭火烧烤",
+          "addressText": "徐州市云龙区黄山陇片区（黄山路 / 黄山农贸市场附近）",
+          "start": 74.0,
+          "end": 92.8,
+          "posterSecond": 82,
+          "summary": "东区黄山陇接地气市井老店，至今保留纯手写口算记账和小炭炉自烤，红亮小串默认徐州正常辣，香辣过瘾。",
+          "coordinates": [
+            117.227332,
+            34.257878
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "黄山陇 / 黄山路附近",
+            "basis": "video-subtitle-and-creator-comment",
+            "branchMatch": "verified-neighborhood",
+            "note": "原片74-75s字幕明确“东区黄山陇这家”，左上角标明“铃铛烧烤”，评论区作者确认无误；锚定冻结江苏OSM黄山陇小区/黄山农贸市场旁黄山路主连通分量原节点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 793874096,
+              "name": "黄山路",
+              "url": "https://www.openstreetmap.org/way/793874096",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 7424197082
+            }
+          },
+          "footageNote": "2026年4月发布合集 · 片中提示默认偏辣，不能吃辣可提前说明。"
+        },
+        {
+          "id": "xz-ichrislee-jiaqing-shaokao",
+          "name": "贾青烧烤（丰储街店）",
+          "category": "网红老店 / 羊肉串",
+          "addressText": "徐州市云龙区丰储街（紧邻一二龙虾羊肉串丰储街店）",
+          "start": 92.8,
+          "end": 99.8,
+          "posterSecond": 96,
+          "summary": "二十九年传承人气烧烤，羊肉串焦香不柴、服务周到且环境明亮好出片，热门时段需提前排队取号。",
+          "coordinates": [
+            117.187034,
+            34.255441
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "丰储街美食街附近",
+            "basis": "video-label-and-adjacent-ticket",
+            "branchMatch": "verified-street",
+            "note": "原片95-99s左上角标明“贾青”并实拍“二十九年传承”大堂，100s紧接着字幕称“隔壁家我更喜欢一些”并出示“一二龙虾羊肉串(丰储街店)”小票，互证位于丰储街；锚定冻结江苏OSM丰储街主连通分量原节点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 457125935,
+              "name": "丰储街",
+              "url": "https://www.openstreetmap.org/way/457125935",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 4533196322
+            }
+          },
+          "footageNote": "2026年4月发布合集（含2025年实拍片段）· 排队较久建议错峰，营业情况请核实。"
+        },
+        {
+          "id": "xz-ichrislee-yier-shaokao",
+          "name": "一二龙虾羊肉串（丰储街店）",
+          "category": "徐州烧烤 / 烤串龙虾",
+          "addressText": "徐州市云龙区丰储街（原片排号小票实拍“丰储街店”）",
+          "start": 99.8,
+          "end": 125.5,
+          "posterSecond": 117,
+          "summary": "丰储街人气大排档风烧烤馆，超大自选冷鲜串柜、夏天配大冰块降温，必点羊肉串、五花肉、鸡翅配蒜爆鱼与肉酱米线。",
+          "coordinates": [
+            117.187446,
+            34.255469
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "丰储街（贾青隔壁）",
+            "basis": "video-receipt-and-storefront",
+            "branchMatch": "verified-exact-branch",
+            "note": "原片100.2s清晰实拍排号小票印字“一二龙虾羊肉串(丰储街店)”及红底门头；锚定冻结江苏OSM丰储街主连通分量原节点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 457125935,
+              "name": "丰储街",
+              "url": "https://www.openstreetmap.org/way/457125935",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 4533196321
+            }
+          },
+          "footageNote": "2026年4月发布合集（小票显示2025年5月拍摄）· 菜品与营业情况出发前请核实。"
+        },
+        {
+          "id": "xz-ichrislee-dalaochen-shaokao",
+          "name": "大佬陈·徐州非遗烧烤（永安街店）",
+          "category": "徐州烧烤 / 木签烤串",
+          "addressText": "徐州市泉山区永安街道 / 永安街片区（近王陵路）",
+          "start": 125.5,
+          "end": 134.8,
+          "posterSecond": 127,
+          "summary": "极具辨识度的徐州木签烤肉串老店，串虽精巧但肉香与焦脆火候相当在线。",
+          "coordinates": [
+            117.167859,
+            34.259264
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "永安街道 / 王陵路附近",
+            "basis": "video-label-and-public-address",
+            "branchMatch": "candidate",
+            "note": "原片左上角标明“大佬陈”并实拍木签烤串，公开资料总店位于泉山区永安街；锚定冻结江苏OSM永安街道（node/10781365761）紧邻王陵路主连通分量原节点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 452588809,
+              "name": "王陵路",
+              "url": "https://www.openstreetmap.org/way/452588809",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 3276140934
+            }
+          },
+          "footageNote": "2026年4月发布合集 · 另有分店，本点为永安街总店候选位置，出发前请核实。"
+        },
+        {
+          "id": "xz-ichrislee-lvdi-sanzhiyang",
+          "name": "绿地三只羊羊肉串（绿地世纪城片区）",
+          "category": "老牌烧烤 / 烤五花手擀面",
+          "addressText": "徐州市云龙区绿地世纪城 / 庆丰路片区",
+          "start": 134.8,
+          "end": 148.8,
+          "posterSecond": 135,
+          "summary": "徐州知名老牌三只羊，招牌酸甜口烤五花肉、烤大青椒、烤烧饼以及口碑惊艳的一碗热腾腾手擀面。",
+          "coordinates": [
+            117.244577,
+            34.249053
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "绿地世纪城 / 庆丰路附近",
+            "basis": "video-label-and-osm-neighborhood",
+            "branchMatch": "candidate",
+            "note": "原片135-147s左上角明确标注“绿地三只羊”并实拍“3只羊”碗标；锚定冻结江苏OSM绿地世纪城北区（way/793925111）紧邻庆丰路主连通分量原节点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 332886287,
+              "name": "庆丰路",
+              "url": "https://www.openstreetmap.org/way/332886287",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 6202010277
+            }
+          },
+          "footageNote": "2026年4月发布合集 · 品牌分店较多，出发前请核实对应绿地片区门店。"
+        },
+        {
+          "id": "xz-ichrislee-69hao-yangrouchuan",
+          "name": "69号羊肉串（西区湖滨老店）",
+          "category": "徐州西区 / 羊肉串",
+          "addressText": "徐州市泉山区西区湖滨街道片区（近湖北路）",
+          "start": 148.8,
+          "end": 159.8,
+          "posterSecond": 157,
+          "summary": "徐州西区烟火气老牌烧烤店，明火红炭现场自烤鲜切羊肉串配小杯甜醋，生意红火。",
+          "coordinates": [
+            117.139683,
+            34.251262
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "泉山湖滨 / 湖北路附近",
+            "basis": "video-subtitle-and-public-address",
+            "branchMatch": "approximate-neighborhood",
+            "note": "原片149s左上角标明“69号羊肉串”并字幕明确“西区的这家是老店”，公开资料指向泉山区湖滨路片区；锚定冻结江苏OSM湖滨街道（node/10781365912）紧邻湖北路主连通分量原节点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 417535748,
+              "name": "湖北路",
+              "url": "https://www.openstreetmap.org/way/417535748",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 14149578615
+            }
+          },
+          "footageNote": "2026年4月发布合集 · 西区老店具体门牌及营业情况出发前请核实。"
+        }
+      ]
+    },
+    {
+      "id": "xz-cange-7638986724856696104",
+      "author": "灿哥逛徐州",
+      "title": "徐州烧烤之旅第31期:袁姐烧烤津浦路店 #徐州烧烤 #徐州旅游攻略 #我要做生活的嚼嚼者",
+      "url": "https://www.douyin.com/video/7638986724856696104",
+      "shareURL": "https://www.douyin.com/video/7638986724856696104",
+      "publishedOn": "2026-05-12",
+      "durationSeconds": 222.87,
+      "sourceSHA256": "ba9a19fd09828acec8ca02febbd9ab0c2b34ce143d81b07bbef0f32d400b5197",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-28通过正常浏览器打开公开作品页取得完整720x1280音画原片；标题明确“袁姐烧烤津浦路店”，公开资料指向天桥东近津浦东路（徐州老火车站商圈），并与iChris-Lee片中徐州老火车站附近“袁姐烧烤”归并共用同一地图点。",
+      "segments": [
+        {
+          "id": "xz-cange-yuanjie-shaokao",
+          "placeId": "xz-ichrislee-yuanjie-shaokao",
+          "name": "袁姐烧烤（津浦东路店）",
+          "category": "老城老店 / 羊肉串",
+          "addressText": "徐州市鼓楼区津浦东路（天桥东 / 徐州老火车站附近）",
+          "start": 0,
+          "end": 222.8,
+          "posterSecond": 0,
+          "summary": "徐州老火车站旁人气老牌烧烤，肥瘦相间的原味白串只加少许盐就能烤出肉香，油包肝蘸甜醋和扎实羊肉串口碑极高。",
+          "coordinates": [
+            117.203516,
+            34.261796
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "津浦东路 / 徐州站附近",
+            "basis": "video-title-and-public-address",
+            "branchMatch": "verified-branch-road",
+            "note": "标题明确“袁姐烧烤津浦路店”，公开资料位于天桥东近津浦东路（与iChris-Lee“徐州老火车站附近袁姐烧烤”互证同店并归并共点）；锚定冻结江苏OSM津浦东路主连通分量原节点。",
+            "reviewedOn": "2026-11-28",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 403104488,
+              "name": "津浦东路",
+              "url": "https://www.openstreetmap.org/way/403104488",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 3393274884
+            }
+          },
+          "footageNote": "2026年5月原视频 · 与iChris-Lee片段同店归并，片中价格、菜品及营业情况以门店为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-yikouwini-7712656572261895433",
+      "author": "一口维妮",
+      "title": "今天吃了徐州这个有名的小两口， 确实出名有出名的道理，他家的干煸类的好好吃#徐州美食 #富国街美食 #小两口地锅鸡 #炒菜",
+      "url": "https://www.douyin.com/video/7712656572261895433",
+      "shareURL": "https://www.douyin.com/video/7712656572261895433",
+      "publishedOn": "2026-11-27",
+      "durationSeconds": 187.63,
+      "sourceSHA256": "45e19f244eca295b02e26d623d09577a5b83393866ecf78eb22a4795c0b37b21",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-29通过正常浏览器打开公开作品页取得完整720x1280音画原片；标题明确“#富国街美食 #小两口地锅鸡”，原片13-23s实拍富国街热闹夜市与店内点单小程序菜单（含地锅、干煸菜、蒜爆鲈鱼等），锚定冻结江苏OSM富国街主连通分量原节点。",
+      "segments": [
+        {
+          "id": "xz-yikouwini-xiaoliangkou-diguoji",
+          "name": "小两口地锅鸡（富国街店）",
+          "category": "徐州地锅鸡 / 富国街老店",
+          "addressText": "徐州市泉山区富国街美食街片区",
+          "start": 0,
+          "end": 187.6,
+          "posterSecond": 65,
+          "summary": "富国街人气排队长龙名店，除了经典徐州地锅与蒜爆鲈鱼外，干煸松花蛋、干煸菜及酥脆汉堡虾仁锅气十足、超级下饭。",
+          "coordinates": [
+            117.177083,
+            34.267394
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "富国街美食街西段",
+            "basis": "video-hashtag-and-osm-street",
+            "branchMatch": "verified-street",
+            "note": "标题明确“#富国街美食 #小两口地锅鸡”，原片13-23s实拍富国街夜景及门店点单菜单；锚定冻结江苏OSM富国街（way/136208345）主连通分量原节点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 136208345,
+              "name": "富国街",
+              "url": "https://www.openstreetmap.org/way/136208345",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 1494492784
+            }
+          },
+          "footageNote": "2026年11月原视频 · 热门饭点排队较久，建议错峰并核实当日营业情况。"
+        }
+      ]
+    },
+    {
+      "id": "xz-shenbaobao-7651204475693068217",
+      "author": "沈饱饱",
+      "title": "深挖徐州在本地开了30多年的老味地锅鸡，老徐州人推荐好多次的终于吃上了#徐州地锅鸡 #徐州美食 #徐州蒜爆鱼 #地锅鸡",
+      "url": "https://www.douyin.com/video/7651204475693068217",
+      "shareURL": "https://www.douyin.com/video/7651204475693068217",
+      "publishedOn": "2026-06-14",
+      "durationSeconds": 235.27,
+      "sourceSHA256": "cb209fcf80dd39fb6a3271f22318ae7d2d6bcdd161a92de147f521a6b66ca612",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-29通过正常浏览器打开公开作品页取得完整1080x1920音画原片；作品官方POI明确“忠立·百味地锅鸡(回龙窝店) · 徐州市云龙区回龙窝9号”，原片20-24s与224-230s实拍青瓦露台并指认回龙窝、对面德基广场与旁侧苏宁广场。",
+      "segments": [
+        {
+          "id": "xz-shenbaobao-baiwei-diguoji",
+          "name": "忠立·百味地锅鸡（回龙窝店）",
+          "category": "徐州地锅鸡 / 30年老字号",
+          "addressText": "徐州市云龙区回龙窝9号（德基广场对面 / 近苏宁广场）",
+          "start": 0,
+          "end": 235.2,
+          "posterSecond": 1,
+          "summary": "徐州开了三十余年的经典老味百味地锅鸡，青瓦老街露台烟火气拉满，大铁锅地锅鸡贴饼吸饱浓郁酱汁，配满铺蒜蓉的招牌蒜爆鱼。",
+          "coordinates": [
+            117.185981,
+            34.261091
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "回龙窝历史街区 / 解放南路旁",
+            "basis": "video-subtitle-and-platform-poi",
+            "branchMatch": "verified-exact-branch",
+            "note": "作品官方POI明确“忠立·百味地锅鸡(回龙窝店) · 云龙区回龙窝9号”，原片22-24s与224-230s实拍回龙窝露台及对面德基/苏宁地标；锚定冻结江苏OSM回龙窝历史文化街区（way/792969118）紧邻解放南路主连通分量原节点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1460732568,
+              "name": "解放南路",
+              "url": "https://www.openstreetmap.org/way/1460732568",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 14144667339
+            }
+          },
+          "footageNote": "2026年6月原视频 · 回龙窝热门老店，菜品与营业情况出发前请核实。"
+        }
+      ]
+    },
+    {
+      "id": "xz-shaofeng-7665646748262430377",
+      "author": "演员邵峰",
+      "title": "徐州的地锅鸡也是一绝呢！#心动打卡指南 #遇见城市 #吃点么呢 #徐州 #徐州美食 @编剧吕腾飞",
+      "url": "https://www.douyin.com/video/7665646748262430377",
+      "shareURL": "https://www.douyin.com/video/7665646748262430377",
+      "publishedOn": "2026-07-23",
+      "durationSeconds": 236.29,
+      "sourceSHA256": "7e5f577468cddbdfae281d643062da71a0d6fc92b58b4e01b44c8655eb045975",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-29通过正常浏览器打开公开作品页取得完整1080x1920音画原片；作品官方POI明确“彭祖美味 · 徐州市泉山区富国街醒狮小区一期8号楼1层”，原片31-34s实拍富国街巷口绿底招牌与外摆餐桌。",
+      "segments": [
+        {
+          "id": "xz-shaofeng-pengzu-meiwei",
+          "name": "彭祖美味（富国街醒狮小区店）",
+          "category": "徐州地锅鸡 / 富国街老馆",
+          "addressText": "徐州市泉山区富国街醒狮小区一期8号楼1层",
+          "start": 0,
+          "end": 236.2,
+          "posterSecond": 135,
+          "summary": "富国街醒狮小区十几年口碑老馆，鲜嫩焦香的地锅鸡贴饼介于炖鸡与炒鸡之间，搭配干煸茶树菇、虾仁茄盒与香辣鸡翅，门外服务热忱接地气。",
+          "coordinates": [
+            117.1782,
+            34.267475
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "富国街 / 醒狮小区一期",
+            "basis": "video-storefront-and-platform-poi",
+            "branchMatch": "verified-exact-branch",
+            "note": "作品官方POI明确“彭祖美味 · 泉山区富国街醒狮小区一期8号楼1层”，原片31-34s实拍富国街巷口绿底招牌；锚定冻结江苏OSM醒狮小区（way/792976272）南侧富国街主连通分量原节点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 136208345,
+              "name": "富国街",
+              "url": "https://www.openstreetmap.org/way/136208345",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 4557997971
+            }
+          },
+          "footageNote": "2026年7月原视频 · 外摆及营业时间以门店现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-daisuan-7696420248198590793",
+      "author": "带蒜美男纸",
+      "title": "我心想他家也是一二十年老店了吧？鱿鱼年糕和地锅鸡做的确实不错！#徐州美食 #地方特色美食谁懂这一口 #徐州旅游攻略 #徐州同城",
+      "url": "https://www.douyin.com/video/7696420248198590793",
+      "shareURL": "https://www.douyin.com/video/7696420248198590793",
+      "publishedOn": "2026-10-14",
+      "durationSeconds": 247.17,
+      "sourceSHA256": "e5f638b5ae0ec19b76a55c25340e5c21cba5712689f0a093d180356c3e4e80d5",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-29通过正常浏览器打开公开作品页取得完整1080x1920音画原片；作品官方POI明确“葛记地锅鸡二店 · 徐州市鼓楼区琵琶街道殷庄轻工路25幢”，原片13s老板娘现场确认“葛记地锅鸡二店”。",
+      "segments": [
+        {
+          "id": "xz-daisuan-geji-diguoji",
+          "name": "葛记地锅鸡（殷庄轻工路二店）",
+          "category": "徐州地锅鸡 / 社区老店",
+          "addressText": "徐州市鼓楼区琵琶街道殷庄轻工路25幢（王场 / 殷庄片区）",
+          "start": 0,
+          "end": 247.1,
+          "posterSecond": 7,
+          "summary": "徐州北区二十年烟火气社区老店，招牌地锅鸡可加粉条与豆皮配吸汁喝饼，还有焦香甜辣的铁板鱿鱼年糕、虾仁茄盒与油淋双脆。",
+          "coordinates": [
+            117.20227,
+            34.29674
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "琵琶街道殷庄 / 奔腾大道北侧",
+            "basis": "video-storefront-and-platform-poi",
+            "branchMatch": "verified-exact-branch",
+            "note": "作品官方POI明确“葛记地锅鸡二店 · 鼓楼区琵琶街道殷庄轻工路25幢”，原片13s店内实拍确认；锚定冻结江苏OSM琵琶街道殷庄南侧奔腾大道主连通分量原节点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1554800880,
+              "name": "奔腾大道",
+              "url": "https://www.openstreetmap.org/way/1554800880",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 14144744463
+            }
+          },
+          "footageNote": "2026年10月原视频 · 社区老店饭点客满，营业时间出发前请核实。"
+        }
+      ]
+    },
+    {
+      "id": "xz-manman-7647089830572210347",
+      "author": "满满一大桌",
+      "title": "谁懂！外地游客都来吃这家吧 #徐州 #徐州美食#徐州地锅鸡到底有多好吃",
+      "url": "https://www.douyin.com/video/7647089830572210347",
+      "shareURL": "https://www.douyin.com/video/7647089830572210347",
+      "publishedOn": "2026-06-03",
+      "durationSeconds": 87.57,
+      "sourceSHA256": "c334d4ad0b449f3372c10083a366894140491ba60ba6d72a9addb25e03e34a74",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-29通过正常浏览器打开公开作品页取得完整720x1280音画原片；原片全程清晰拍到店内“老家地锅”标志墙与柴火炉明火烧制地锅黑腿鸡，评论区作者明确回复“老家地锅黄山垄店”。",
+      "segments": [
+        {
+          "id": "xz-manman-laojia-diguo",
+          "name": "老家地锅（黄山垄店）",
+          "category": "徐州地锅鸡 / 柴火地锅名店",
+          "addressText": "徐州市云龙区黄山新村 / 黄山路片区（黄山垄店）",
+          "start": 0,
+          "end": 87.5,
+          "posterSecond": 16,
+          "summary": "徐州家喻户晓的老字号柴火地锅代表店，柴火灶现烧地锅黑腿鸡油香四溢、贴饼浸满浓汤，配干煸肥肠、粉蒸肉卷烙馍与暖胃萝卜丝汤。",
+          "coordinates": [
+            117.222533,
+            34.261044
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "黄山新村 / 黄山路西段",
+            "basis": "video-brand-logo-and-creator-comment",
+            "branchMatch": "verified-exact-branch",
+            "note": "原片清晰实拍“老家地锅”店内标识及柴火灶，评论区作者确认“老家地锅黄山垄店”，公开总店位于云龙区黄山新村/黄山路一带；锚定冻结江苏OSM黄山新村旁黄山路主连通分量原节点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 793874096,
+              "name": "黄山路",
+              "url": "https://www.openstreetmap.org/way/793874096",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 7827536411
+            }
+          },
+          "footageNote": "2026年6月原视频 · 人气名店建议错峰，营业情况出发前请核实。"
+        }
+      ]
+    },
+    {
+      "id": "xz-dingding-7709053299580627691",
+      "author": "丁丁爱逛吃",
+      "title": "柴火烧出来的地锅鸡，你们爱吃贴饼还是吃肉 #徐州美食推荐 #徐州 #地锅鸡贴饼 #柴火炖鸡 #大口炫饭",
+      "url": "https://www.douyin.com/video/7709053299580627691",
+      "shareURL": "https://www.douyin.com/video/7709053299580627691",
+      "publishedOn": "2026-11-17",
+      "durationSeconds": 96.08,
+      "sourceSHA256": "f56147f84604888a0769a1c0a2c8f64b4ab5fbe6b6297386bb63ff30b5eacd18",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-29通过正常浏览器打开公开作品页取得完整1080x1440音画原片；作品官方POI明确“九里劈柴院(甜甜公鸡馆) · 徐州市鼓楼区平山路徐州富通汽车销售服务有限公司院内01室”，原片实拍院内现挑散养公鸡、土灶柴火大铁锅贴饼与手打丸子汤。",
+      "segments": [
+        {
+          "id": "xz-dingding-jiuli-pichaiyuan",
+          "name": "九里劈柴院（甜甜公鸡馆）",
+          "category": "柴火地锅鸡 / 农家土灶院",
+          "addressText": "徐州市鼓楼区平山路（九里山北 / 平山北路片区）",
+          "start": 0,
+          "end": 96.0,
+          "posterSecond": 51,
+          "summary": "九里山旁农家小院土灶柴火大锅炖公鸡，院内现选散养公鸡现炖、贴满一圈香软吸汁小喝饼，越辣越过瘾，配小烙馍与农家手打丸子汤。",
+          "coordinates": [
+            117.14116,
+            34.301772
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "九里山北 / 平山北路附近",
+            "basis": "video-courtyard-and-platform-poi",
+            "branchMatch": "verified-exact-branch",
+            "note": "作品官方POI明确“九里劈柴院(甜甜公鸡馆) · 鼓楼区平山路院内”，评论区作者确认店名并实拍土灶小院；锚定冻结江苏OSM九里山北（node/9491418613）紧邻平山北路主连通分量原节点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 764019872,
+              "name": "平山北路",
+              "url": "https://www.openstreetmap.org/way/764019872",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 4535726005
+            }
+          },
+          "footageNote": "2026年11月原视频 · 现炖耗时长建议提前预约，营业情况以现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-zhangtongxue-7552492332063477049",
+      "author": "张同学吃遍徐州",
+      "title": "在铜山万达也能吃到地道的棉布地锅鸡了，想吃地道徐州菜的千万不要错过#寻味烟火气#徐州烧烤#江苏逛吃vlog#徐州美食#宝藏小店",
+      "url": "https://www.douyin.com/video/7552492332063477049",
+      "shareURL": "https://www.douyin.com/video/7552492332063477049",
+      "publishedOn": "2025-09-21",
+      "durationSeconds": 67.9,
+      "sourceSHA256": "69e4cfb9991591943843b0c397fd6573ce1167e7eced45b11a51bb75f4d59485",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-29通过正常浏览器打开公开作品页取得完整720x960音画原片；作品官方POI明确“路家棉布地锅鸡(新区店) · 徐州市铜山区上海路28号铜山街道聚福苑小区综合楼101-102”，原片26s实拍上海路临街门头并字幕报出“位置呢就在咱上海路这家”，31s实拍店内“棉布”墙标。",
+      "segments": [
+        {
+          "id": "xz-zhangtongxue-mianbu-diguoji",
+          "name": "路家棉布地锅鸡（铜山新区上海路店）",
+          "category": "铜山地锅鸡 / 地方老牌",
+          "addressText": "徐州市铜山区上海路28号聚福苑小区综合楼101-102（近铜山万达）",
+          "start": 0,
+          "end": 67.8,
+          "posterSecond": 6,
+          "summary": "徐州老牌路家棉布地锅鸡落户铜山万达上海路片区，大铁锅地锅鸡酱香软烂不柴、贴满一圈香韧喝饼，配玉米糊涂与干煸风味小菜。",
+          "coordinates": [
+            117.179227,
+            34.188524
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "上海路28号 / 聚福苑（近铜山万达）",
+            "basis": "video-storefront-and-platform-poi",
+            "branchMatch": "verified-exact-branch",
+            "note": "作品官方POI明确“路家棉布地锅鸡(新区店) · 铜山区上海路28号聚福苑小区综合楼101-102”，原片26s与31s实拍上海路门头与“棉布”墙标；锚定冻结江苏OSM聚福苑（way/1466927570）西侧上海路主连通分量原节点。",
+            "reviewedOn": "2026-11-29",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 332895027,
+              "name": "上海路",
+              "url": "https://www.openstreetmap.org/way/332895027",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 5060334967
+            }
+          },
+          "footageNote": "2025年9月原视频 · 片中提及新店开业团购活动已过期，菜品价格及营业情况以门店为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-caomei-7665181997472844150",
+      "author": "草莓冰淇林🍓",
+      "title": "跟着徐州土著逛吃壹捌夜市！看这篇就够 哈喽宝子们！来徐州市中心18夜市不知道怎么逛吃的看过来～😆 \n还有什么好吃的 欢迎评论区留言\n#徐州美食 #徐州旅游 #徐州美食攻略 #游玩攻略 #平价美食",
+      "url": "https://www.douyin.com/video/7665181997472844150",
+      "shareURL": "https://www.douyin.com/video/7665181997472844150",
+      "publishedOn": "2026-07-22",
+      "durationSeconds": 111.43,
+      "sourceSHA256": "08f465358adf24d846457fb443cdce1cd9168279bd7e9289882f5784c5e7999b",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-30通过正常浏览器打开公开作品页取得完整1080x1920音画原片；作品官方POI明确“壹捌夜市 · 徐州市鼓楼区中山北路8号金地国际1-12号商铺”，原片1s/6s/36s清晰实拍“壹捌夜市”拱门招牌及匠小柠柠檬茶、丞小爷烧饼夹羊肉串、夏抱冰冰粉。",
+      "segments": [
+        {
+          "id": "xz-caomei-yiba-yeshi",
+          "name": "壹捌夜市（1818美食广场）",
+          "category": "徐州夜市 / 市中心夜市合集",
+          "addressText": "徐州市鼓楼区中山北路8号 / 1818美食广场（夹河街旁）",
+          "start": 0,
+          "end": 111.4,
+          "posterSecond": 71,
+          "summary": "徐州市中心超高人气地道夜市，逛吃本土品牌匠小柠手打柠檬茶、现烤酥脆丞小爷烧饼夹羊肉串配绿箭酸奶，以及料足解辣的夏抱冰冰粉。",
+          "coordinates": [
+            117.181017,
+            34.271637
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "1818美食广场 / 夹河街旁",
+            "basis": "video-gateway-and-platform-poi",
+            "branchMatch": "verified-exact-market",
+            "note": "作品官方POI明确“壹捌夜市 · 鼓楼区中山北路8号金地国际”，原片1s/36s清晰实拍“壹捌夜市”拱门；锚定冻结江苏OSM1818美食广场（way/713725387）紧邻夹河街主连通分量原节点。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 395909252,
+              "name": "夹河街",
+              "url": "https://www.openstreetmap.org/way/395909252",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 4666660984
+            }
+          },
+          "footageNote": "2026年7月原视频 · 夜市摊位营业至晚间23点左右，出摊情况以现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-banshao-7706753639713654457",
+      "author": "半勺碳水",
+      "title": "二刷徐州富国街夜市，根本吃不完！ #徐州旅游攻略 #徐州美食 #接地气的小吃 #夜市里的烟火气 #烟火榜夯吃挑战",
+      "url": "https://www.douyin.com/video/7706753639713654457",
+      "shareURL": "https://www.douyin.com/video/7706753639713654457",
+      "publishedOn": "2026-11-11",
+      "durationSeconds": 154.83,
+      "sourceSHA256": "1f70077fad88fa5a18223be953bc3e702eb7c83f262db8d3166b1db67cac83f9",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-30通过正常浏览器打开公开作品页取得完整1080x1920音画原片；原片1s字幕明确“带你二刷徐州市中心的富国街夜市”，25-73s实拍独爱烤肉筋烤饼酸辣粉、鸭小弟鸭货卷饼与炙烤寿司等夜市人气摊位。",
+      "segments": [
+        {
+          "id": "xz-banshao-fuguojie-yeshi",
+          "name": "富国街夜市",
+          "category": "徐州夜市 / 老城小吃街",
+          "addressText": "徐州市泉山区富国街东口（中山北路交口西侧）",
+          "start": 0,
+          "end": 154.8,
+          "posterSecond": 33,
+          "summary": "市中心烟火气拉满的宝藏小吃夜市，一次打卡甜辣焦香的独爱烤肉筋烤饼配酸辣粉、现拌卤香鸭小弟鸭货卷饼与自选炙烤寿司。",
+          "coordinates": [
+            117.179779,
+            34.267539
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "富国街夜市东口 / 中山北路旁",
+            "basis": "video-subtitle-and-osm-street",
+            "branchMatch": "verified-exact-market",
+            "note": "原片1s字幕明确“徐州市中心的富国街夜市”，实拍富国街沿街多家小吃档口；锚定冻结江苏OSM富国街东段主连通分量原节点。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 136208345,
+              "name": "富国街",
+              "url": "https://www.openstreetmap.org/way/136208345",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 4180910427
+            }
+          },
+          "footageNote": "2026年11月原视频 · 夜间人流量大，摊位出摊情况以现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-xiaoliu-7637070883220582491",
+      "author": "小刘又饿了🥙",
+      "title": "徐州最权威的夜市！\n#街边小吃 #徐州美食 #徐州逛吃攻略",
+      "url": "https://www.douyin.com/video/7637070883220582491",
+      "shareURL": "https://www.douyin.com/video/7637070883220582491",
+      "publishedOn": "2026-05-07",
+      "durationSeconds": 82.37,
+      "sourceSHA256": "c9b33797a9f5e1f3911a2e49f0dd59a5f6c81200bb001d188e5f9bae7a606fee",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-30通过正常浏览器打开公开作品页取得完整1080x1920音画原片；评论区与热搜明确指向徐州鼓楼区环城街道祥和夜市，实拍蒸饺辣汤、猛火现炒辣子鸡拌面、油炸羊肉串羊肝、铁板鱿鱼年糕与料足清补凉。",
+      "segments": [
+        {
+          "id": "xz-xiaoliu-xianghe-yeshi",
+          "name": "祥和夜市",
+          "category": "徐州夜市 / 北区人气夜市",
+          "addressText": "徐州市鼓楼区环城街道祥和小区 / 祥和路片区（近奔腾大道）",
+          "start": 0,
+          "end": 82.3,
+          "posterSecond": 56,
+          "summary": "徐州本地口碑爆棚的北区夜宵圣地，猛火锅气辣子鸡盖面、刷满辣酱的脆皮油炸羊肉串与嫩羊肝、Q弹大片铁板鱿鱼年糕，配一碗清爽解腻清补凉。",
+          "coordinates": [
+            117.19673,
+            34.297244
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "祥和小区南侧 / 奔腾大道附近",
+            "basis": "video-comments-and-osm-neighborhood",
+            "branchMatch": "verified-neighborhood",
+            "note": "评论区与热搜确认为鼓楼区环城街道祥和夜市（邻近OSM祥和变电所way/510767515）；锚定冻结江苏OSM奔腾大道主连通分量原节点。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1554800880,
+              "name": "奔腾大道",
+              "url": "https://www.openstreetmap.org/way/1554800880",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 14144744476
+            }
+          },
+          "footageNote": "2026年5月原视频 · 社区夜市夜间出摊，现场摊位可能动态调整。"
+        }
+      ]
+    },
+    {
+      "id": "xz-jiangtaigong-7710181300376869093",
+      "author": "江太公",
+      "title": "3分钟带你看看徐州人的美食天堂，师大夜市 #徐州#夜市",
+      "url": "https://www.douyin.com/video/7710181300376869093",
+      "shareURL": "https://www.douyin.com/video/7710181300376869093",
+      "publishedOn": "2026-11-20",
+      "durationSeconds": 224.73,
+      "sourceSHA256": "ffe52b48fda1b827a02390e7fb5ab147f72842d009ddb412b9cbe705e46aaa7d",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-30通过正常浏览器打开公开作品页取得完整1080x1920音画原片；标题明确“师大夜市”，评论区作者确认位于铜山区南京路步行街，实拍拔丝地瓜锅包肉、8元大饼卷肉排队王、现烤荆州锅盔、豆豆家麻糍、章鱼小丸子与巷内围炉串串豪华板面。",
+      "segments": [
+        {
+          "id": "xz-jiangtaigong-shida-yeshi",
+          "name": "师大夜市（铜山南京路步行街）",
+          "category": "徐州夜市 / 大学城步行街",
+          "addressText": "徐州市铜山区南京路步行街（江苏师范大学铜山校区旁）",
+          "start": 0,
+          "end": 224.7,
+          "posterSecond": 211,
+          "summary": "铜山大学城人气超旺的学生美食天堂，从拔丝地瓜、8元料满到包不下的大饼卷肉、现烤脆锅盔、豆豆家安佳奶油麻糍，一路吃到巷子里的围炉串串与牛肉豪华板面。",
+          "coordinates": [
+            117.175433,
+            34.193377
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "南京路步行街 / 师大夜市",
+            "basis": "video-title-creator-comment-and-osm-street",
+            "branchMatch": "verified-exact-market",
+            "note": "标题明确“师大夜市”，评论区作者确认精确位置为铜山区南京路步行街；直接锚定冻结江苏OSM南京路步行街（way/1055075451）主连通分量原节点。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1055075451,
+              "name": "南京路步行街",
+              "url": "https://www.openstreetmap.org/way/1055075451",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 9695031385
+            }
+          },
+          "footageNote": "2026年11月原视频 · 寒暑假与节假日摊位出摊密度可能变化。"
+        }
+      ]
+    },
+    {
+      "id": "xz-taozi-7649596816451062257",
+      "author": "桃子的地图",
+      "title": "徐州民富园夜市从夯到拉！ #路边摊的天花板 #热门小吃排行榜 #亲测好吃的夜市美食 #徐州 #徐州美食",
+      "url": "https://www.douyin.com/video/7649596816451062257",
+      "shareURL": "https://www.douyin.com/video/7649596816451062257",
+      "publishedOn": "2026-06-10",
+      "durationSeconds": 81.37,
+      "sourceSHA256": "6d84278427653c3673157f9560fab299325c329bcb72d327947bb2864c2a5128",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-30通过正常浏览器打开公开作品页取得完整480x640音画原片；作品官方POI明确“民富园夜市 · 徐州市云龙区汉景大道民怡园东北侧约80米”，原片1s字幕明确“徐州民富园夜市美食”，实测鸭货卷饼、椰奶清补凉、肉汁肉夹馍与铁板炒面炒凉皮。",
+      "segments": [
+        {
+          "id": "xz-taozi-minfuyuan-yeshi",
+          "name": "民富园夜市",
+          "category": "徐州夜市 / 东区顶流夜市",
+          "addressText": "徐州市云龙区民富园小区 / 汉景大道民怡园东北侧（近民祥园路）",
+          "start": 0,
+          "end": 81.3,
+          "posterSecond": 46,
+          "summary": "徐州东区大名鼎鼎的民富园老牌夜市，实测爆辣鸭货卷饼、椰奶清补凉、一勺浓郁老汤浇汁的夜市排队王肉夹馍以及锅气满满的铁板炒面炒凉皮。",
+          "coordinates": [
+            117.23292,
+            34.248104
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "民富园夜市 / 民祥园路附近",
+            "basis": "video-subtitle-and-platform-poi",
+            "branchMatch": "verified-exact-market",
+            "note": "作品官方POI明确“民富园夜市 · 云龙区汉景大道民怡园东北侧约80米”，原片1s字幕确认；锚定冻结江苏OSM民富园（way/793925120）旁民祥园路主连通分量原节点。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 457501251,
+              "name": "民祥园路",
+              "url": "https://www.openstreetmap.org/way/457501251",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 1669177971
+            }
+          },
+          "footageNote": "2026年6月原视频 · 热门摊位晚间常排队，出摊情况以现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-xiaochu-7641550303938445425",
+      "author": "小褚是个好吃鬼",
+      "title": "徐州‼️那么好吃的夜市😋我怎么才发现100💰逛吃美食遗珠 #大学生在学校吃什么 #互联网干饭人 #徐州矿大美食 #徐州美食#夜市里的烟火气",
+      "url": "https://www.douyin.com/video/7641550303938445425",
+      "shareURL": "https://www.douyin.com/video/7641550303938445425",
+      "publishedOn": "2026-05-19",
+      "durationSeconds": 201.43,
+      "sourceSHA256": "317c45827044f8c62f6ab92e19cce47a05e1e766ecc9349c864f7bc9b7d5b77a",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-30通过正常浏览器打开公开作品页取得完整1080x1920音画原片；作品官方POI明确“南湖美食广场 · 徐州市铜山区大学路1号中国矿业大学南湖校区”，原片1s标题“徐州矿大南湖夜市逛吃vlog”，实拍芝士拉丝梅干菜肉饼、武汉黑鸭、皮蛋臭豆腐、老式麻辣烫与炒面炒粉。",
+      "segments": [
+        {
+          "id": "xz-xiaochu-kuangda-nanhu-yeshi",
+          "name": "矿大南湖夜市（南湖美食广场）",
+          "category": "徐州夜市 / 矿大校园美食",
+          "addressText": "徐州市铜山区大学路1号中国矿业大学南湖校区（南湖美食广场）",
+          "start": 0,
+          "end": 201.4,
+          "posterSecond": 41,
+          "summary": "100元挑战矿大南湖校区高性价比夜市，打卡超长拉丝芝士火鸡面梅干菜肉饼、甜辣黑鸭、酸甜皮蛋臭豆腐、地道老式汤底麻辣烫与8元孜然炒面炒粉。",
+          "coordinates": [
+            117.132629,
+            34.214826
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "矿大南湖校区 / 学苑南路附近",
+            "basis": "video-title-and-platform-poi",
+            "branchMatch": "verified-exact-market",
+            "note": "作品官方POI明确“南湖美食广场 · 大学路1号中国矿业大学南湖校区”，原片1s标注“徐州矿大南湖夜市逛吃vlog”；锚定冻结江苏OSM矿大南湖校区（way/273639857）内学苑南路主连通分量原节点。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 273640666,
+              "name": "学苑南路",
+              "url": "https://www.openstreetmap.org/way/273640666",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 2784759593
+            }
+          },
+          "footageNote": "2026年5月原视频 · 高校周边夜市营业与摊位情况随学期动态调整。"
+        }
+      ]
+    },
+    {
+      "id": "xz-xiaoming-7711662086523145637",
+      "author": "小铭同学（逛吃版）",
+      "title": "西苑夜市有什么好吃的 #徐州美食 #徐州西苑夜市 #亲测好吃的夜市美食 #创作者中心 #创作灵感",
+      "url": "https://www.douyin.com/video/7711662086523145637",
+      "shareURL": "https://www.douyin.com/video/7711662086523145637",
+      "publishedOn": "2026-11-24",
+      "durationSeconds": 220.22,
+      "sourceSHA256": "4c6028c1268f6e1b756a566b9c3db7dcdeebcf45cec35f589f7e0f17b54ca1b8",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-11-30通过正常浏览器打开公开作品页取得完整720x1280音画原片；作品官方POI明确“西苑夜市 · 徐州市泉山区黄河南路b-20号”，原片1s清晰实拍“徐州西苑 NIGHT FAIR”霓虹拱门，依次逛吃霸王大鸡柳、麻辣捞汁小海鲜、现烤意式窑炉披萨、甜姐手工鲜肉锅贴、潮汕爆辣牛筋丸与车轮饼。",
+      "segments": [
+        {
+          "id": "xz-xiaoming-xiyuan-yeshi",
+          "name": "西苑夜市（黄河南路）",
+          "category": "徐州夜市 / 徐州西区夜市",
+          "addressText": "徐州市泉山区黄河南路b-20号（西苑夜市 / 近二环西路）",
+          "start": 0,
+          "end": 220.2,
+          "posterSecond": 151,
+          "summary": "徐州西区璀璨热闹的西苑夜市，一站式吃遍现炸酥脆霸王大鸡柳、清爽麻辣捞汁小海鲜、安佳芝士现烤窑炉披萨、焦脆多汁甜姐手工鲜肉锅贴、爆辣牛筋丸与厚馅芋泥车轮饼。",
+          "coordinates": [
+            117.150812,
+            34.270664
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西苑夜市 / 黄河南路与二环西路附近",
+            "basis": "video-gateway-and-platform-poi",
+            "branchMatch": "verified-exact-market",
+            "note": "作品官方POI明确“西苑夜市 · 泉山区黄河南路b-20号”，原片1s实拍“徐州西苑 NIGHT FAIR”门头；锚定冻结江苏OSM西苑夜市旁二环西路主连通分量原节点。",
+            "reviewedOn": "2026-11-30",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 417555703,
+              "name": "二环西路",
+              "url": "https://www.openstreetmap.org/way/417555703",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 4180909636
+            }
+          },
+          "footageNote": "2026年11月原视频 · 夜间营业摊位与价格以现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-qiaobaiyi-7664810711034140659",
+      "author": "徐州乔百亿",
+      "title": "你能想象这一大桌都是在一家吃到的，太丰盛了 #真实生活分享计划 #徐州 #徐州美食 #徐州大排档 #夜宵",
+      "url": "https://www.douyin.com/video/7664810711034140659",
+      "shareURL": "https://www.douyin.com/video/7664810711034140659",
+      "publishedOn": "2026-07-21",
+      "durationSeconds": 153.57,
+      "sourceSHA256": "d57eb50b18c0aea34651bf1d123e5493cb6784eef377cc2d054dfd47a11e7789",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-12-01通过正常浏览器打开公开作品页取得完整1080x1920音画原片；作品官方POI明确“李呀理徐州大排档 · 徐州市泉山区新淮海路万科淮海新天地三街区二楼”，评论区作者亲口回复确认位置，原片1-153s实拍明档后厨、爆辣小公鸡拌面、红豆蜜南瓜、辣汤打蛋、干煸菜、烧烤与蒜蓉小龙虾。",
+      "segments": [
+        {
+          "id": "xz-qiaobaiyi-liyali-dapaidang",
+          "name": "李呀理徐州大排档（万科淮海新天地店）",
+          "category": "徐州大排档 / 江湖徐州菜",
+          "addressText": "徐州市泉山区新淮海西路万科淮海新天地三街区二楼",
+          "start": 0,
+          "end": 153.5,
+          "posterSecond": 4,
+          "summary": "西区超宝藏的一站式徐州江湖大排档，明档后厨干净敞亮，满桌能吃齐爆辣小公鸡拌面、红豆蜜南瓜、打蛋老味辣汤、干煸硬菜、烧烤、蒜蓉小龙虾与咸蛋黄鸡翅。",
+          "coordinates": [
+            117.140935,
+            34.26412
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "万科淮海新天地三街区 / 新淮海西路旁",
+            "basis": "video-creator-comment-and-platform-poi",
+            "branchMatch": "verified-exact-branch",
+            "note": "作品官方POI明确“李呀理徐州大排档 · 泉山区新淮海路万科淮海新天地三街区二楼”，评论区作者亲口确认；锚定冻结江苏OSM新淮海西路（工农北路西侧万科淮海新天地段）主连通分量原节点。",
+            "reviewedOn": "2026-12-01",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 471689458,
+              "name": "新淮海西路",
+              "url": "https://www.openstreetmap.org/way/471689458",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 4658502072
+            }
+          },
+          "footageNote": "2026年7月原视频 · 晚间大排档人气高需等位，菜品与营业时间以现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-chiwantuan-7662982451099096038",
+      "author": "徐州吃玩团",
+      "title": "矿大新开的老徐州大排档‼️89满满一桌6菜一汤四人餐，超值 #聚餐聚会 #徐州菜 #新店开业",
+      "url": "https://www.douyin.com/video/7662982451099096038",
+      "shareURL": "https://www.douyin.com/video/7662982451099096038",
+      "publishedOn": "2026-07-16",
+      "durationSeconds": 137.4,
+      "sourceSHA256": "a6399f5ea6990bb87741c2a60ecfee9f3e976183de7be607a0243d5d0b6f1791",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-12-01通过正常浏览器打开公开作品页取得完整1080x1440音画原片；作品官方POI明确“老徐州大排档 · 徐州市泉山区泰山街道解放南路30号（矿大文昌校区地铁站2号口步行350米)”，帧回看发现原片42s后为纯黑屏尾段，故精确截取0-41.4s完整有效探店片段（实拍鲜花椒炒鸡、蒜爆鱼、辣椒炒肉配烙馍、大席小炒、小龙虾与烧烤）。",
+      "segments": [
+        {
+          "id": "xz-chiwantuan-laoxuzhou-dapaidang",
+          "name": "老徐州大排档（矿大文昌店）",
+          "category": "徐州大排档 / 平价聚餐徐州菜",
+          "addressText": "徐州市泉山区泰山街道解放南路30号（矿大文昌校区地铁站2号口附近）",
+          "start": 0,
+          "end": 41.4,
+          "posterSecond": 35,
+          "summary": "老矿大文昌校区对面高性价比徐州菜大排档，6菜1汤四人餐含鲜花椒炒鸡、招牌蒜爆鱼、辣椒炒肉配烙馍与大席小炒，店内还可一站吃齐小龙虾与夜宵烧烤。",
+          "coordinates": [
+            117.190352,
+            34.224625
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "解放南路30号 / 矿大文昌校区附近",
+            "basis": "video-title-and-platform-poi",
+            "branchMatch": "verified-exact-branch",
+            "note": "作品官方POI明确“老徐州大排档 · 泉山区泰山街道解放南路30号（矿大文昌校区地铁站2号口步行350米)”；锚定冻结江苏OSM解放南路（邻近矿大文昌校区地铁站node/6838446690与文昌校区way/795103164）主连通分量原节点。",
+            "reviewedOn": "2026-12-01",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 461053763,
+              "name": "解放南路",
+              "url": "https://www.openstreetmap.org/way/461053763",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 1091457592
+            }
+          },
+          "footageNote": "2026年7月原视频（已裁剪42s后原片黑屏尾段） · 套餐活动与价格以门店现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-dongshizhang-7665125792423006706",
+      "author": "董事长逛徐州",
+      "title": "开了12年的老店头回搞活动，128套餐真的超划算 #大排档的烟火气 #徐州美食 #海鲜咖 #夜食ok指南 #必吃榜",
+      "url": "https://www.douyin.com/video/7665125792423006706",
+      "shareURL": "https://www.douyin.com/video/7665125792423006706",
+      "publishedOn": "2026-07-22",
+      "durationSeconds": 34.37,
+      "sourceSHA256": "6cfbabcb17865b8fc935797e798d3ec7f16a1d19bf9fddbd1e88dbbf47a7745d",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-12-01通过正常浏览器打开公开作品页取得完整720x1280音画原片；作品官方POI明确“虾摆呼超级大排档(徐州总店) · 徐州市鼓楼区铜沛街道中环广场商铺B区4幢1单元101号”，原片1s/4s/31s清晰实拍“虾摆呼 超级大排档（总店）”门头及牛蛙鸡爪锅、蒜蓉小龙虾海鲜大咖与徐州米线。",
+      "segments": [
+        {
+          "id": "xz-dongshizhang-xiabaihu-dapaidang",
+          "name": "虾摆呼超级大排档（中环广场总店）",
+          "category": "徐州大排档 / 海鲜大咖小龙虾",
+          "addressText": "徐州市鼓楼区铜沛街道中环广场商铺B区4幢1单元101号（近环城路）",
+          "start": 0,
+          "end": 34.3,
+          "posterSecond": 22,
+          "summary": "徐州鼓楼开了12年的海鲜夜宵大排档老字号，招牌三斤牛蛙配二斤鸡爪硬菜锅、十几种海鲜配蒜蓉小龙虾大咖以及地道徐州米线，夜宵烟火气十足。",
+          "coordinates": [
+            117.177649,
+            34.278129
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "中环广场B区 / 环城路与中山北路附近",
+            "basis": "video-signboard-and-platform-poi",
+            "branchMatch": "verified-exact-branch",
+            "note": "作品官方POI明确“虾摆呼超级大排档(徐州总店) · 鼓楼区铜沛街道中环广场商铺B区4幢1单元101号”，原片1s/31s实拍门头确认总店；锚定冻结江苏OSM中环广场南侧环城路主连通分量原节点。",
+            "reviewedOn": "2026-12-01",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 93890883,
+              "name": "环城路",
+              "url": "https://www.openstreetmap.org/way/93890883",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 4547527409
+            }
+          },
+          "footageNote": "2026年7月原视频 · 海鲜时价与套餐活动以门店现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-heshilao-7671217872970378865",
+      "author": "徐州合适佬",
+      "title": "朱火火这波福利太合适了#本地人的大排档 #罗氏虾 #朱火火 #徐州美食 #徐州",
+      "url": "https://www.douyin.com/video/7671217872970378865",
+      "shareURL": "https://www.douyin.com/video/7671217872970378865",
+      "publishedOn": "2026-08-07",
+      "durationSeconds": 31.53,
+      "sourceSHA256": "90163da2b2a63a3059fe9de4643164b7e549e4d1da09bdcdd83df66ca6de8b61",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-12-01通过正常浏览器打开公开作品页取得完整720x1280音画原片；作品官方POI明确“朱火火徐州大排档 · 徐州市云龙区庆丰路以东生辉仓储物流园内2号”，原片1-7s清晰实拍独栋“朱火火”门头招牌及字幕“徐州东区”，19-25s实拍鲜活满黄多口味罗氏虾（榴莲芝士、蒜蓉、芥末、干煸、油爆、冰雕）。",
+      "segments": [
+        {
+          "id": "xz-heshilao-zhuhuohuo-dapaidang",
+          "name": "朱火火徐州大排档（庆丰路店）",
+          "category": "徐州大排档 / 罗氏虾夜宵",
+          "addressText": "徐州市云龙区庆丰路以东生辉仓储物流园内2号（近庆丰路与郭庄路）",
+          "start": 0,
+          "end": 31.5,
+          "posterSecond": 25,
+          "summary": "徐州东区超火的复古独栋本地大排档，主打鲜活满黄满膏罗氏虾，涵盖榴莲芝士、蒜蓉、芥末、干煸、油爆与冰镇等多口味任选，搭配本地夜宵硬菜聚餐氛围拉满。",
+          "coordinates": [
+            117.245272,
+            34.246393
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "庆丰路升辉园区 / 庆丰路与郭庄路附近",
+            "basis": "video-signboard-and-platform-poi",
+            "branchMatch": "verified-exact-branch",
+            "note": "作品官方POI明确“朱火火徐州大排档 · 云龙区庆丰路以东生辉仓储物流园内2号”，原片1-7s实拍“朱火火”独栋门头；锚定冻结江苏OSM庆丰路（郭庄路交口北侧升辉商务园段）主连通分量原节点。",
+            "reviewedOn": "2026-12-01",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1160394109,
+              "name": "庆丰路",
+              "url": "https://www.openstreetmap.org/way/1160394109",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 10792404913
+            }
+          },
+          "footageNote": "2026年8月原视频 · 罗氏虾季节供应与优惠活动以门店现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-aituangou-7654548430824308838",
+      "author": "爱团购吖",
+      "title": "东区又多了一家氛围感超好的烧烤大排档#玖捌烧烤大排档 #徐州烧烤 #徐州美食 #大排档 #夜排档",
+      "url": "https://www.douyin.com/video/7654548430824308838",
+      "shareURL": "https://www.douyin.com/video/7654548430824308838",
+      "publishedOn": "2026-06-23",
+      "durationSeconds": 51.64,
+      "sourceSHA256": "648f1af94237648e12a8ecc329c0d1f828c8e406805e13b82568c666ad2b995a",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-12-01通过正常浏览器打开公开作品页取得完整720x1280音画原片；作品官方POI明确“玖捌大排档 · 徐州市云龙区地铁大厦北汉源大道西南侧2号”，原片4s/13s明确“玖捌大排档”“汉源大道这边”，实拍露天院落夜排档、蒜爆鱼、麻辣小龙虾、地锅贴饼、干煸菜与现穿本地小山羊烤串。",
+      "segments": [
+        {
+          "id": "xz-aituangou-jiuba-dapaidang",
+          "name": "玖捌大排档（汉源大道店）",
+          "category": "徐州大排档 / 露天烧烤夜排档",
+          "addressText": "徐州市云龙区地铁大厦北汉源大道西南侧2号（协鑫和平上东旁）",
+          "start": 0,
+          "end": 51.6,
+          "posterSecond": 22,
+          "summary": "徐州东区氛围感拉满的露天大院烧烤大排档，室内室外皆可围坐看球撸串，一站吃齐徐州蒜爆鱼、麻辣小龙虾、贴饼地锅、干煸江湖菜与现穿本地小山羊羊肉串。",
+          "coordinates": [
+            117.261189,
+            34.259475
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "地铁大厦北 / 和平上东与汉源大道附近",
+            "basis": "video-subtitle-and-platform-poi",
+            "branchMatch": "verified-exact-branch",
+            "note": "作品官方POI明确“玖捌大排档 · 云龙区地铁大厦北汉源大道西南侧2号”，紧邻OSM协鑫和平上东（way/793925093）与徐州地铁大厦（way/793925096）；因汉源大道主线属trunk步行路由过滤路段，故锚定紧邻东侧的黄山大道主连通分量原节点。",
+            "reviewedOn": "2026-12-01",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 793925092,
+              "name": "黄山大道",
+              "url": "https://www.openstreetmap.org/way/793925092",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 7827442284
+            }
+          },
+          "footageNote": "2026年6月原视频 · 露天外摆座位受天气与季节影响，以门店现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-xiaoguo-7655707631960649317",
+      "author": "徐州小郭",
+      "title": "王跑跑大排档，满满一桌地锅鸡，蒜爆鱼套餐，仅需88，赶快囤！#美食 #好吃不贵经济实惠 #人气爆棚 #徐州美食 #抖音美食推荐官",
+      "url": "https://www.douyin.com/video/7655707631960649317",
+      "shareURL": "https://www.douyin.com/video/7655707631960649317",
+      "publishedOn": "2026-06-26",
+      "durationSeconds": 41.63,
+      "sourceSHA256": "f909ad24275b7a760c503fce43729d5ce02159e996e56f424b1fcb2912af7dbb",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-12-01通过正常浏览器打开公开作品页取得完整720x1280音画原片；作品官方POI明确“王跑跑大排档 · 徐州市泉山区新淮海西路2-3-102号”，原片4s背景清晰露出“王跑跑”招牌、10s字幕亲口明确“就荣益广场这边的王跑跑大排档”，7-19s实拍蒜爆鱼、地锅鸡贴饼、辣炒花蛤与辣椒炒肉带烙馍。",
+      "segments": [
+        {
+          "id": "xz-xiaoguo-wangpaopao-dapaidang",
+          "name": "王跑跑大排档（荣益广场店）",
+          "category": "徐州大排档 / 地锅蒜爆鱼",
+          "addressText": "徐州市泉山区新淮海西路2-3-102号（荣盛城荣益广场）",
+          "start": 0,
+          "end": 41.6,
+          "posterSecond": 7,
+          "summary": "西区荣益广场人气爆满的平价露天大排档，主打焦香油亮徐州蒜爆鱼、大铁锅贴饼地锅鸡、辣炒花蛤、辣椒炒肉配手擀烙馍与爽口凉菜配冰镇啤酒。",
+          "coordinates": [
+            117.121267,
+            34.258328
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "荣益广场 / 新淮海西路与西三环附近",
+            "basis": "video-subtitle-signboard-and-platform-poi",
+            "branchMatch": "verified-exact-branch",
+            "note": "作品官方POI明确“王跑跑大排档 · 泉山区新淮海西路2-3-102号”，原片10s明确提及荣益广场（紧邻OSM星光小学荣盛城校区way/1264024577北侧新淮海西路）；锚定冻结江苏OSM新淮海西路荣盛城段主连通分量原节点。",
+            "reviewedOn": "2026-12-01",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 471688379,
+              "name": "新淮海西路",
+              "url": "https://www.openstreetmap.org/way/471688379",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 8371071849
+            }
+          },
+          "footageNote": "2026年6月原视频 · 晚间外摆火爆，套餐价格与营业时间以门店现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-xiaomaoni-7658120758299957230",
+      "author": "小毛妮在徐州",
+      "title": "在徐州大排档花99吃这么一大桌真合适 #徐州 #大排档 #美食",
+      "url": "https://www.douyin.com/video/7658120758299957230",
+      "shareURL": "https://www.douyin.com/video/7658120758299957230",
+      "publishedOn": "2026-07-03",
+      "durationSeconds": 48.9,
+      "sourceSHA256": "1509b7708e94a0c0634f79132d19a3e0c6d187b835acdcbbed5d9f011512aa21",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-12-01通过正常浏览器打开公开作品页取得完整720x1280音画原片；作品官方POI明确“天台上见 · 徐州市泉山区翟山宿舍小区东门旁”，原片1s/19s清晰实拍露天楼顶天台大排档与“天台上见”灯牌，10-43s实拍爆肚串串香、干煸鸡、干煸菜花、地锅贴饼、凉拌鱼皮、桂花烧仙草与现穿本地小山羊羊肉串。",
+      "segments": [
+        {
+          "id": "xz-xiaomaoni-tiantaishangjian-dapaidang",
+          "name": "天台上见大排档（翟山店）",
+          "category": "徐州大排档 / 露台串串烧烤",
+          "addressText": "徐州市泉山区翟山宿舍小区东门旁（近北京路与地铁翟山站）",
+          "start": 0,
+          "end": 48.9,
+          "posterSecond": 43,
+          "summary": "别具氛围的徐州南区楼顶露台大排档，吹晚风撸现穿本地小山羊羊肉串，一桌配齐滚烫爆肚串串香、干煸鸡、干煸菜花、地锅贴饼、凉拌鱼皮与解辣桂花烧仙草。",
+          "coordinates": [
+            117.188454,
+            34.206122
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "翟山片区 / 北京路与翟山站附近",
+            "basis": "video-signboard-and-platform-poi",
+            "branchMatch": "verified-exact-branch",
+            "note": "作品官方POI明确“天台上见 · 泉山区翟山宿舍小区东门旁”，原片1s/19s实拍天台大排档灯牌；锚定冻结江苏OSM北京路（紧邻翟山小学way/946611343与地铁翟山站node/6838446686）主连通分量原节点。",
+            "reviewedOn": "2026-12-01",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 332895041,
+              "name": "北京路",
+              "url": "https://www.openstreetmap.org/way/332895041",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 3400139190
+            }
+          },
+          "footageNote": "2026年7月原视频 · 天台露台区域受天气影响，出摊与套餐价格以门店现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-linshishanggang-7683090312591465381",
+      "author": "琳时上岗",
+      "title": "谁懂啊！丰禾汇海鲜自助，这一桌直接吃回本#徐州美食  #丰禾汇海鲜自助 #金地商都 #徐州海鲜自助 #探店创作者扶持计划",
+      "url": "https://www.douyin.com/video/7683090312591465381",
+      "shareURL": "https://www.douyin.com/video/7683090312591465381",
+      "publishedOn": "2026-09-08",
+      "durationSeconds": 237.93,
+      "sourceSHA256": "83f328f9de8d97f394167c12788ab5938090048fa8549daa4058c1c788ab0c8c",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-12-02通过正常浏览器打开公开作品页取得完整1080x1920音画原片；作品官方POI明确“丰禾会蒸汽活海鲜自助(徐州店) · 徐州市鼓楼区中山北路6号金地商都F4”，原片11s清晰实拍“丰禾会 蒸汽海鲜自助”门头，实拍活海鲜池、文蛤贝类、炭烤海鲜蟹腿生蚝台、日料刺身、蒸汽活蟹锅与烤榴莲。",
+      "segments": [
+        {
+          "id": "xz-linshishanggang-fenghehui-buffet",
+          "name": "丰禾会蒸汽活海鲜自助（金地商都店）",
+          "category": "徐州自助餐 / 蒸汽活海鲜",
+          "addressText": "徐州市鼓楼区中山北路6号金地商都4层",
+          "start": 0,
+          "end": 237.9,
+          "posterSecond": 91,
+          "summary": "彭城广场核心金地商都人气蒸汽活海鲜自助，活蹦乱跳的虾蟹贝类现捞现蒸，搭配炭烤海鲜蟹腿生蚝长台、鲜切牛肉、日式料理刺身、酒水饮品与烤榴莲一站畅吃。",
+          "coordinates": [
+            117.179701,
+            34.269103
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "金地商都F4 / 中山北路旁",
+            "basis": "video-signboard-and-platform-poi",
+            "branchMatch": "verified-exact-branch",
+            "note": "作品官方POI明确“丰禾会蒸汽活海鲜自助(徐州店) · 鼓楼区中山北路6号金地商都F4”，原片11s实拍门头确认；邻近OSM金地商都（way/452593177），锚定冻结江苏OSM中山北路主连通分量原节点。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 332889715,
+              "name": "中山北路",
+              "url": "https://www.openstreetmap.org/way/332889715",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 4532638882
+            }
+          },
+          "footageNote": "2026年9月原视频 · 自助餐餐价与时令海鲜供应以门店现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-najie-7672321088668743034",
+      "author": "娜姐逛徐州",
+      "title": "云龙万达三楼，新开的無燎鲜切牛肉火锅自助，几十块一个人品质相当的好呀 #無燎鲜货火锅自助 #無燎鲜货出道#無燎新店#鲜牛肉无限畅吃局#自助畅吃局",
+      "url": "https://www.douyin.com/video/7672321088668743034",
+      "shareURL": "https://www.douyin.com/video/7672321088668743034",
+      "publishedOn": "2026-08-10",
+      "durationSeconds": 52.8,
+      "sourceSHA256": "0ec7206d13d76cdc76d4e748445cdf59033ee85a7e54166cbc48c49af2d5452e",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-12-02通过正常浏览器打开公开作品页取得完整1080x1920音画原片；作品官方POI明确“無燎鲜货火锅自助(徐州云龙万达店) · 徐州市云龙区万达广场3层3033A号商铺”，原片1s实拍云龙万达3楼明档现切牛肉档口及百余道鲜货涮菜、手打肉丸、铁板牛肉炒饭、水果甜品与鸳鸯火锅。",
+      "segments": [
+        {
+          "id": "xz-najie-wuliao-buffet",
+          "name": "無燎鲜货火锅自助（云龙万达店）",
+          "category": "徐州自助餐 / 鲜切牛肉火锅",
+          "addressText": "徐州市云龙区和平大道云龙万达广场3层3033A号",
+          "start": 0,
+          "end": 52.8,
+          "posterSecond": 49,
+          "summary": "云龙万达高性价比明档鲜切牛肉火锅自助，现吊现切大块牛肉与百余道鸭血毛肚千层肚、鲜切肉丸、牛羊肉卷、铁板牛肉炒饭、手作鲜果茶及甜品冰淇淋不限量畅吃。",
+          "coordinates": [
+            117.238938,
+            34.253497
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "云龙万达广场3层 / 和平大道旁",
+            "basis": "video-subtitle-and-platform-poi",
+            "branchMatch": "verified-exact-branch",
+            "note": "作品官方POI明确“無燎鲜货火锅自助(徐州云龙万达店) · 云龙区万达广场3层3033A号”，原片1s字幕确认云龙万达3楼；邻近OSM万达广场云龙店（way/793697696），锚定冻结江苏OSM和平大道主连通分量原节点。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 764296070,
+              "name": "和平大道",
+              "url": "https://www.openstreetmap.org/way/764296070",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 3400078096
+            }
+          },
+          "footageNote": "2026年8月原视频 · 高峰用餐可能需要排号，菜品与价格以门店现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-xiaoshui-7682342288056279721",
+      "author": "小水在干嘛",
+      "title": "周末来徐州实现和牛 梭子蟹 海鲜 山竹自由啦 真的太爽了吧！！！#徐州美食 #寿喜烧 #海鲜自助 #入绪寿喜烧 #徐州自助餐",
+      "url": "https://www.douyin.com/video/7682342288056279721",
+      "shareURL": "https://www.douyin.com/video/7682342288056279721",
+      "publishedOn": "2026-09-06",
+      "durationSeconds": 58.17,
+      "sourceSHA256": "4b51d18d0a0b897f298e937983729c9a65206eeca3f52366901da20b7d25f36a",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-12-02通过正常浏览器打开公开作品页取得完整1080x1440音画原片；作品官方POI明确“入绪寿喜烧自助(苏宁广场店) · 徐州市鼓楼区淮海东路29号苏宁广场4层213、214”，原片1s大字明确“江苏·徐州 入绪寿喜烧自助”，实拍雪花和牛扇盘、刺身拼盘、梭子蟹、烤榴莲山竹与哈根达斯甜品。",
+      "segments": [
+        {
+          "id": "xz-xiaoshui-ruxu-sukiyaki-buffet",
+          "name": "入绪寿喜烧自助（苏宁广场店）",
+          "category": "徐州自助餐 / 和牛寿喜烧放题",
+          "addressText": "徐州市鼓楼区淮海东路29号苏宁广场4层213、214",
+          "start": 0,
+          "end": 58.1,
+          "posterSecond": 55,
+          "summary": "苏宁广场超高人气高端和牛寿喜烧放题自助，雪花和牛大扇盘、无菌蛋寿喜锅、三文鱼海鲜刺身、梭子蟹、烤鳗鱼、烤榴莲、山竹以及精致甜品哈根达斯一站实现自由。",
+          "coordinates": [
+            117.184315,
+            34.264999
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "苏宁广场4层 / 淮海东路29号",
+            "basis": "video-title-and-platform-poi",
+            "branchMatch": "verified-exact-branch",
+            "note": "作品官方POI明确“入绪寿喜烧自助(苏宁广场店) · 鼓楼区淮海东路29号苏宁广场4层”，原片1s标注“江苏·徐州 入绪寿喜烧自助”；邻近OSM苏宁广场（way/452593162），锚定冻结江苏OSM淮海东路主连通分量原节点。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 463874052,
+              "name": "淮海东路",
+              "url": "https://www.openstreetmap.org/way/463874052",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 4551857990
+            }
+          },
+          "footageNote": "2026年9月原视频 · 热门放题常需排队取号，档位菜单与价格以门店为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-dandan-7683464406899144878",
+      "author": "丹丹在搬砖",
+      "title": "真的强烈安利这家牛蛙跟鱼头自助火锅！！#谁懂这一口的好吃程度 #大馋丫头挡不住美食诱惑 #徐州美食 #徐州旅游攻略",
+      "url": "https://www.douyin.com/video/7683464406899144878",
+      "shareURL": "https://www.douyin.com/video/7683464406899144878",
+      "publishedOn": "2026-09-09",
+      "durationSeconds": 99.33,
+      "sourceSHA256": "6f1784e52dd51e4393dbbfdee47e0e4b0b1559151940f4ac9b887c0e3302b992",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-12-02通过正常浏览器打开公开作品页取得完整1080x1920音画原片；作品官方POI明确“徐三疯美蛙鱼头火锅 · 徐州市鼓楼区铜沛街道西安北路29号”，原片1-26s实拍热油现泼红亮干辣椒美蛙鱼头锅底、鲜活牛蛙与滑嫩花鲢鱼片、自助配菜柜及大肉包。",
+      "segments": [
+        {
+          "id": "xz-dandan-xusanfeng-frog-buffet",
+          "name": "徐三疯美蛙鱼头火锅（西安北路店）",
+          "category": "徐州自助餐 / 美蛙鱼头火锅自助",
+          "addressText": "徐州市鼓楼区铜沛街道西安北路29号",
+          "start": 0,
+          "end": 99.3,
+          "posterSecond": 26,
+          "summary": "徐州本地人强烈安利的美蛙鱼头自助火锅，滚烫热油现泼辣椒花椒激发满锅麻香，鲜活大个牛蛙腿与滑嫩花鲢鱼片畅吃，还可自选丰富涮菜并配吸满红汤的大肉包。",
+          "coordinates": [
+            117.1701,
+            34.274176
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "西安北路29号 / 铜沛街道",
+            "basis": "video-and-platform-poi",
+            "branchMatch": "verified-exact-branch",
+            "note": "作品官方POI明确“徐三疯美蛙鱼头火锅 · 鼓楼区铜沛街道西安北路29号”，原片1s明确美蛙鱼自助火锅；锚定冻结江苏OSM西安北路铜沛段主连通分量原节点。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 456645947,
+              "name": "西安北路",
+              "url": "https://www.openstreetmap.org/way/456645947",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 4529008903
+            }
+          },
+          "footageNote": "2026年9月原视频 · 外摆座位与自助规则以门店现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-wutongxue-7657836951152353637",
+      "author": "吃不饱的吴同学",
+      "title": "这是目前我在徐州市中心花几十块钱吃到嘴夯的自助烤肉了！ #这样吃烤肉才叫过瘾🔥 #徐州美食 #烤肉 #满级吃商通关赛",
+      "url": "https://www.douyin.com/video/7657836951152353637",
+      "shareURL": "https://www.douyin.com/video/7657836951152353637",
+      "publishedOn": "2026-07-02",
+      "durationSeconds": 137.63,
+      "sourceSHA256": "b2a5bf81d7bfdaffc9e302b62ed7a6a9763466f60ee62081b4f573556e2cb304",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-12-02通过正常浏览器打开公开作品页取得完整1080x1920音画原片；作品官方POI明确“金美娜无限自助烤肉(苏宁广场店) · 徐州市鼓楼区淮海东路29号苏宁广场F座3楼”，原片1-113s实拍半自助半点单鲜切牛肋条烤肉、烤鳗鱼饭、生蚝青口与大鱿鱼须。",
+      "segments": [
+        {
+          "id": "xz-wutongxue-jinmeina-bbq-buffet",
+          "name": "金美娜无限自助烤肉（苏宁广场店）",
+          "category": "徐州自助餐 / 鲜切无限烤肉",
+          "addressText": "徐州市鼓楼区淮海东路29号苏宁广场F座3楼（近河清路）",
+          "start": 0,
+          "end": 137.6,
+          "posterSecond": 113,
+          "summary": "徐州市中心几十元吃过瘾的半自助半点单鲜切烤肉，100%原切牛肋条、大鱿鱼须、生蚝青口贝、炭烤鳗鱼饭与各类解腻果蔬小菜不限量现烤畅吃。",
+          "coordinates": [
+            117.184969,
+            34.26764
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "苏宁广场F座3楼 / 河清路旁",
+            "basis": "video-creator-comment-and-platform-poi",
+            "branchMatch": "verified-exact-branch",
+            "note": "作品官方POI明确“金美娜无限自助烤肉(苏宁广场店) · 鼓楼区淮海东路29号苏宁广场F座3楼”，评论区作者确认苏宁旁边；锚定紧邻苏宁广场北侧F座的冻结江苏OSM河清路主连通分量原节点。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 136208363,
+              "name": "河清路",
+              "url": "https://www.openstreetmap.org/way/136208363",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 4499451307
+            }
+          },
+          "footageNote": "2026年7月原视频 · 半自助点单菜品与餐位价格以门店现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-manghejun-7662566220177307761",
+      "author": "会带娃的盲盒君",
+      "title": "🔥徐州自助餐就该这样！性价比与新鲜齐聚，百元出头，一整房榴莲肉与真海参吃完半饱，再配上徐州特色烧烤，海鲜刺身等，刚刚好，日期到31号现在自助天天开餐，爱吃自助的小伙伴们可以冲了 #徐州 #榴莲自助 #开元 #徐州云龙湖美食",
+      "url": "https://www.douyin.com/video/7662566220177307761",
+      "shareURL": "https://www.douyin.com/video/7662566220177307761",
+      "publishedOn": "2026-07-15",
+      "durationSeconds": 33.43,
+      "sourceSHA256": "1bfa40873fc7ca63e318aa7f85aef2a27e824828b9086d6442d700a7cc2d6fb4",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-12-02通过正常浏览器打开公开作品页取得完整1080x1920音画原片；作品官方POI明确“徐州开元名都大酒店·香榭丽西餐厅 · 徐州市泉山区湖西路1号开元名都大酒店迎宾楼1层”，原片1s实拍云龙湖畔开元名都建筑外观与“云龙湖开元”字幕，实拍鲜开整房榴莲、现切三文鱼寿司、真海参、铁板烤鱼牛排与羊蝎子牛骨汤。",
+      "segments": [
+        {
+          "id": "xz-manghejun-kaiyuan-lake-buffet",
+          "name": "徐州开元名都大酒店·香榭丽西餐厅（云龙湖自助）",
+          "category": "徐州自助餐 / 云龙湖星级酒店自助",
+          "addressText": "徐州市泉山区湖西路1号开元名都大酒店迎宾楼1层（云龙湖西岸）",
+          "start": 0,
+          "end": 33.4,
+          "posterSecond": 19,
+          "summary": "云龙湖西岸度假酒店高性价比星级自助，主打鲜开整房榴莲、滋补真海参、现切厚三文鱼刺身与寿司、徐州特色烧烤、铁板龙利鱼牛排、牛骨羊蝎子汤及青岛直供果味精酿。",
+          "coordinates": [
+            117.127665,
+            34.244779
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "云龙湖西岸 / 湖西路1号",
+            "basis": "video-exterior-and-platform-poi",
+            "branchMatch": "verified-exact-branch",
+            "note": "作品官方POI明确“徐州开元名都大酒店·香榭丽西餐厅 · 泉山区湖西路1号”，原片1s实拍酒店外观与云龙湖畔字幕；锚定冻结江苏OSM湖西路云龙湖西岸段主连通分量原节点。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 93890878,
+              "name": "湖西路",
+              "url": "https://www.openstreetmap.org/way/93890878",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 3393186313
+            }
+          },
+          "footageNote": "2026年7月原视频 · 酒店主题自助餐档期与时令派送以官方公布为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-shanshan-7618034886368805044",
+      "author": "珊珊没来迟",
+      "title": "徐州五星级酒店，喜来登自助餐春季上新 #喜来登酒店自助餐 #自助餐 #星级酒店自助餐 #星级酒店 #吃自助",
+      "url": "https://www.douyin.com/video/7618034886368805044",
+      "shareURL": "https://www.douyin.com/video/7618034886368805044",
+      "publishedOn": "2026-03-17",
+      "durationSeconds": 39.4,
+      "sourceSHA256": "b7afe59661ce27b1d0bb48a5d304c132ce1295473d1084e6a926aca20197d2bb",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-12-02通过正常浏览器打开公开作品页取得完整1080x1920音画原片；作品官方POI明确“徐州喜来登酒店 · 徐州市铜山区徐州高新技术产业开发区大学路35号”，原片1s清晰实拍“SHERATON”五星级酒店门头外观，4-34s实拍惠灵顿牛排、吊龙羊肉卷小火锅、八宝葫芦鸭炖辽参、现炒海鲜船、厚切金枪鱼三文鱼与精致甜品。",
+      "segments": [
+        {
+          "id": "xz-shanshan-sheraton-buffet",
+          "name": "徐州喜来登酒店自助餐（大学路店）",
+          "category": "徐州自助餐 / 五星级酒店自助",
+          "addressText": "徐州市铜山区高新区大学路35号（近珠江西路与矿大南湖）",
+          "start": 0,
+          "end": 39.4,
+          "posterSecond": 4,
+          "summary": "铜山大学路板块五星级酒店品质自助餐，提供现切酥皮惠灵顿牛排、派送八宝葫芦鸭炖辽参与小青龙、吊龙鲜切涮锅、现炒海鲜船、厚切三文鱼金枪鱼刺身及精致法甜。",
+          "coordinates": [
+            117.136614,
+            34.177596
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "大学路35号 / 珠江西路交口附近",
+            "basis": "video-exterior-signboard-and-platform-poi",
+            "branchMatch": "verified-exact-branch",
+            "note": "作品官方POI明确“徐州喜来登酒店 · 铜山区高新技术产业开发区大学路35号”，原片1s清晰实拍SHERATON酒店门头；因大学路主线属trunk步行过滤路段，锚定紧邻大学路与珠江西路交口的珠江西路主连通分量原节点。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 135198439,
+              "name": "珠江西路",
+              "url": "https://www.openstreetmap.org/way/135198439",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 6710494829
+            }
+          },
+          "footageNote": "2026年3月原视频 · 季节主题派送菜品与营业时段以酒店现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-ranranjie-7619956047466404773",
+      "author": "然然姐和小马哥的创业日记",
+      "title": "徐州摆摊的第N天，90后夫妻，不躺平不摆烂\n每天忙到深夜，换来自信的收入，日入2000+，靠的全是坚持 #摆摊创业  #摆摊日记 #徐州美食 #铜山万达美食 #章鱼小丸子",
+      "url": "https://www.douyin.com/video/7619956047466404773",
+      "shareURL": "https://www.douyin.com/video/7619956047466404773",
+      "publishedOn": "2026-03-22",
+      "durationSeconds": 100.6,
+      "sourceSHA256": "f9bc4ee01cbe692fc023bcb96944acfe49c7f02c100e896475310a75a329728a",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-12-02通过正常浏览器打开公开作品页取得完整720x1280音画原片；作品官方POI明确“古茗(铜山万达金街店) · 徐州市铜山区万达广场金街北门”，原片1-96s第一视角实拍铜山万达金街北门古茗旁爆浆章鱼小丸子出摊、现烤挤酱撒木鱼花与长队售罄全程。",
+      "segments": [
+        {
+          "id": "xz-ranranjie-zhangyuxiaowanzi-stall",
+          "name": "然然姐爆浆章鱼小丸子摊（铜山万达金街）",
+          "category": "徐州摆摊 / 街头章鱼小丸子",
+          "addressText": "徐州市铜山区铜山万达广场金街北门（古茗旁）",
+          "start": 0,
+          "end": 100.6,
+          "posterSecond": 56,
+          "summary": "90后夫妻在铜山万达金街北门摆出的超人气章鱼小丸子小摊，现烤圆滚金黄丸子填满大块章鱼脚，刷满秘制照烧沙拉酱并厚撒木鱼花与海苔，晚间常排队售罄。",
+          "coordinates": [
+            117.181221,
+            34.194087
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "铜山万达金街北门",
+            "basis": "video-signboard-and-platform-poi",
+            "branchMatch": "verified-exact-stall",
+            "note": "作品官方POI明确“铜山区万达广场金街北门”，原片背景清晰可见铜山万达金街与古茗招牌；直接锚定冻结江苏OSM万达金街（way/1466927569）主连通分量原节点。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1466927569,
+              "name": "万达金街",
+              "url": "https://www.openstreetmap.org/way/1466927569",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 13454795627
+            }
+          },
+          "footageNote": "2026年3月原视频 · 流动街头小摊出摊时间与售罄情况以现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-achenluroufan-7674226969118051237",
+      "author": "阿晨卤肉饭",
+      "title": "前一秒满心欢喜，下一秒紧急收摊 #小摊美食 #徐州 #卤肉饭 #宝龙广场 #科文学院",
+      "url": "https://www.douyin.com/video/7674226969118051237",
+      "shareURL": "https://www.douyin.com/video/7674226969118051237",
+      "publishedOn": "2026-08-15",
+      "durationSeconds": 186.6,
+      "sourceSHA256": "37eed8ce0590e52ac7e5ed7eddf453c44dd03757c74f1db94941c5f3e2161f12",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-12-02通过正常浏览器打开公开作品页取得完整720x1280音画原片；作品官方POI明确“徐州云龙宝隆广场-E座 · 徐州市云龙区和平大道宝隆广场(庆丰路地铁站3号口步行470米)”，原片1-186s实拍电动车载大红保温桶路边现盛卤肉饭与下班排长队打饭全程。",
+      "segments": [
+        {
+          "id": "xz-achenluroufan-baolong-stall",
+          "name": "阿晨卤肉饭摊（云龙宝龙广场）",
+          "category": "徐州摆摊 / 路边卤肉饭",
+          "addressText": "徐州市云龙区和平大道宝龙广场旁（近庆丰路地铁站3号口）",
+          "start": 0,
+          "end": 186.6,
+          "posterSecond": 121,
+          "summary": "傍晚骑电动车载着大红保温桶在宝龙广场路边出摊的热门卤肉饭小摊，刚出锅的浓郁油亮卤肉浇满米饭配解腻腌黄瓜咸菜，一出摊就排起长队。",
+          "coordinates": [
+            117.243307,
+            34.253671
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "云龙宝龙广场 / 和平大道与庆丰路附近",
+            "basis": "video-and-platform-poi",
+            "branchMatch": "verified-exact-stall",
+            "note": "作品官方POI明确“云龙区和平大道宝隆广场(庆丰路地铁站3号口步行470米)”，邻近OSM宝龙广场（way/793897465）；锚定冻结江苏OSM和平大道与庆丰路交口主连通分量原节点。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 417520660,
+              "name": "和平大道",
+              "url": "https://www.openstreetmap.org/way/417520660",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 1669178022
+            }
+          },
+          "footageNote": "2026年8月原视频 · 路边流动出摊点位可能随城管管理动态调整，建议提前关注摊主群。"
+        }
+      ]
+    },
+    {
+      "id": "xz-zaoxiaoyu21-7643252744538664569",
+      "author": "糟小鱼夫妇摆摊记",
+      "title": "近日徐州市东阁街菜市场一家糟鱼小摊爆火！#徐州 #摆摊 #糟鱼 #美食 #糟小鱼",
+      "url": "https://www.douyin.com/video/7643252744538664569",
+      "shareURL": "https://www.douyin.com/video/7643252744538664569",
+      "publishedOn": "2026-05-24",
+      "durationSeconds": 21.27,
+      "sourceSHA256": "8099762036b85897000e239aff5c4c4af064933ed343be111c6c7281744bb53f",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-12-02通过正常浏览器打开公开作品页取得完整720x1280音画原片；作品官方POI明确“糟小鱼 · 徐州市鼓楼区黄楼街道东阁街32号东阁小区旁东阁街疏导点西门路南第4家”，原片1-5s清晰实拍“糟小鱼”招牌、满盆干辣椒慢炖红亮古法糟鱼及菜市场排队现场。",
+      "segments": [
+        {
+          "id": "xz-zaoxiaoyu-donggejie-stall",
+          "name": "糟小鱼夫妇糟鱼小摊（东阁街菜市场疏导点）",
+          "category": "徐州摆摊 / 菜场古法糟鱼",
+          "addressText": "徐州市鼓楼区黄楼街道东阁街32号东阁街疏导点西门路南第4家",
+          "start": 0,
+          "end": 21.2,
+          "posterSecond": 3,
+          "summary": "徐州鼓楼老城东阁街菜市场疏导点爆火的古法糟鱼小摊，每日选用鲜活鲫鱼小火慢炖至骨酥肉烂、吃鱼不吐刺，汤汁红亮香辣下饭，两三小时常售罄。",
+          "coordinates": [
+            117.192561,
+            34.273011
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "东阁街农贸市场疏导点 / 东华路旁",
+            "basis": "video-title-signboard-and-platform-poi",
+            "branchMatch": "verified-exact-stall",
+            "note": "作品官方POI明确“鼓楼区黄楼街道东阁街32号东阁小区旁东阁街疏导点西门路南第4家”，紧邻OSM东阁街农贸市场（way/794469567）；锚定紧邻市场东侧的东华路主连通分量原节点。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 457511231,
+              "name": "东华路",
+              "url": "https://www.openstreetmap.org/way/457511231",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 4536619867
+            }
+          },
+          "footageNote": "2026年5月原视频 · 菜市场疏导点每日限量现做，售完即收摊。"
+        }
+      ]
+    },
+    {
+      "id": "xz-xiaowu-7685360148630032859",
+      "author": "小吴的逛吃日记",
+      "title": "徐州地摊火锅 弄的还真不错来#地摊火锅 #路边摊火锅 #夜宵推荐 #徐州美食 #徐州美食攻略",
+      "url": "https://www.douyin.com/video/7685360148630032859",
+      "shareURL": "https://www.douyin.com/video/7685360148630032859",
+      "publishedOn": "2026-09-14",
+      "durationSeconds": 81.57,
+      "sourceSHA256": "eb2e8ecf84aa9d31771d9753be558e03f473d613a789a7b02135500446e20cfa",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-12-02通过正常浏览器打开公开作品页取得完整1080x1920音画原片；作品官方anchor_info明确“江好好菜市火锅(开明店) · 徐州市云龙区黄山街道民祥园路开明市场西门33-49号”，原片1-76s实拍露天路边地摊小方桌、素菜3元/荤菜6-9元/锅底15元自选冰柜、酸辣手撕鸡与鲜切吊龙牛肉。",
+      "segments": [
+        {
+          "id": "xz-xiaowu-jianghaohao-ditanhuoguo",
+          "name": "江好好菜市地摊火锅（开明市场西门）",
+          "category": "徐州摆摊 / 菜市地摊火锅",
+          "addressText": "徐州市云龙区黄山街道民祥园路开明市场西门33-49号（香榭兰庭旁）",
+          "start": 0,
+          "end": 81.5,
+          "posterSecond": 31,
+          "summary": "云龙区开明市场西门烟火气十足的平价菜市地摊火锅，15元红汤锅底配3元素菜与6–9元鲜货荤菜自选冰柜，手撕鸡酸辣开胃，厚切吊龙鲜牛肉下锅香气四溢。",
+          "coordinates": [
+            117.238115,
+            34.257701
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "开明市场西门 / 香榭兰庭与黄山路附近",
+            "basis": "video-subtitle-comments-and-platform-poi",
+            "branchMatch": "verified-exact-stall",
+            "note": "作品官方POI明确“江好好菜市火锅(开明店) · 云龙区黄山街道民祥园路开明市场西门33-49号”，评论区住户确认紧邻荣盛香榭兰庭（OSM way/793878915）；锚定紧邻南侧的黄山路主连通分量原节点。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 793878912,
+              "name": "黄山路",
+              "url": "https://www.openstreetmap.org/way/793878912",
+              "sourceDate": "2026-11-26",
+              "method": "poi-node-and-adjacent-way-node",
+              "nodeId": 7827536389
+            }
+          },
+          "footageNote": "2026年9月原视频 · 路边外摆地摊火锅受天气影响，营业时间与菜价以现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-xiaowen-7713765821554246585",
+      "author": "小稳家冰糖葫芦",
+      "title": "冰糖葫芦出摊过程#冰糖葫芦#糖葫芦摆摊 #记录摆摊生活 #徐州师大步行街 #南京路步行街",
+      "url": "https://www.douyin.com/video/7713765821554246585",
+      "shareURL": "https://www.douyin.com/video/7713765821554246585",
+      "publishedOn": "2026-11-30",
+      "durationSeconds": 34.09,
+      "sourceSHA256": "c1ea6e4d999302b2d1fdc1447757ccc04e94b86c780dc27776f80bbd8ce2d2c2",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-12-02通过正常浏览器打开公开作品页取得完整720x1280音画原片；标题标签明确“#徐州师大步行街 #南京路步行街”，原片9-33s清晰实拍薄荷绿“小稳家·冰糖葫芦 / 花样糖葫芦”手推餐车出摊、满柜新鲜水果夹心糖葫芦与现场切块装袋过程。",
+      "segments": [
+        {
+          "id": "xz-xiaowen-tanghulu-stall",
+          "name": "小稳家花样冰糖葫芦推车（师大南京路步行街）",
+          "category": "徐州摆摊 / 街头水果糖葫芦",
+          "addressText": "徐州市铜山区师大南京路步行街（近南京路北口）",
+          "start": 0,
+          "end": 34.0,
+          "posterSecond": 9,
+          "summary": "江苏师大南京路步行街上的清新薄荷绿手推车糖葫芦摊，每日现洗草莓、青提、苹果等新鲜水果手工熬糖裹脆壳，玻璃展柜摆满五彩花样冰糖葫芦，还可现切装杯。",
+          "coordinates": [
+            117.175684,
+            34.194837
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "师大南京路步行街北口",
+            "basis": "video-title-signboard-and-osm-street",
+            "branchMatch": "verified-exact-street",
+            "note": "标题明确“徐州师大步行街 / 南京路步行街”，原片11s/33s清晰实拍“小稳家·冰糖葫芦”街头手推餐车；锚定冻结江苏OSM南京路（way/1055075450）主连通分量原节点。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 1055075450,
+              "name": "南京路",
+              "url": "https://www.openstreetmap.org/way/1055075450",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 9695031381
+            }
+          },
+          "footageNote": "2026年11月原视频 · 街头小推车季节性出摊，实际位置以步行街现场为准。"
+        }
+      ]
+    },
+    {
+      "id": "xz-qiaomei-7634448246810827513",
+      "author": "徐州巧妹小菜",
+      "title": "徐州祥和夜市16年老店真实摆摊的一天，平凡摆摊，没有天赋，那就重复，努力就有收获～#徐州美食 #夜市里的烟火气 #摆摊 #抖音美食推荐官 #人间烟火",
+      "url": "https://www.douyin.com/video/7634448246810827513",
+      "shareURL": "https://www.douyin.com/video/7634448246810827513",
+      "publishedOn": "2026-04-30",
+      "durationSeconds": 108.37,
+      "sourceSHA256": "2558495c0589f4fcc91dd8dd45846088139ae07eec47b4d12c4b6c908c304caf",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-12-02通过正常浏览器打开公开作品页取得完整1080x1920音画原片；原片1s字幕明确“祥和夜市16年老店真实摆摊的一天”，86s清晰实拍粉色摊车招牌“巧妹小菜 / 我在祥和很想你”，6-91s实拍电动三轮车出摊、香辣牛百叶、十三香龙虾、酸辣海带丝、卤味凉菜售罄收摊全程。",
+      "segments": [
+        {
+          "id": "xz-qiaomei-xianghe-xiaocai-stall",
+          "name": "巧妹小菜（祥和16年三轮车老摊）",
+          "category": "徐州摆摊 / 凉拌小菜卤味",
+          "addressText": "徐州市鼓楼区环城街道祥和片区（近奔腾大道）",
+          "start": 0,
+          "end": 108.3,
+          "posterSecond": 31,
+          "summary": "在鼓楼祥和片区坚持摆摊16年的口碑三轮车凉菜老摊，满摊二十余大盆现拌香辣牛百叶、十三香小龙虾、卤牛肉、酸辣海带丝与水煮毛豆花生，每晚十点多基本清盆收摊。",
+          "coordinates": [
+            117.194327,
+            34.297523
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "祥和片区 / 奔腾大道附近",
+            "basis": "video-subtitle-signboard-and-osm-neighborhood",
+            "branchMatch": "verified-neighborhood",
+            "note": "原片1s字幕与86s摊车招牌明确为鼓楼祥和片区“巧妹小菜”16年老摊；锚定紧邻祥和片区的冻结江苏OSM奔腾大道（way/136205810）主连通分量原节点。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 136205810,
+              "name": "奔腾大道",
+              "url": "https://www.openstreetmap.org/way/136205810",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 1494481074
+            }
+          },
+          "footageNote": "2026年4月原视频 · 三轮车夜间出摊，菜品售完即收摊。"
+        }
+      ]
+    },
+    {
+      "id": "xz-latiaoayi-7713859165206727333",
+      "author": "卖手工辣条60后阿姨",
+      "title": "家花哪有野花香🍜 60后老阿姨在徐州富国街卖手工辣条，遇到好多有意思的事～\n✨ 日常小开心\n每天都能接触到来自全国各地的朋友，把好吃的辣条递到他们手上，我心里真的特别满足。\n就说今天碰到的一位淮北来的小美女，明明家里那边也有卖的，偏不想吃，专门跑到徐州来打卡吃美食，真的太可爱啦！#徐州美食#徐州同城小吃#手工辣条零食#宝妈创业",
+      "url": "https://www.douyin.com/video/7713859165206727333",
+      "shareURL": "https://www.douyin.com/video/7713859165206727333",
+      "publishedOn": "2026-11-30",
+      "durationSeconds": 87.97,
+      "sourceSHA256": "78398735997018910d93557ecaae5da01b335728471a945a335b0ba5f562722d",
+      "acquisitionStatus": "local-source",
+      "evidenceNote": "2026-12-02通过正常浏览器打开公开作品页取得完整720x1270音画原片；标题与画面字幕明确“60后老阿姨在徐州富国街卖手工辣条”，官方anchor_info归属徐州市“辣条商店”，原片1-86s实拍富国街沿街现拌手工辣条档口与游客试吃挑选过程。",
+      "segments": [
+        {
+          "id": "xz-latiaoayi-fuguojie-latiao-stall",
+          "name": "60后老阿姨手工辣条摊（富国街）",
+          "category": "徐州摆摊 / 现拌手工辣条",
+          "addressText": "徐州市泉山区富国街西段",
+          "start": 0,
+          "end": 87.9,
+          "posterSecond": 51,
+          "summary": "泉山富国街人气十足的60后阿姨手工现拌辣条小摊，十余格不锈钢盆摆满香辣软糯手撕豆皮、素牛筋与甜辣小肠等口味，热情提供免费试吃，吸引不少外地游客专程打卡。",
+          "coordinates": [
+            117.176242,
+            34.267436
+          ],
+          "coordinateSystem": "WGS84",
+          "locationStatus": "approximate-planning",
+          "routeEligible": false,
+          "planningLocation": {
+            "accuracy": "approximate",
+            "label": "富国街西段",
+            "basis": "video-title-subtitle-and-osm-street",
+            "branchMatch": "verified-exact-street",
+            "note": "视频标题与全程画面字幕明确位于泉山区富国街，官方anchor归属徐州辣条小摊；锚定冻结江苏OSM富国街西段（way/320910026）主连通分量原节点。",
+            "reviewedOn": "2026-12-02",
+            "anchor": {
+              "kind": "osm-way",
+              "id": 320910026,
+              "name": "富国街",
+              "url": "https://www.openstreetmap.org/way/320910026",
+              "sourceDate": "2026-11-26",
+              "method": "original-way-node",
+              "nodeId": 4532638854
+            }
+          },
+          "footageNote": "2026年11月原视频 · 富国街摊位出摊时段与口味以现场为准。"
+        }
+      ]
+    }
+  ],
+  "updatedAt": "2026-12-02"
+}
