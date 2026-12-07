@@ -816,6 +816,49 @@
         "terrainManifest": "data/cities/xuzhou/terrain-manifest.json"
       },
       "status": "local-validation-only"
+    },
+    "zhangzhou": {
+      "name": "漳州",
+      "regionLabel": "芗城古城 · 龙文碧湖",
+      "coverageLabel": "漳州主城区核心圈（涵盖芗城漳州古城、台湾路/香港路、新华西路/延安北路/党校路、瑞京路/中山公园及龙文万达/碧湖/浦头港片区）",
+      "bounds": [
+        117.59,
+        24.47,
+        117.72,
+        24.55
+      ],
+      "center": [
+        117.651,
+        24.509
+      ],
+      "zoom": 15.5,
+      "pitch": 52,
+      "bearing": -15,
+      "minZoom": 11.5,
+      "maxZoom": 19,
+      "tiles": "data/cities/zhangzhou/zhangzhou.pmtiles",
+      "demTiles": "data/cities/zhangzhou/terrain/{z}/{x}/{y}.png",
+      "demMinZoom": 11,
+      "demMaxZoom": 13,
+      "amapCityCode": "350600",
+      "landmarks": [],
+      "foodContent": {
+        "city": "zhangzhou",
+        "records": "data/cities/zhangzhou/food-records.json",
+        "videoLibrary": "data/cities/zhangzhou/video-library.json",
+        "videoAssets": "data/cities/zhangzhou/video-library-assets.json",
+        "videoPosters": "data/cities/zhangzhou/video-posters.json",
+        "sprite": "assets/food-concepts.jpg",
+        "roadNetwork": "data/cities/zhangzhou/food-road-network.json"
+      },
+      "dataFiles": {
+        "index": "data/cities/zhangzhou/roads-index.json",
+        "audit": "data/cities/zhangzhou/data-audit.json",
+        "manifest": "data/cities/zhangzhou/source-manifest.json",
+        "tileMetadata": "data/cities/zhangzhou/tile-metadata.json",
+        "terrainManifest": "data/cities/zhangzhou/terrain-manifest.json"
+      },
+      "status": "local-validation-only"
     }
   }
 }

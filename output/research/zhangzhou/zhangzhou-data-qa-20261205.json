@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-12-07T09:13:18.677Z",
+  "passed": 7,
+  "total": 7,
+  "checks": [
+    {
+      "name": "1. config/cities.json includes valid zhangzhou entry preserving existing 17 cities",
+      "passed": true,
+      "details": {
+        "bounds": [
+          117.59,
+          24.47,
+          117.72,
+          24.55
+        ],
+        "center": [
+          117.651,
+          24.509
+        ]
+      }
+    },
+    {
+      "name": "2. data/cities/zhangzhou/zhangzhou.pmtiles exists and matches manifest",
+      "passed": true,
+      "details": {
+        "bytes": 2103042,
+        "sha256": "6b2963dd96b7a4e42d1edd36a94d20d93ad145a1bd89fed0e34df1e074c25911"
+      }
+    },
+    {
+      "name": "3. data/cities/zhangzhou/data-audit.json verifies all 117 tiles extracted",
+      "passed": true,
+      "details": {
+        "tiles": 117,
+        "namedRoads": 116
+      }
+    },
+    {
+      "name": "4. data/cities/zhangzhou/roads-index.json has valid groups within bounds",
+      "passed": true,
+      "details": {
+        "roadCount": 116
+      }
+    },
+    {
+      "name": "5. food-road-network.json matches manifest with strict LF line endings",
+      "passed": true,
+      "details": {
+        "nodes": 24560,
+        "ways": 4909,
+        "sha256": "6a5e87be36fabda41c6d660407b50e81994c2bd551c5f7859df548e2a1dace21"
+      }
+    },
+    {
+      "name": "6. terrain-manifest.json and all 66 DEM tiles exist and match SHA256",
+      "passed": true,
+      "details": {
+        "tileCount": 66,
+        "totalBytes": 2722773
+      }
+    },
+    {
+      "name": "7. video-library.json, posters, and OSM integer anchors + main-component routing pass 100%",
+      "passed": true,
+      "details": {
+        "sources": 42,
+        "segments": 202,
+        "onMap": 165,
+        "outOfBounds": 29,
+        "routedPairs": 13530,
+        "totalCities": 18
+      }
+    }
+  ]
+}
