@@ -15,16 +15,18 @@
 - **OSM 路网**：24,560 nodes / 4,909 ways（1,711,278 bytes，LF 换行锁定，SHA256 `6a5e87be36fabda41c6d660407b50e81994c2bd551c5f7859df548e2a1dace21`）
 - **地图与地形**：`zhangzhou.pmtiles`（189 瓦片，2,103,042 bytes）；Terrarium DEM（66 瓦片，2,722,773 bytes）
 
-## 本地素材包（42 个来源 ZIP，待发布到公开 Release）
+## GitHub Release 素材包（84 / 84 全部 `uploaded`）
 
-1–39 见前序批次，第十三批新增 3 个包：
-40. `shitu-media-zhangzhou-ckbubaozao-7692370191187147369-e6cc84873265eef2.zip`（331,803,465 bytes，SHA256 `5cf30c246b45158d39a203725f6ceaea2b47cbe1733ee8c9764c9e4104020003`，4 段）
-41. `shitu-media-zhangzhou-11henaimai-7700182151228607651-48bf3a2c77ee15fb.zip`（178,655,475 bytes，SHA256 `1e5706f7a3f7ee06d9082bce445cdadd4d00634576b73fd7ca273eaf8e1c902d`，7 段）
-42. `shitu-media-zhangzhou-xiaofanxiong-7620744113872748389-0df476022e9c4b48.zip`（461,120,836 bytes，SHA256 `45cf9deeab0c2ea968cef02f7355eda12bc36378565b789c1a8984784a1b5080`，28 段）
+- **公开 Release**：https://github.com/mzsjlx/shitu/releases/tag/media-2026-12-07-zhangzhou （Release ID: `472148540`，共 **42 个来源 `.zip` + 42 份 `.zip.json` 校验摘要**，总计 `13,868,611,047 bytes` / 约 12.92 GiB）
+- **全量分页 API 核验**（[zhangzhou-release-audit-20261207.json](zhangzhou-release-audit-20261207.json)）：`84 / 84` 附件均为 `uploaded`（0 `starter`），与 `map-base/data/media-bundles.json` 的文件名、字节数、`clips` 与远端 `sha256` digest 100% 一致。
+- 第十三批新增 3 个包（1–39 见前序批次及 `media-bundles.json`）：
+  40. `shitu-media-zhangzhou-ckbubaozao-7692370191187147369-e6cc84873265eef2.zip`（331,803,465 bytes，SHA256 `5cf30c246b45158d39a203725f6ceaea2b47cbe1733ee8c9764c9e4104020003`，4 段）
+  41. `shitu-media-zhangzhou-11henaimai-7700182151228607651-48bf3a2c77ee15fb.zip`（178,655,475 bytes，SHA256 `1e5706f7a3f7ee06d9082bce445cdadd4d00634576b73fd7ca273eaf8e1c902d`，7 段）
+  42. `shitu-media-zhangzhou-xiaofanxiong-7620744113872748389-0df476022e9c4b48.zip`（461,120,836 bytes，SHA256 `45cf9deeab0c2ea968cef02f7355eda12bc36378565b789c1a8984784a1b5080`，28 段）
 
 ## 验证结果
 
 - **数据与全连通校验**（`map-base/scripts/review-zhangzhou-data.mjs`）：**7/7 通过**（全 165 在图片段整型 OSM 锚点校验通过、13,530 对路由 0 断路、29 范围外片段、8 未定位留视频库段与 26 处跨博主同店归并校验通过、0 CRLF）。
-- **无 `.local` 媒体干净构建**（`npm.cmd run build`）：首轮 13 片段、八轮 64 片段、九轮 90 片段、十轮 118 片段、十一轮 143 片段、十二轮 163 片段、十三轮 202 片段完整构建均通过（全站 18 城 2,055 张封面 0 丢失，`preview-zhangzhou.html` 11,982,083 bytes）。
-- **隔离空目录导入与重复导入**（`npm.cmd run media:import`）：首批 3 包实测首次导入分别新增 11 / 15 / 3 个文件，重复导入 `newFiles: 0`。
+- **无 `.local` 媒体干净构建**（`HEAD` 隔离副本，`npm.cmd run build`）：`0 local clips, 2055 posters`（其中漳州 `202` 封面 0 丢失，`preview-zhangzhou.html` 11,936,889 bytes），同时通过 `review-zhangzhou-data.mjs` **7/7**。
+- **远端抽样下载与隔离空目录导入**（[zhangzhou-remote-import-qa-20261207.json](zhangzhou-remote-import-qa-20261207.json)）：从公开 Release 实际下载 3 个代表性 ZIP（`ckbubaozao` 331.8 MB / 4 段、`wulala` 263.0 MB / 1 段、`xiaofanxiong` 461.1 MB / 28 段），重新计算 SHA256 与字节数完全匹配；在空 `.local` 隔离目录首次执行 `media:import` 分别新增 `9 / 3 / 57` 个文件，重复导入全部 `newFiles: 0`，随后隔离构建输出 `Video library (zhangzhou): 33 local clips, 202 posters.`。
 - **浏览器端到端强断言**（`map-base/scripts/review-zhangzhou-browser.py`）：**12/12 通过**（`http://127.0.0.1:8799/index.html?city=zhangzhou` 实测 108 张在图美食卡片、桌面端与 3 套移动端视口浮窗 `>= 2/3`、视频播放推进与切店/关闭停音、直线/沿路切换、`preview-zhangzhou.html` 及跨城重庆/郑州 0 报错）。
