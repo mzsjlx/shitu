@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 1,
+  "city": "zhangzhou",
+  "source": "Protomaps / OpenStreetMap",
+  "scope": "漳州主城区核心圈（涵盖芗城漳州古城、台湾路/香港路、新华西路/延安北路/党校路、瑞京路/中山公园及龙文万达/碧湖/浦头港片区）",
+  "bounds": [
+    117.59,
+    24.47,
+    117.72,
+    24.55
+  ],
+  "sourceZoom": 15,
+  "archiveBytes": 2103042,
+  "archiveHeader": {
+    "minZoom": 0,
+    "maxZoom": 15,
+    "bounds": [
+      117.59,
+      24.47,
+      117.72,
+      24.55
+    ]
+  },
+  "osmReplicationTime": "2026-12-05T04:00:00Z",
+  "counters": {
+    "requestedTiles": 117,
+    "presentTiles": 117,
+    "roadLineFragments": 1660,
+    "namedRoadLineFragments": 487,
+    "unnamedRoadLineFragments": 1173,
+    "nonRoadTransportFragmentsExcluded": 81,
+    "buildingPolygonFragments": 382,
+    "buildingFragmentsWithPositiveHeight": 22,
+    "buildingFragmentsWithoutPositiveHeight": 360,
+    "namedRoadGroups": 116
+  },
+  "roadClassCounts": {
+    "major_road": 888,
+    "minor_road": 453,
+    "path": 304,
+    "highway": 15
+  },
+  "checks": {
+    "finiteAndClippedSearchBoundsAndAnchors": true,
+    "everyRequestedTilePresent": true,
+    "roadFragmentsHaveNamedOrUnnamedCounts": true,
+    "buildingHeightCountsBalance": true
+  },
+  "samples": {
+    "北仓路": {
+      "exact": {
+        "id": "road:北仓路",
+        "class": "major_road",
+        "detail": "tertiary",
+        "name": "北仓路",
+        "bounds": [
+          117.6203638,
+          24.5235599,
+          117.706334,
+          24.5367317
+        ],
+        "center": [
+          117.6992154,
+          24.5252632
+        ],
+        "bridge": true,
+        "tunnel": false,
+        "bridgeFragments": 3,
+        "tunnelFragments": 0,
+        "segments": 9
+      },
+      "related": [
+        "北仓路"
+      ]
+    },
+    "北环城路": {
+      "exact": {
+        "id": "road:北环城路",
+        "class": "major_road",
+        "detail": "trunk",
+        "name": "北环城路",
+        "bounds": [
+          117.6322004,
+          24.5276546,
+          117.7027237,
+          24.5424948
+        ],
+        "center": [
+          117.6944773,
+          24.5307999
+        ],
+        "bridge": true,
+        "tunnel": false,
+        "bridgeFragments": 1,
+        "tunnelFragments": 0,
+        "segments": 8
+      },
+      "related": [
+        "北环城路"
+      ]
+    },
+    "北江滨路": {
+      "exact": {
+        "id": "road:北江滨路",
+        "class": "major_road",
+        "detail": "primary",
+        "name": "北江滨路",
+        "bounds": [
+          117.6171505,
+          24.4900435,
+          117.72,
+          24.5154239
+        ],
+        "center": [
+          117.626895,
+          24.5112275
+        ],
+        "bridge": true,
+        "tunnel": false,
+        "bridgeFragments": 3,
+        "tunnelFragments": 0,
+        "segments": 20
+      },
+      "related": [
+        "北江滨路"
+      ]
+    }
+  },
+  "limitations": [
+    "All counts are z15 vector-tile fragments except namedRoadGroups; clipped duplicates are not deduplicated physical assets.",
+    "A positive source height is a supplied basemap height, not a claim of survey accuracy or explicit OSM height provenance.",
+    "Road intersection coordinates, bridge/tunnel/floor connectivity, access and turn restrictions are not validated by this index."
+  ]
+}

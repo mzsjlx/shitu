@@ -1,0 +1,66 @@
+{
+  "testedAt": "2026-12-08T13:53:44Z",
+  "releaseTag": "media-2026-12-07-zhangzhou",
+  "isolatedDir": "C:\\Users\\Admin（无密码）\\.gemini\\antigravity\\brain\\b6d02fdb-ec6e-4bf9-a270-ae3b70a46f30\\scratch\\clean_build_test\\map-base",
+  "downloadedSamples": [
+    {
+      "sourceId": "zhangzhou-ckbubaozao-7692370191187147369",
+      "name": "shitu-media-zhangzhou-ckbubaozao-7692370191187147369-e6cc84873265eef2.zip",
+      "bytes": 331803465,
+      "sha256": "5cf30c246b45158d39a203725f6ceaea2b47cbe1733ee8c9764c9e4104020003"
+    },
+    {
+      "sourceId": "zhangzhou-wulala-7497121855631838474",
+      "name": "shitu-media-zhangzhou-wulala-7497121855631838474-8f9448d4a3ff4309.zip",
+      "bytes": 262955383,
+      "sha256": "d3c653a7bf152634c6fcece799996cddadab7427575eb75f90ed0514cc389e61"
+    },
+    {
+      "sourceId": "zhangzhou-xiaofanxiong-7620744113872748389",
+      "name": "shitu-media-zhangzhou-xiaofanxiong-7620744113872748389-0df476022e9c4b48.zip",
+      "bytes": 461120836,
+      "sha256": "45cf9deeab0c2ea968cef02f7355eda12bc36378565b789c1a8984784a1b5080"
+    }
+  ],
+  "firstImport": [
+    {
+      "city": "zhangzhou",
+      "sourceId": "zhangzhou-ckbubaozao-7692370191187147369",
+      "clips": 4,
+      "newFiles": 9
+    },
+    {
+      "city": "zhangzhou",
+      "sourceId": "zhangzhou-wulala-7497121855631838474",
+      "clips": 1,
+      "newFiles": 3
+    },
+    {
+      "city": "zhangzhou",
+      "sourceId": "zhangzhou-xiaofanxiong-7620744113872748389",
+      "clips": 28,
+      "newFiles": 57
+    }
+  ],
+  "repeatImport": [
+    {
+      "city": "zhangzhou",
+      "sourceId": "zhangzhou-ckbubaozao-7692370191187147369",
+      "clips": 4,
+      "newFiles": 0
+    },
+    {
+      "city": "zhangzhou",
+      "sourceId": "zhangzhou-wulala-7497121855631838474",
+      "clips": 1,
+      "newFiles": 0
+    },
+    {
+      "city": "zhangzhou",
+      "sourceId": "zhangzhou-xiaofanxiong-7620744113872748389",
+      "clips": 28,
+      "newFiles": 0
+    }
+  ],
+  "isolatedBuildZhangzhou": "Video library (zhangzhou): 33 local clips, 202 posters."
+}

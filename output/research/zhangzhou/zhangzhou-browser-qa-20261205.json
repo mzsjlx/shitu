@@ -1,0 +1,139 @@
+{
+  "checkedAt": "2026-12-07T07:37:03Z",
+  "passed": 12,
+  "total": 12,
+  "checks": [
+    {
+      "name": "1. Map ready and Zhangzhou title/status",
+      "passed": true,
+      "details": {
+        "title": "食途 · 漳州地图",
+        "status": "漳州地图已展开"
+      }
+    },
+    {
+      "name": "2. All 108 Zhangzhou on-map food cards rendered",
+      "passed": true,
+      "details": {
+        "cardCount": 108
+      }
+    },
+    {
+      "name": "3. Desktop 1440x960 popover in viewport and media ratio >= 2/3",
+      "passed": true,
+      "details": {
+        "vw": 1440,
+        "vh": 960,
+        "inViewport": true,
+        "ratio": 0.6677057643615797,
+        "pRect": {
+          "left": 834,
+          "top": 88,
+          "width": 310,
+          "height": 490.5
+        }
+      }
+    },
+    {
+      "name": "4. Video playback advances (dt >= 0.3s && !paused)",
+      "passed": true,
+      "details": {
+        "t1": {
+          "t": 0.004088,
+          "paused": false
+        },
+        "t2": {
+          "t": 0.773622,
+          "paused": false
+        },
+        "dt": 0.769534
+      }
+    },
+    {
+      "name": "5. Switching card stops old video and clears src",
+      "passed": true
+    },
+    {
+      "name": "6. Escape closes popover, stops video and clears src",
+      "passed": true
+    },
+    {
+      "name": "7. Multi-stop trip straight/road mode switch works",
+      "passed": true,
+      "details": {
+        "straight": "直线约 920 米",
+        "road": "沿路约 1.2 公里",
+        "roadPressed": "true"
+      }
+    },
+    {
+      "name": "8.mobile-390 viewport popover in screen and ratio >= 2/3",
+      "passed": true,
+      "details": {
+        "vw": 390,
+        "vh": 844,
+        "inViewport": true,
+        "ratio": 0.6666849165069806,
+        "pRect": {
+          "left": 118,
+          "top": 270,
+          "width": 260,
+          "height": 562
+        }
+      }
+    },
+    {
+      "name": "8.small-320 viewport popover in screen and ratio >= 2/3",
+      "passed": true,
+      "details": {
+        "vw": 320,
+        "vh": 680,
+        "inViewport": true,
+        "ratio": 0.6666849165069806,
+        "pRect": {
+          "left": 12,
+          "top": 106,
+          "width": 260,
+          "height": 562
+        }
+      }
+    },
+    {
+      "name": "8.landscape-736 viewport popover in screen and ratio >= 2/3",
+      "passed": true,
+      "details": {
+        "vw": 736,
+        "vh": 414,
+        "inViewport": true,
+        "ratio": 0.6683870967741935,
+        "pRect": {
+          "left": 414,
+          "top": 72,
+          "width": 310,
+          "height": 330
+        }
+      }
+    },
+    {
+      "name": "9. Standalone preview-zhangzhou.html & directory pages work",
+      "passed": true,
+      "details": {
+        "hasVideos": true,
+        "hasPlaces": true
+      }
+    },
+    {
+      "name": "10. Cross-city Chongqing & Zhengzhou load cleanly with 0 non-favicon errors",
+      "passed": true,
+      "details": {
+        "cq_title": "食途 · 重庆地图",
+        "zz_title": "食途 · 郑州地图",
+        "pageErrors": [],
+        "failed404": [],
+        "consoleErrors": [
+          "Failed to load resource: the server responded with a status of 404 (Not Found)"
+        ]
+      }
+    }
+  ]
+}
